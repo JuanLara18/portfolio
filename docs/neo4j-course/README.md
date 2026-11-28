@@ -43,8 +43,9 @@ sin rayas ni guiones como puntuación en prosa; nada inventado: si no hay fuente
 | Frente | Nota | Estado |
 |---|---|---|
 | A. Fundamentos, Cypher y modelado | `notas/A-fundamentos-modelado.md` | hecha |
-| B. Ingesta, integración y curación desde GCP | `notas/B-ingesta-gcp-curacion.md` | en curso |
+| B. Ingesta, integración y curación desde GCP | `notas/B-ingesta-gcp-curacion.md` | hecha |
 | C. Arquitectura, despliegue, operación y escala | `notas/C-arquitectura-escala.md` | hecha |
-| D. Gobierno y seguridad | `notas/D-gobierno-seguridad.md` | en curso |
+| D. Gobierno y seguridad | `notas/D-gobierno-seguridad.md` | hecha |
 | E. Análisis (GDS) y casos de uso | `notas/E-analisis-casos.md` | en curso |
 | F. IA: capa semántica, ontologías, GraphRAG, agentes | `notas/F-ia-graphrag-agentes.md` | hecha |
+| G. Verificación de afirmaciones clave y huecos | `notas/G-verificacion.md` | en curso |
