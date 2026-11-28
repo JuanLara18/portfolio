@@ -16,8 +16,7 @@ agentes). Modelo de escritura: *All the Math You Missed*. Conciso, lo esencial, 
 docs/neo4j-course/
   README.md          este archivo: qué es, formato de notas, estado
   PLAN.md            temario, formato de post, fases y decisiones abiertas
-  notas/             una nota por frente de investigación (A a F)
-  fuentes.md         fuentes consolidadas, deduplicadas, con versión
+  notas/             una nota por frente (A a F) y la verificación (G)
 ```
 
 ## Formato de cada nota (`notas/<letra>-<frente>.md`)
@@ -48,4 +47,4 @@ sin rayas ni guiones como puntuación en prosa; nada inventado: si no hay fuente
 | D. Gobierno y seguridad | `notas/D-gobierno-seguridad.md` | hecha |
 | E. Análisis (GDS) y casos de uso | `notas/E-analisis-casos.md` | hecha |
 | F. IA: capa semántica, ontologías, GraphRAG, agentes | `notas/F-ia-graphrag-agentes.md` | hecha |
-| G. Verificación de afirmaciones clave y huecos | `notas/G-verificacion.md` | en curso |
+| G. Verificación de afirmaciones clave y huecos | `notas/G-verificacion.md` | hecha |
