@@ -166,6 +166,9 @@ Neo4j as a shared enterprise platform on GCP, from graph thinking to GraphRAG, o
 1. neo4j-thinking-in-graphs
 2. neo4j-modeling-for-production
 3. neo4j-ingestion-and-curation-gcp
+4. neo4j-deployment-on-gcp
+5. neo4j-graph-governance
+6. neo4j-scaling-and-limits
 
 ### The Agent Platform (five-part series)
 The platform engineer's view rather than the agent builder's: operating the substrate that other teams' agents run on.
@@ -613,6 +616,27 @@ neo4j-ingestion-and-curation-gcp:
   tech: [neo4j, bigquery, dataflow, kafka]
   depth: working
 
+neo4j-deployment-on-gcp:
+  concepts: [aura plans, gke helm, causal clustering, driver routing, private service connect, cross cluster replication, lts policy]
+  prereqs: [neo4j-ingestion-and-curation-gcp]
+  teaches: [choose aura or self managed for a regulated bank, size a cluster topology per database, route clients correctly, plan backups dr and upgrades]
+  tech: [neo4j, gcp, kubernetes]
+  depth: working
+
+neo4j-graph-governance:
+  concepts: [rbac, abac, property based access control, audit logging, schema migrations, pii erasure, mcp access]
+  prereqs: [neo4j-deployment-on-gcp]
+  teaches: [grant access to a subgraph by role attribute or value, ship audit logs without pii, version schema and privileges, erase personal data safely]
+  tech: [neo4j, gcp, mcp]
+  depth: working
+
+neo4j-scaling-and-limits:
+  concepts: [query plans, eager operator, memory configuration, cypher runtimes, composite databases, property sharding, write ceiling]
+  prereqs: [neo4j-graph-governance]
+  teaches: [diagnose a slow query from its plan, size neo4j memory, choose the next scaling step, recognize when neo4j is not the answer]
+  tech: [neo4j]
+  depth: working
+
 # --- Series: Senior Engineering Judgment in the AI Era (5 parts) ---
 
 senior-infrastructure-distributed-systems-failure-networking:
@@ -930,8 +954,11 @@ the-representation-has-a-shape:
 
 Auto-generated index of every post by category, sorted most recent first. Use this when you need a complete inventory of what the blog covers — for example, when loaded as Claude Project knowledge and you cannot query `posts.json`.
 
-### field-notes (141 posts)
+### field-notes (144 posts)
 
+- **`neo4j-scaling-and-limits`** *(working)* — How Neo4j Scales, and Where It Stops. Most slow graph queries are slow plans, not small machines. This post reads real Neo4j plans from the Kestrel Bank case, sizes memory in its three buckets plus the part everyone forgets, and climbs the scaling ladder from one server to Infinigraph, up to the ceiling no rung removes: one writer per database. Concepts: query plans, eager operator, memory configuration, cypher runtimes, composite databases, property sharding. Tech: neo4j.
+- **`neo4j-graph-governance`** *(working)* — Governing the Graph: Access, Audit, and Schema as Contract. A shared graph is the most connected copy of the bank's data, which makes it the easiest to leak. This post covers who sees which subgraph in Neo4j, why a hidden read returns no error, how to get audit logs into Cloud Logging without PII, and how to keep the schema, the privileges and erasure under version control. Concepts: rbac, abac, property based access control, audit logging, schema migrations, pii erasure. Tech: neo4j, gcp, mcp.
+- **`neo4j-deployment-on-gcp`** *(working)* — Deploying Neo4j on GCP: Aura, GKE, and the Choices in Between. Where Neo4j runs decides what you can operate. This post compares Aura's plans with Enterprise on GKE for a bank with private networks and its own keys, then covers cluster shape, driver routing, backups, disaster recovery and the version you should run. Concepts: aura plans, gke helm, causal clustering, driver routing, private service connect, cross cluster replication. Tech: neo4j, gcp, kubernetes.
 - **`neo4j-ingestion-and-curation-gcp`** *(working)* — Getting Data into Neo4j and Keeping It True. A graph in a bank is a derived store, and it is only as good as the pipeline that feeds it. This post covers the load paths from GCP into Neo4j, how to make every load safe to run twice, and the curation that keeps the graph honest: provenance, deletes and entity resolution. Concepts: idempotent loading, batched transactions, change data capture, entity resolution, provenance, data quality. Tech: neo4j, bigquery, dataflow, kafka.
 - **`neo4j-modeling-for-production`** *(working)* — Modeling a Graph That Survives Production. Graph models rarely fail in production for exotic reasons. They fail because a category became a node, a MERGE had no constraint behind it, or history was bolted on after the first audit. This post builds Kestrel Bank's model from its questions and turns it into a contract the database enforces. Concepts: graph data modeling, intermediate nodes, temporal versioning, supernodes, constraints, graph types. Tech: neo4j.
 - **`neo4j-thinking-in-graphs`** *(working)* — Thinking in Graphs with Neo4j. Part 1 of Neo4j in the Enterprise. What a property graph is, why a traversal is not a join, when a graph pays and when it does not, the Cypher you need on day one, and the three ideas that decide how Neo4j fits next to BigQuery in a bank. Concepts: property graph, index free adjacency, traversal vs join, derived store, virtual graph, cypher 25. Tech: neo4j, bigquery.

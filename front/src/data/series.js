@@ -184,6 +184,9 @@ export const SERIES = [
       'neo4j-thinking-in-graphs',
       'neo4j-modeling-for-production',
       'neo4j-ingestion-and-curation-gcp',
+      'neo4j-deployment-on-gcp',
+      'neo4j-graph-governance',
+      'neo4j-scaling-and-limits',
     ],
   },
 
