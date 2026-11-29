@@ -169,6 +169,10 @@ Neo4j as a shared enterprise platform on GCP, from graph thinking to GraphRAG, o
 4. neo4j-deployment-on-gcp
 5. neo4j-graph-governance
 6. neo4j-scaling-and-limits
+7. neo4j-graph-analytics-gds
+8. neo4j-semantic-layer-ontologies
+9. neo4j-graphrag-and-agents
+10. neo4j-ten-traps
 
 ### The Agent Platform (five-part series)
 The platform engineer's view rather than the agent builder's: operating the substrate that other teams' agents run on.
@@ -637,6 +641,34 @@ neo4j-scaling-and-limits:
   tech: [neo4j]
   depth: working
 
+neo4j-graph-analytics-gds:
+  concepts: [graph data science, graph projections, memory estimation, aura graph analytics, fastrp, bigquery round trip]
+  prereqs: [neo4j-scaling-and-limits]
+  teaches: [decide whether a question needs gds, choose where graph algorithms run, take results back to bigquery and analysts]
+  tech: [neo4j, gds, bigquery]
+  depth: working
+
+neo4j-semantic-layer-ontologies:
+  concepts: [semantic layer, knowledge layer, ontology, knowledge catalog, graph types, authored vs earned memory]
+  prereqs: [neo4j-graph-analytics-gds]
+  teaches: [tell a bi semantic layer from a knowledge layer, place each semantic piece in a six layer stack with owners, decide how much ontology to build]
+  tech: [neo4j, looker, knowledge-catalog]
+  depth: working
+
+neo4j-graphrag-and-agents:
+  concepts: [graphrag, vector search, lexical graph, text2cypher, mcp, aura agent, agent memory]
+  prereqs: [neo4j-semantic-layer-ontologies]
+  teaches: [choose a retriever per question, expose a graph to agents safely, evaluate graphrag against a vector baseline]
+  tech: [neo4j, neo4j-graphrag, mcp]
+  depth: working
+
+neo4j-ten-traps:
+  concepts: [anti patterns, merge constraints, supernodes, driver routing, silent reads, graphrag evaluation]
+  prereqs: [neo4j-graphrag-and-agents]
+  teaches: [recognize the ten neo4j choices that look right and fail, run a pre production checklist]
+  tech: [neo4j]
+  depth: working
+
 # --- Series: Senior Engineering Judgment in the AI Era (5 parts) ---
 
 senior-infrastructure-distributed-systems-failure-networking:
@@ -954,8 +986,12 @@ the-representation-has-a-shape:
 
 Auto-generated index of every post by category, sorted most recent first. Use this when you need a complete inventory of what the blog covers — for example, when loaded as Claude Project knowledge and you cannot query `posts.json`.
 
-### field-notes (144 posts)
+### field-notes (148 posts)
 
+- **`neo4j-ten-traps`** *(working)* — Ten Things That Look Right in Neo4j and Are Not. Part 10 of Neo4j in the Enterprise. The incidents that hurt a graph in production rarely start with an exotic bug. They start with a choice that looked reasonable: a MERGE, a load balancer, a GRANT, a PageRank on the live cluster. Ten of them, with the evidence from Kestrel Bank and a checklist to run before go live. Concepts: anti patterns, merge constraints, supernodes, driver routing, silent reads, graphrag evaluation. Tech: neo4j.
+- **`neo4j-graphrag-and-agents`** *(working)* — GraphRAG and Agents on Neo4j: What Works, What Is Announced. Part 9 of Neo4j in the Enterprise. Retrieval over a graph is a Cypher clause plus a traversal, and an agent reaches the graph through one of three doors. This post runs the pattern on Kestrel Bank, separates what is GA from what is Labs or announced, and shows where the security boundary really is. Concepts: graphrag, vector search, lexical graph, text2cypher, mcp, aura agent. Tech: neo4j, neo4j-graphrag, mcp.
+- **`neo4j-semantic-layer-ontologies`** *(working)* — Meaning on Top of the Graph: Semantic Layers, Ontologies, and Where Each One Lives. Part 8 of Neo4j in the Enterprise. Analytics says the semantic layer is in Looker, governance says it is the catalog, the AI team says it is the graph. All three are right about different things. This post draws the stack in six layers, puts ontologies, schemas and GraphRAG each in its place, and says who owns what. Concepts: semantic layer, knowledge layer, ontology, knowledge catalog, graph types, authored vs earned memory. Tech: neo4j, looker, knowledge-catalog.
+- **`neo4j-graph-analytics-gds`** *(working)* — Graph Analytics That Pay Their Way. Part 7 of Neo4j in the Enterprise. Graph Data Science copies the graph into memory and computes there, so the projection is the real decision. This post runs it on Kestrel Bank, chooses where the computation should live, and takes the results back to BigQuery and to the analysts. Concepts: graph data science, graph projections, memory estimation, aura graph analytics, fastrp, bigquery round trip. Tech: neo4j, gds, bigquery.
 - **`neo4j-scaling-and-limits`** *(working)* — How Neo4j Scales, and Where It Stops. Most slow graph queries are slow plans, not small machines. This post reads real Neo4j plans from the Kestrel Bank case, sizes memory in its three buckets plus the part everyone forgets, and climbs the scaling ladder from one server to Infinigraph, up to the ceiling no rung removes: one writer per database. Concepts: query plans, eager operator, memory configuration, cypher runtimes, composite databases, property sharding. Tech: neo4j.
 - **`neo4j-graph-governance`** *(working)* — Governing the Graph: Access, Audit, and Schema as Contract. A shared graph is the most connected copy of the bank's data, which makes it the easiest to leak. This post covers who sees which subgraph in Neo4j, why a hidden read returns no error, how to get audit logs into Cloud Logging without PII, and how to keep the schema, the privileges and erasure under version control. Concepts: rbac, abac, property based access control, audit logging, schema migrations, pii erasure. Tech: neo4j, gcp, mcp.
 - **`neo4j-deployment-on-gcp`** *(working)* — Deploying Neo4j on GCP: Aura, GKE, and the Choices in Between. Where Neo4j runs decides what you can operate. This post compares Aura's plans with Enterprise on GKE for a bank with private networks and its own keys, then covers cluster shape, driver routing, backups, disaster recovery and the version you should run. Concepts: aura plans, gke helm, causal clustering, driver routing, private service connect, cross cluster replication. Tech: neo4j, gcp, kubernetes.

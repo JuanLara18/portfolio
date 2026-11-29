@@ -187,6 +187,10 @@ export const SERIES = [
       'neo4j-deployment-on-gcp',
       'neo4j-graph-governance',
       'neo4j-scaling-and-limits',
+      'neo4j-graph-analytics-gds',
+      'neo4j-semantic-layer-ontologies',
+      'neo4j-graphrag-and-agents',
+      'neo4j-ten-traps',
     ],
   },
 

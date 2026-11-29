@@ -1,6 +1,6 @@
 {
   "$schema_version": "1.0",
-  "generated_at": "2026-11-29T19:15:06.907Z",
+  "generated_at": "2026-11-29T23:48:21.014Z",
   "manifest": {
     "purpose": "Machine-readable index of the blog. Pair with knowledge-base/KNOWLEDGE_BASE.md for narrative context, reading paths, and cross-cutting views.",
     "authoring_flow": "Edit knowledge-base/KNOWLEDGE_BASE.md (the curated source). Run `npm run build-knowledge-base` (or any `npm run build`) to regenerate this file.",
@@ -8,18 +8,201 @@
     "defaults_when_not_augmented": "concepts = lowercased tags; prereqs = []; teaches = []; tech = []; depth = inferred from word_count (<1500 intro, <4000 working, else deep)."
   },
   "stats": {
-    "total_posts": 191,
-    "augmented_posts": 91,
+    "total_posts": 195,
+    "augmented_posts": 95,
     "by_category": {
-      "field-notes": 144,
+      "field-notes": 148,
       "research": 31,
       "curiosities": 16
     },
-    "concepts_indexed": 872,
-    "tech_indexed": 96,
-    "prereq_edges": 163
+    "concepts_indexed": 887,
+    "tech_indexed": 98,
+    "prereq_edges": 167
   },
   "posts": {
+    "neo4j-ten-traps": {
+      "title": "Ten Things That Look Right in Neo4j and Are Not",
+      "date": "2029-06-07",
+      "category": "field-notes",
+      "tags": [
+        "Neo4j",
+        "Best Practices",
+        "Graph Databases",
+        "Data Modeling",
+        "Security",
+        "Performance",
+        "GraphRAG",
+        "Knowledge Graphs",
+        "Banking",
+        "Enterprise Data"
+      ],
+      "excerpt": "Part 10 of Neo4j in the Enterprise. The incidents that hurt a graph in production rarely start with an exotic bug. They start with a choice that looked reasonable: a MERGE, a load balancer, a GRANT, a PageRank on the live cluster. Ten of them, with the evidence from Kestrel Bank and a checklist to run before go live.",
+      "url": "https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-ten-traps/",
+      "source_path": "front/public/blog/posts/field-notes/neo4j-ten-traps.md",
+      "reading_minutes": 14,
+      "word_count": 2690,
+      "concepts": [
+        "anti patterns",
+        "merge constraints",
+        "supernodes",
+        "driver routing",
+        "silent reads",
+        "graphrag evaluation"
+      ],
+      "prereqs": [
+        "neo4j-graphrag-and-agents"
+      ],
+      "teaches": [
+        "recognize the ten neo4j choices that look right and fail",
+        "run a pre production checklist"
+      ],
+      "tech": [
+        "neo4j"
+      ],
+      "depth": "working",
+      "audio_available": [],
+      "augmented": true
+    },
+    "neo4j-graphrag-and-agents": {
+      "title": "GraphRAG and Agents on Neo4j: What Works, What Is Announced",
+      "date": "2029-05-31",
+      "category": "field-notes",
+      "tags": [
+        "Neo4j",
+        "GraphRAG",
+        "RAG",
+        "Agents",
+        "MCP",
+        "Vector Databases",
+        "Knowledge Graphs",
+        "GCP",
+        "Google ADK",
+        "Enterprise AI",
+        "Banking"
+      ],
+      "excerpt": "Part 9 of Neo4j in the Enterprise. Retrieval over a graph is a Cypher clause plus a traversal, and an agent reaches the graph through one of three doors. This post runs the pattern on Kestrel Bank, separates what is GA from what is Labs or announced, and shows where the security boundary really is.",
+      "url": "https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-graphrag-and-agents/",
+      "source_path": "front/public/blog/posts/field-notes/neo4j-graphrag-and-agents.md",
+      "reading_minutes": 18,
+      "word_count": 3498,
+      "concepts": [
+        "graphrag",
+        "vector search",
+        "lexical graph",
+        "text2cypher",
+        "mcp",
+        "aura agent",
+        "agent memory"
+      ],
+      "prereqs": [
+        "neo4j-semantic-layer-ontologies"
+      ],
+      "teaches": [
+        "choose a retriever per question",
+        "expose a graph to agents safely",
+        "evaluate graphrag against a vector baseline"
+      ],
+      "tech": [
+        "neo4j",
+        "neo4j-graphrag",
+        "mcp"
+      ],
+      "depth": "working",
+      "audio_available": [],
+      "augmented": true
+    },
+    "neo4j-semantic-layer-ontologies": {
+      "title": "Meaning on Top of the Graph: Semantic Layers, Ontologies, and Where Each One Lives",
+      "date": "2029-05-24",
+      "category": "field-notes",
+      "tags": [
+        "Neo4j",
+        "Ontologies",
+        "Knowledge Graphs",
+        "Semantic Web",
+        "Metadata",
+        "Data Governance",
+        "GCP",
+        "Knowledge Engineering",
+        "Enterprise AI",
+        "Banking"
+      ],
+      "excerpt": "Part 8 of Neo4j in the Enterprise. Analytics says the semantic layer is in Looker, governance says it is the catalog, the AI team says it is the graph. All three are right about different things. This post draws the stack in six layers, puts ontologies, schemas and GraphRAG each in its place, and says who owns what.",
+      "url": "https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-semantic-layer-ontologies/",
+      "source_path": "front/public/blog/posts/field-notes/neo4j-semantic-layer-ontologies.md",
+      "reading_minutes": 18,
+      "word_count": 3484,
+      "concepts": [
+        "semantic layer",
+        "knowledge layer",
+        "ontology",
+        "knowledge catalog",
+        "graph types",
+        "authored vs earned memory"
+      ],
+      "prereqs": [
+        "neo4j-graph-analytics-gds"
+      ],
+      "teaches": [
+        "tell a bi semantic layer from a knowledge layer",
+        "place each semantic piece in a six layer stack with owners",
+        "decide how much ontology to build"
+      ],
+      "tech": [
+        "neo4j",
+        "looker",
+        "knowledge-catalog"
+      ],
+      "depth": "working",
+      "audio_available": [],
+      "augmented": true
+    },
+    "neo4j-graph-analytics-gds": {
+      "title": "Graph Analytics That Pay Their Way",
+      "date": "2029-05-17",
+      "category": "field-notes",
+      "tags": [
+        "Neo4j",
+        "Graph Theory",
+        "Fraud Detection",
+        "Entity Resolution",
+        "BigQuery",
+        "GCP",
+        "Data Science",
+        "Banking",
+        "Knowledge Graphs",
+        "Best Practices"
+      ],
+      "excerpt": "Part 7 of Neo4j in the Enterprise. Graph Data Science copies the graph into memory and computes there, so the projection is the real decision. This post runs it on Kestrel Bank, chooses where the computation should live, and takes the results back to BigQuery and to the analysts.",
+      "url": "https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-graph-analytics-gds/",
+      "source_path": "front/public/blog/posts/field-notes/neo4j-graph-analytics-gds.md",
+      "reading_minutes": 18,
+      "word_count": 3499,
+      "concepts": [
+        "graph data science",
+        "graph projections",
+        "memory estimation",
+        "aura graph analytics",
+        "fastrp",
+        "bigquery round trip"
+      ],
+      "prereqs": [
+        "neo4j-scaling-and-limits"
+      ],
+      "teaches": [
+        "decide whether a question needs gds",
+        "choose where graph algorithms run",
+        "take results back to bigquery and analysts"
+      ],
+      "tech": [
+        "neo4j",
+        "gds",
+        "bigquery"
+      ],
+      "depth": "working",
+      "audio_available": [],
+      "augmented": true
+    },
     "neo4j-scaling-and-limits": {
       "title": "How Neo4j Scales, and Where It Stops",
       "date": "2029-05-10",
@@ -9037,6 +9220,240 @@
     }
   },
   "concept_index": {
+    "anti patterns": [
+      {
+        "slug": "neo4j-ten-traps",
+        "depth": "working"
+      }
+    ],
+    "merge constraints": [
+      {
+        "slug": "neo4j-ten-traps",
+        "depth": "working"
+      }
+    ],
+    "supernodes": [
+      {
+        "slug": "neo4j-modeling-for-production",
+        "depth": "working"
+      },
+      {
+        "slug": "neo4j-ten-traps",
+        "depth": "working"
+      }
+    ],
+    "driver routing": [
+      {
+        "slug": "neo4j-deployment-on-gcp",
+        "depth": "working"
+      },
+      {
+        "slug": "neo4j-ten-traps",
+        "depth": "working"
+      }
+    ],
+    "silent reads": [
+      {
+        "slug": "neo4j-ten-traps",
+        "depth": "working"
+      }
+    ],
+    "graphrag evaluation": [
+      {
+        "slug": "neo4j-ten-traps",
+        "depth": "working"
+      }
+    ],
+    "graphrag": [
+      {
+        "slug": "agent-memory-and-retrieval-embeddings-to-rag",
+        "depth": "deep"
+      },
+      {
+        "slug": "neo4j-graphrag-and-agents",
+        "depth": "working"
+      },
+      {
+        "slug": "production-graph-stack-agents-mcp-ontologies",
+        "depth": "deep"
+      }
+    ],
+    "vector search": [
+      {
+        "slug": "neo4j-graphrag-and-agents",
+        "depth": "working"
+      }
+    ],
+    "lexical graph": [
+      {
+        "slug": "neo4j-graphrag-and-agents",
+        "depth": "working"
+      }
+    ],
+    "text2cypher": [
+      {
+        "slug": "neo4j-graphrag-and-agents",
+        "depth": "working"
+      }
+    ],
+    "mcp": [
+      {
+        "slug": "agent-authentication-oauth-mcp-identity",
+        "depth": "deep"
+      },
+      {
+        "slug": "agent-integration-protocols-mcp-and-a2a",
+        "depth": "deep"
+      },
+      {
+        "slug": "bank-grade-agent-security-iam-gateways",
+        "depth": "deep"
+      },
+      {
+        "slug": "claude-certified-developer-exam-guide",
+        "depth": "deep"
+      },
+      {
+        "slug": "enterprise-knowledge-bases",
+        "depth": "deep"
+      },
+      {
+        "slug": "mcp-server-nl-to-powerbi-dashboard",
+        "depth": "deep"
+      },
+      {
+        "slug": "model-context-protocol",
+        "depth": "working"
+      },
+      {
+        "slug": "neo4j-graphrag-and-agents",
+        "depth": "working"
+      }
+    ],
+    "aura agent": [
+      {
+        "slug": "neo4j-graphrag-and-agents",
+        "depth": "working"
+      }
+    ],
+    "agent memory": [
+      {
+        "slug": "dont-reinvent-the-agent-open-source-composition",
+        "depth": "deep"
+      },
+      {
+        "slug": "graph-memory-temporal-agents-graphiti-cognee",
+        "depth": "deep"
+      },
+      {
+        "slug": "neo4j-graphrag-and-agents",
+        "depth": "working"
+      }
+    ],
+    "semantic layer": [
+      {
+        "slug": "apache-ossie-open-semantic-stack",
+        "depth": "deep"
+      },
+      {
+        "slug": "lookml-semantic-layer-data-modeling",
+        "depth": "working"
+      },
+      {
+        "slug": "neo4j-semantic-layer-ontologies",
+        "depth": "working"
+      }
+    ],
+    "knowledge layer": [
+      {
+        "slug": "neo4j-semantic-layer-ontologies",
+        "depth": "working"
+      }
+    ],
+    "ontology": [
+      {
+        "slug": "apache-ossie-open-semantic-stack",
+        "depth": "deep"
+      },
+      {
+        "slug": "neo4j-semantic-layer-ontologies",
+        "depth": "working"
+      },
+      {
+        "slug": "ontologies-building-knowledge-bases",
+        "depth": "working"
+      },
+      {
+        "slug": "ontology-to-agent-toolbox",
+        "depth": "deep"
+      }
+    ],
+    "knowledge catalog": [
+      {
+        "slug": "neo4j-semantic-layer-ontologies",
+        "depth": "working"
+      }
+    ],
+    "graph types": [
+      {
+        "slug": "neo4j-modeling-for-production",
+        "depth": "working"
+      },
+      {
+        "slug": "neo4j-semantic-layer-ontologies",
+        "depth": "working"
+      }
+    ],
+    "authored vs earned memory": [
+      {
+        "slug": "neo4j-semantic-layer-ontologies",
+        "depth": "working"
+      }
+    ],
+    "graph data science": [
+      {
+        "slug": "neo4j-graph-analytics-gds",
+        "depth": "working"
+      }
+    ],
+    "graph projections": [
+      {
+        "slug": "neo4j-graph-analytics-gds",
+        "depth": "working"
+      }
+    ],
+    "memory estimation": [
+      {
+        "slug": "graph-analytics-gds-execution-model",
+        "depth": "deep"
+      },
+      {
+        "slug": "neo4j-graph-analytics-gds",
+        "depth": "working"
+      }
+    ],
+    "aura graph analytics": [
+      {
+        "slug": "neo4j-graph-analytics-gds",
+        "depth": "working"
+      }
+    ],
+    "fastrp": [
+      {
+        "slug": "neo4j-graph-analytics-gds",
+        "depth": "working"
+      },
+      {
+        "slug": "node-embeddings-fastrp-node2vec-graphsage",
+        "depth": "deep"
+      }
+    ],
+    "bigquery round trip": [
+      {
+        "slug": "neo4j-graph-analytics-gds",
+        "depth": "working"
+      }
+    ],
     "query plans": [
       {
         "slug": "neo4j-scaling-and-limits",
@@ -9151,12 +9568,6 @@
         "depth": "working"
       }
     ],
-    "driver routing": [
-      {
-        "slug": "neo4j-deployment-on-gcp",
-        "depth": "working"
-      }
-    ],
     "private service connect": [
       {
         "slug": "neo4j-deployment-on-gcp",
@@ -9265,19 +9676,7 @@
         "depth": "working"
       }
     ],
-    "supernodes": [
-      {
-        "slug": "neo4j-modeling-for-production",
-        "depth": "working"
-      }
-    ],
     "constraints": [
-      {
-        "slug": "neo4j-modeling-for-production",
-        "depth": "working"
-      }
-    ],
-    "graph types": [
       {
         "slug": "neo4j-modeling-for-production",
         "depth": "working"
@@ -9338,30 +9737,6 @@
     "semantic model": [
       {
         "slug": "apache-ossie-open-semantic-stack",
-        "depth": "deep"
-      }
-    ],
-    "semantic layer": [
-      {
-        "slug": "apache-ossie-open-semantic-stack",
-        "depth": "deep"
-      },
-      {
-        "slug": "lookml-semantic-layer-data-modeling",
-        "depth": "working"
-      }
-    ],
-    "ontology": [
-      {
-        "slug": "apache-ossie-open-semantic-stack",
-        "depth": "deep"
-      },
-      {
-        "slug": "ontologies-building-knowledge-bases",
-        "depth": "working"
-      },
-      {
-        "slug": "ontology-to-agent-toolbox",
         "depth": "deep"
       }
     ],
@@ -11255,12 +11630,6 @@
         "depth": "deep"
       }
     ],
-    "fastrp": [
-      {
-        "slug": "node-embeddings-fastrp-node2vec-graphsage",
-        "depth": "deep"
-      }
-    ],
     "node2vec": [
       {
         "slug": "node-embeddings-fastrp-node2vec-graphsage",
@@ -11328,12 +11697,6 @@
       }
     ],
     "csr representation": [
-      {
-        "slug": "graph-analytics-gds-execution-model",
-        "depth": "deep"
-      }
-    ],
-    "memory estimation": [
       {
         "slug": "graph-analytics-gds-execution-model",
         "depth": "deep"
@@ -11547,16 +11910,6 @@
         "depth": "deep"
       }
     ],
-    "agent memory": [
-      {
-        "slug": "dont-reinvent-the-agent-open-source-composition",
-        "depth": "deep"
-      },
-      {
-        "slug": "graph-memory-temporal-agents-graphiti-cognee",
-        "depth": "deep"
-      }
-    ],
     "vector quantization": [
       {
         "slug": "dont-reinvent-the-agent-open-source-composition",
@@ -11628,16 +11981,6 @@
       }
     ],
     "lightrag": [
-      {
-        "slug": "production-graph-stack-agents-mcp-ontologies",
-        "depth": "deep"
-      }
-    ],
-    "graphrag": [
-      {
-        "slug": "agent-memory-and-retrieval-embeddings-to-rag",
-        "depth": "deep"
-      },
       {
         "slug": "production-graph-stack-agents-mcp-ontologies",
         "depth": "deep"
@@ -12987,36 +13330,6 @@
       {
         "slug": "bank-grade-agent-security-iam-gateways",
         "depth": "deep"
-      }
-    ],
-    "mcp": [
-      {
-        "slug": "agent-authentication-oauth-mcp-identity",
-        "depth": "deep"
-      },
-      {
-        "slug": "agent-integration-protocols-mcp-and-a2a",
-        "depth": "deep"
-      },
-      {
-        "slug": "bank-grade-agent-security-iam-gateways",
-        "depth": "deep"
-      },
-      {
-        "slug": "claude-certified-developer-exam-guide",
-        "depth": "deep"
-      },
-      {
-        "slug": "enterprise-knowledge-bases",
-        "depth": "deep"
-      },
-      {
-        "slug": "mcp-server-nl-to-powerbi-dashboard",
-        "depth": "deep"
-      },
-      {
-        "slug": "model-context-protocol",
-        "depth": "working"
       }
     ],
     "gcp": [
@@ -17597,10 +17910,14 @@
       "graph-memory-temporal-agents-graphiti-cognee",
       "knowledge-graphs-practice",
       "neo4j-deployment-on-gcp",
+      "neo4j-graph-analytics-gds",
       "neo4j-graph-governance",
+      "neo4j-graphrag-and-agents",
       "neo4j-ingestion-and-curation-gcp",
       "neo4j-modeling-for-production",
       "neo4j-scaling-and-limits",
+      "neo4j-semantic-layer-ontologies",
+      "neo4j-ten-traps",
       "neo4j-thinking-in-graphs",
       "node-embeddings-fastrp-node2vec-graphsage",
       "ontology-to-agent-toolbox",
@@ -17609,13 +17926,8 @@
       "production-graph-stack-agents-mcp-ontologies",
       "tbox-abox-schema-facts-distinction"
     ],
-    "gcp": [
-      "dont-reinvent-the-agent-open-source-composition",
-      "enterprise-graph-mcp-architecture-gcp",
-      "google-cloud-next-2026-agent-native-stack",
-      "neo4j-deployment-on-gcp",
-      "neo4j-graph-governance",
-      "ontology-production-pipeline-gcp"
+    "neo4j-graphrag": [
+      "neo4j-graphrag-and-agents"
     ],
     "mcp": [
       "agent-golden-paths-multi-tenancy",
@@ -17630,19 +17942,44 @@
       "mcp-registry-gateway-tool-plane",
       "model-context-protocol",
       "neo4j-graph-governance",
+      "neo4j-graphrag-and-agents",
       "production-graph-stack-agents-mcp-ontologies"
     ],
-    "kubernetes": [
-      "agent-golden-paths-multi-tenancy",
-      "agent-runtime-sessions-state-topology",
-      "neo4j-deployment-on-gcp"
+    "looker": [
+      "lookml-semantic-layer-data-modeling",
+      "neo4j-semantic-layer-ontologies"
+    ],
+    "knowledge-catalog": [
+      "neo4j-semantic-layer-ontologies"
+    ],
+    "gds": [
+      "centrality-communities-in-practice",
+      "graph-analytics-gds-execution-model",
+      "graph-fraud-detection-rings-synthetic-identity",
+      "neo4j-graph-analytics-gds",
+      "node-embeddings-fastrp-node2vec-graphsage",
+      "organizational-network-analysis-company-graph"
     ],
     "bigquery": [
       "apache-ossie-open-semantic-stack",
       "enterprise-agent-memory-continuity-adk-geap",
       "lookml-semantic-layer-data-modeling",
+      "neo4j-graph-analytics-gds",
       "neo4j-ingestion-and-curation-gcp",
       "neo4j-thinking-in-graphs"
+    ],
+    "gcp": [
+      "dont-reinvent-the-agent-open-source-composition",
+      "enterprise-graph-mcp-architecture-gcp",
+      "google-cloud-next-2026-agent-native-stack",
+      "neo4j-deployment-on-gcp",
+      "neo4j-graph-governance",
+      "ontology-production-pipeline-gcp"
+    ],
+    "kubernetes": [
+      "agent-golden-paths-multi-tenancy",
+      "agent-runtime-sessions-state-topology",
+      "neo4j-deployment-on-gcp"
     ],
     "dataflow": [
       "neo4j-ingestion-and-curation-gcp"
@@ -17796,13 +18133,6 @@
     ],
     "model-armor": [
       "agent-platform-control-plane-data-plane"
-    ],
-    "gds": [
-      "centrality-communities-in-practice",
-      "graph-analytics-gds-execution-model",
-      "graph-fraud-detection-rings-synthetic-identity",
-      "node-embeddings-fastrp-node2vec-graphsage",
-      "organizational-network-analysis-company-graph"
     ],
     "xgboost": [
       "graph-fraud-detection-rings-synthetic-identity"
@@ -18007,9 +18337,6 @@
       "ontologies-building-knowledge-bases",
       "tbox-abox-schema-facts-distinction"
     ],
-    "looker": [
-      "lookml-semantic-layer-data-modeling"
-    ],
     "lookml": [
       "lookml-semantic-layer-data-modeling"
     ],
@@ -18031,10 +18358,14 @@
       "knowledge-graphs-practice",
       "modular-ontologies-core-domains-pattern",
       "neo4j-deployment-on-gcp",
+      "neo4j-graph-analytics-gds",
       "neo4j-graph-governance",
+      "neo4j-graphrag-and-agents",
       "neo4j-ingestion-and-curation-gcp",
       "neo4j-modeling-for-production",
       "neo4j-scaling-and-limits",
+      "neo4j-semantic-layer-ontologies",
+      "neo4j-ten-traps",
       "neo4j-thinking-in-graphs",
       "node-embeddings-fastrp-node2vec-graphsage",
       "ontology-grounded-rag-chunks-in-nodes",
@@ -18042,23 +18373,83 @@
       "populating-knowledge-graph-llms-banking",
       "tbox-abox-schema-facts-distinction"
     ],
-    "Performance": [
-      "computational-resources-ml",
-      "files-under-the-hood",
-      "llm-caching-four-layers",
-      "mamba-selective-state-spaces",
-      "ml-libraries-under-the-hood",
+    "Best Practices": [
+      "100-posts-knowledge-graph-retrospective",
+      "adk-graph-workflows-deterministic-orchestration",
+      "agent-architecture-and-orchestration",
+      "agent-architectures-productive-patterns",
+      "agent-authentication-oauth-mcp-identity",
+      "agent-engineering-disciplines",
+      "agent-golden-paths-multi-tenancy",
+      "agent-graph-layer-why-grep-embeddings-fell-short",
+      "agent-guardrails-field-guide",
+      "agent-harness-build-fork-adopt-yc-qm",
+      "agent-integration-protocols-mcp-and-a2a",
+      "agent-memory-and-retrieval-embeddings-to-rag",
+      "agent-platform-control-plane-data-plane",
+      "agent-runtime-sessions-state-topology",
+      "application-data-flow-replicas-backups",
+      "centrality-communities-in-practice",
+      "choosing-a-graph-engine-2026",
+      "claude-certified-architect-professional-exam-guide",
+      "claude-certified-associate-exam-guide",
+      "claude-certified-developer-exam-guide",
+      "dama-dmbok-data-governance",
+      "dataiku-enterprise-data-ai-ecosystem",
+      "debugging-adk-agent-flows",
+      "dev-environments-for-ai-teams",
+      "dont-reinvent-the-agent-open-source-composition",
+      "em-never-goes-down",
+      "enterprise-agent-governance-lifecycle",
+      "enterprise-agent-memory-continuity-adk-geap",
+      "enterprise-agents-governance-security-business",
+      "enterprise-ai-platform-selection",
+      "experiment-tracking-mlops",
+      "finops-llm-agents-token-economics",
+      "foundations-of-agentic-ai-llms-to-agents",
+      "gemini-knowledge-catalog-workshop",
+      "git-and-github-complete-guide",
+      "google-cloud-certifications-2026-roadmap",
+      "gql-standard-cypher-sqlpgq",
+      "graph-analytics-gds-execution-model",
+      "graph-engine-internals-index-free-adjacency",
+      "graph-fraud-detection-rings-synthetic-identity",
+      "graph-layer-in-production-mcp-build-vs-buy",
+      "graph-memory-temporal-agents-graphiti-cognee",
+      "knowledge-as-a-product",
+      "knowledge-catalog-vs-ontologies",
+      "lookml-semantic-layer-data-modeling",
+      "magnifica-humanitas-ai-encyclical-analysis",
+      "mcp-registry-gateway-tool-plane",
+      "migrating-adk-1x-to-2x",
+      "ml-cert-review-part-1-foundations",
+      "ml-cert-review-part-2-deep-learning-and-beyond",
+      "ml-metrics-evaluation-monitoring",
+      "modular-ontologies-core-domains-pattern",
+      "neo4j-deployment-on-gcp",
+      "neo4j-graph-analytics-gds",
+      "neo4j-graph-governance",
+      "neo4j-modeling-for-production",
       "neo4j-scaling-and-limits",
+      "neo4j-ten-traps",
+      "neo4j-thinking-in-graphs",
+      "no-free-lunch-theorem",
+      "openclaw-vs-hermes-self-hosted-agent-comparison",
+      "operating-agents-eval-observability-scale",
+      "organizational-network-analysis-company-graph",
       "python-beyond-the-basics",
-      "pytorch-tensorflow-deep-learning-frameworks",
-      "redis-for-ai-buy-vs-build-gcp",
-      "scaling-laws-neural-language-models",
-      "sql-pandas-pyspark-duckdb",
-      "vector-db-benchmarks"
-    ],
-    "Scalability": [
-      "neo4j-scaling-and-limits",
-      "senior-product-engineering-scale-prioritization-architecture"
+      "querying-code-graphs-blast-radius-localization",
+      "repo-to-graph-ast-vs-llm-extraction",
+      "sandboxing-agents-microvm-gvisor",
+      "senior-api-design-contracts-versioning-dx",
+      "senior-data-modeling-query-patterns-database-design",
+      "senior-distributed-theory-cap-pacelc-tradeoffs",
+      "senior-infrastructure-distributed-systems-failure-networking",
+      "senior-product-engineering-scale-prioritization-architecture",
+      "software-engineering-classics",
+      "stack-recommendations-after-100-posts",
+      "structuring-ml-projects",
+      "terraform-infrastructure-as-code"
     ],
     "Graph Databases": [
       "centrality-communities-in-practice",
@@ -18071,9 +18462,443 @@
       "neo4j-deployment-on-gcp",
       "neo4j-modeling-for-production",
       "neo4j-scaling-and-limits",
+      "neo4j-ten-traps",
       "neo4j-thinking-in-graphs",
       "node-embeddings-fastrp-node2vec-graphsage",
       "spanner-graph-for-knowledge-and-agents"
+    ],
+    "Data Modeling": [
+      "apache-ossie-open-semantic-stack",
+      "dama-dmbok-data-governance",
+      "dbt-analytics-engineering",
+      "dimensional-modeling-kimball",
+      "lakehouse-architecture",
+      "lookml-semantic-layer-data-modeling",
+      "neo4j-modeling-for-production",
+      "neo4j-ten-traps",
+      "neo4j-thinking-in-graphs",
+      "ontologies-building-knowledge-bases",
+      "senior-data-modeling-query-patterns-database-design",
+      "spanner-graph-for-knowledge-and-agents"
+    ],
+    "Security": [
+      "agent-authentication-oauth-mcp-identity",
+      "agent-guardrails-field-guide",
+      "agent-platform-control-plane-data-plane",
+      "bank-grade-agent-security-iam-gateways",
+      "enterprise-agents-governance-security-business",
+      "mcp-registry-gateway-tool-plane",
+      "neo4j-graph-governance",
+      "neo4j-ten-traps",
+      "network-fundamentals-every-concept",
+      "openclaw-vs-hermes-self-hosted-agent-comparison",
+      "sandboxing-agents-microvm-gvisor"
+    ],
+    "Performance": [
+      "computational-resources-ml",
+      "files-under-the-hood",
+      "llm-caching-four-layers",
+      "mamba-selective-state-spaces",
+      "ml-libraries-under-the-hood",
+      "neo4j-scaling-and-limits",
+      "neo4j-ten-traps",
+      "python-beyond-the-basics",
+      "pytorch-tensorflow-deep-learning-frameworks",
+      "redis-for-ai-buy-vs-build-gcp",
+      "scaling-laws-neural-language-models",
+      "sql-pandas-pyspark-duckdb",
+      "vector-db-benchmarks"
+    ],
+    "GraphRAG": [
+      "knowledge-graphs-practice",
+      "neo4j-graphrag-and-agents",
+      "neo4j-ten-traps",
+      "production-graph-stack-agents-mcp-ontologies",
+      "rag-advanced-patterns"
+    ],
+    "Knowledge Graphs": [
+      "100-posts-knowledge-graph-retrospective",
+      "agent-graph-layer-why-grep-embeddings-fell-short",
+      "agent-memory-and-retrieval-embeddings-to-rag",
+      "apache-ossie-open-semantic-stack",
+      "centrality-communities-in-practice",
+      "choosing-a-graph-engine-2026",
+      "defining-the-knowledge-stack",
+      "enterprise-graph-mcp-architecture-gcp",
+      "enterprise-knowledge-bases",
+      "gemini-enterprise-knowledge-catalog-deep-dive",
+      "gql-standard-cypher-sqlpgq",
+      "graph-analytics-gds-execution-model",
+      "graph-engine-internals-index-free-adjacency",
+      "graph-fraud-detection-rings-synthetic-identity",
+      "graph-layer-in-production-mcp-build-vs-buy",
+      "graph-memory-temporal-agents-graphiti-cognee",
+      "graph-neural-networks-learning-structured-data",
+      "knowledge-as-a-product",
+      "knowledge-catalog-vs-ontologies",
+      "knowledge-graphs-practice",
+      "modular-ontologies-core-domains-pattern",
+      "neo4j-graph-analytics-gds",
+      "neo4j-graph-governance",
+      "neo4j-graphrag-and-agents",
+      "neo4j-ingestion-and-curation-gcp",
+      "neo4j-modeling-for-production",
+      "neo4j-semantic-layer-ontologies",
+      "neo4j-ten-traps",
+      "neo4j-thinking-in-graphs",
+      "network-science-communities-centrality",
+      "node-embeddings-fastrp-node2vec-graphsage",
+      "ontologies-building-knowledge-bases",
+      "ontology-grounded-rag-chunks-in-nodes",
+      "ontology-production-pipeline-gcp",
+      "ontology-to-agent-toolbox",
+      "organizational-network-analysis-company-graph",
+      "pagerank-eigenvectors",
+      "populating-knowledge-graph-llms-banking",
+      "production-graph-stack-agents-mcp-ontologies",
+      "query-routing-agent-decisions",
+      "querying-code-graphs-blast-radius-localization",
+      "repo-to-graph-ast-vs-llm-extraction",
+      "spanner-graph-for-knowledge-and-agents",
+      "tbox-abox-schema-facts-distinction"
+    ],
+    "Banking": [
+      "modular-ontologies-core-domains-pattern",
+      "neo4j-deployment-on-gcp",
+      "neo4j-graph-analytics-gds",
+      "neo4j-graph-governance",
+      "neo4j-graphrag-and-agents",
+      "neo4j-ingestion-and-curation-gcp",
+      "neo4j-modeling-for-production",
+      "neo4j-scaling-and-limits",
+      "neo4j-semantic-layer-ontologies",
+      "neo4j-ten-traps",
+      "neo4j-thinking-in-graphs",
+      "populating-knowledge-graph-llms-banking",
+      "tbox-abox-schema-facts-distinction"
+    ],
+    "Enterprise Data": [
+      "dama-dmbok-data-governance",
+      "data-silos-breaking-information-barriers",
+      "neo4j-graph-governance",
+      "neo4j-modeling-for-production",
+      "neo4j-ten-traps",
+      "neo4j-thinking-in-graphs",
+      "ontologies-building-knowledge-bases",
+      "organizational-network-analysis-company-graph"
+    ],
+    "RAG": [
+      "agent-engineering-disciplines",
+      "agent-graph-layer-why-grep-embeddings-fell-short",
+      "agent-memory-and-retrieval-embeddings-to-rag",
+      "ai-poc-enterprise-evaluation",
+      "comparing-knowledge-bases-semantic-overlap",
+      "defining-the-knowledge-stack",
+      "document-processing-ocr-layout",
+      "enterprise-agent-memory-continuity-adk-geap",
+      "enterprise-agents-governance-security-business",
+      "enterprise-knowledge-bases",
+      "fine-tuning-embeddings",
+      "gcp-ai-stack-vertex-alloydb-knowledge-pipeline",
+      "gemini-enterprise-knowledge-catalog-deep-dive",
+      "google-cloud-next-2026-agent-native-stack",
+      "graph-layer-in-production-mcp-build-vs-buy",
+      "graph-memory-temporal-agents-graphiti-cognee",
+      "knowledge-as-a-product",
+      "knowledge-base-curation",
+      "knowledge-catalog-vs-ontologies",
+      "llamaindex-langchain-llm-frameworks",
+      "llm-benchmarks",
+      "llm-caching-four-layers",
+      "mcp-server-nl-to-powerbi-dashboard",
+      "mteb-embedding-benchmarks",
+      "neo4j-graphrag-and-agents",
+      "ontology-grounded-rag-chunks-in-nodes",
+      "ontology-to-agent-toolbox",
+      "operating-agents-eval-observability-scale",
+      "production-graph-stack-agents-mcp-ontologies",
+      "query-routing-agent-decisions",
+      "querying-code-graphs-blast-radius-localization",
+      "rag-advanced-patterns",
+      "rag-building-production-systems",
+      "rag-retrieval-augmented-generation",
+      "ragas-evaluating-rag",
+      "repo-to-graph-ast-vs-llm-extraction",
+      "stack-recommendations-after-100-posts",
+      "vector-databases-indexes-to-vertex-search",
+      "vector-db-benchmarks"
+    ],
+    "Agents": [
+      "adk-advanced-evolution-of-agent-engineering",
+      "adk-graph-workflows-deterministic-orchestration",
+      "agent-architecture-and-orchestration",
+      "agent-architectures-productive-patterns",
+      "agent-authentication-oauth-mcp-identity",
+      "agent-engineering-disciplines",
+      "agent-golden-paths-multi-tenancy",
+      "agent-graph-layer-why-grep-embeddings-fell-short",
+      "agent-guardrails-field-guide",
+      "agent-harness-build-fork-adopt-yc-qm",
+      "agent-integration-protocols-mcp-and-a2a",
+      "agent-memory-and-retrieval-embeddings-to-rag",
+      "agent-platform-control-plane-data-plane",
+      "agent-runtime-sessions-state-topology",
+      "apache-ossie-open-semantic-stack",
+      "bank-grade-agent-security-iam-gateways",
+      "claude-certified-architect-professional-exam-guide",
+      "claude-certified-associate-exam-guide",
+      "claude-certified-developer-exam-guide",
+      "claude-code-complete-guide",
+      "debugging-adk-agent-flows",
+      "dont-reinvent-the-agent-open-source-composition",
+      "enterprise-agent-governance-lifecycle",
+      "enterprise-agent-memory-continuity-adk-geap",
+      "enterprise-agents-governance-security-business",
+      "enterprise-graph-mcp-architecture-gcp",
+      "enterprise-knowledge-bases",
+      "finops-llm-agents-token-economics",
+      "foundations-of-agentic-ai-llms-to-agents",
+      "gemini-enterprise-knowledge-catalog-deep-dive",
+      "google-adk-agent-development-deep-dive",
+      "google-cloud-next-2026-agent-native-stack",
+      "graph-layer-in-production-mcp-build-vs-buy",
+      "graph-memory-temporal-agents-graphiti-cognee",
+      "hermes-self-improving-agent-persistent-memory",
+      "knowledge-catalog-vs-ontologies",
+      "langgraph-multi-agent-workflows",
+      "llamaindex-langchain-llm-frameworks",
+      "magnifica-humanitas-ai-encyclical-analysis",
+      "mcp-production-enterprise",
+      "mcp-registry-gateway-tool-plane",
+      "mcp-server-nl-to-powerbi-dashboard",
+      "migrating-adk-1x-to-2x",
+      "model-context-protocol",
+      "neo4j-graphrag-and-agents",
+      "ontology-to-agent-toolbox",
+      "openclaw-anatomy-viral-agent-platform",
+      "openclaw-vs-hermes-self-hosted-agent-comparison",
+      "operating-agents-eval-observability-scale",
+      "production-graph-stack-agents-mcp-ontologies",
+      "production-llm-agents-patterns",
+      "query-routing-agent-decisions",
+      "querying-code-graphs-blast-radius-localization",
+      "rag-advanced-patterns",
+      "redis-for-ai-buy-vs-build-gcp",
+      "repo-to-graph-ast-vs-llm-extraction",
+      "sandboxing-agents-microvm-gvisor",
+      "spanner-graph-for-knowledge-and-agents",
+      "stack-recommendations-after-100-posts",
+      "text-to-sql"
+    ],
+    "MCP": [
+      "agent-authentication-oauth-mcp-identity",
+      "agent-integration-protocols-mcp-and-a2a",
+      "bank-grade-agent-security-iam-gateways",
+      "claude-certified-developer-exam-guide",
+      "claude-code-complete-guide",
+      "comparing-knowledge-bases-semantic-overlap",
+      "defining-the-knowledge-stack",
+      "enterprise-knowledge-bases",
+      "gemini-enterprise-knowledge-catalog-deep-dive",
+      "google-cloud-next-2026-agent-native-stack",
+      "mcp-production-enterprise",
+      "mcp-server-nl-to-powerbi-dashboard",
+      "model-context-protocol",
+      "neo4j-graph-governance",
+      "neo4j-graphrag-and-agents",
+      "production-llm-agents-patterns"
+    ],
+    "Vector Databases": [
+      "agent-graph-layer-why-grep-embeddings-fell-short",
+      "agent-memory-and-retrieval-embeddings-to-rag",
+      "ai-poc-enterprise-evaluation",
+      "comparing-knowledge-bases-semantic-overlap",
+      "defining-the-knowledge-stack",
+      "dont-reinvent-the-agent-open-source-composition",
+      "enterprise-knowledge-bases",
+      "gcp-ai-stack-vertex-alloydb-knowledge-pipeline",
+      "graph-memory-temporal-agents-graphiti-cognee",
+      "multimodal-embeddings-metric-problem",
+      "neo4j-graphrag-and-agents",
+      "ontology-grounded-rag-chunks-in-nodes",
+      "openclaw-anatomy-viral-agent-platform",
+      "production-graph-stack-agents-mcp-ontologies",
+      "query-routing-agent-decisions",
+      "rag-building-production-systems",
+      "rag-retrieval-augmented-generation",
+      "redis-for-ai-buy-vs-build-gcp",
+      "stack-recommendations-after-100-posts",
+      "the-representation-has-a-shape",
+      "vector-databases-indexes-to-vertex-search",
+      "vector-db-benchmarks"
+    ],
+    "GCP": [
+      "adk-advanced-evolution-of-agent-engineering",
+      "adk-graph-workflows-deterministic-orchestration",
+      "bank-grade-agent-security-iam-gateways",
+      "cloud-ml-infrastructure",
+      "debugging-adk-agent-flows",
+      "dev-environments-for-ai-teams",
+      "dont-reinvent-the-agent-open-source-composition",
+      "enterprise-agent-governance-lifecycle",
+      "enterprise-graph-mcp-architecture-gcp",
+      "gcp-ai-stack-vertex-alloydb-knowledge-pipeline",
+      "gemini-knowledge-catalog-workshop",
+      "google-cloud-certifications-2026-roadmap",
+      "google-cloud-next-2026-agent-native-stack",
+      "knowledge-as-a-product",
+      "knowledge-catalog-vs-ontologies",
+      "lookml-semantic-layer-data-modeling",
+      "migrating-adk-1x-to-2x",
+      "neo4j-deployment-on-gcp",
+      "neo4j-graph-analytics-gds",
+      "neo4j-graph-governance",
+      "neo4j-graphrag-and-agents",
+      "neo4j-ingestion-and-curation-gcp",
+      "neo4j-scaling-and-limits",
+      "neo4j-semantic-layer-ontologies",
+      "neo4j-thinking-in-graphs",
+      "ontology-production-pipeline-gcp",
+      "redis-for-ai-buy-vs-build-gcp",
+      "spanner-graph-for-knowledge-and-agents",
+      "terraform-infrastructure-as-code",
+      "vector-databases-indexes-to-vertex-search",
+      "vertex-ai-gcp-ml-platform-cli"
+    ],
+    "Google ADK": [
+      "adk-advanced-evolution-of-agent-engineering",
+      "adk-graph-workflows-deterministic-orchestration",
+      "debugging-adk-agent-flows",
+      "enterprise-agent-memory-continuity-adk-geap",
+      "gemini-enterprise-knowledge-catalog-deep-dive",
+      "google-adk-agent-development-deep-dive",
+      "google-cloud-next-2026-agent-native-stack",
+      "migrating-adk-1x-to-2x",
+      "neo4j-graphrag-and-agents"
+    ],
+    "Enterprise AI": [
+      "agent-golden-paths-multi-tenancy",
+      "agent-platform-control-plane-data-plane",
+      "agent-runtime-sessions-state-topology",
+      "ai-poc-enterprise-evaluation",
+      "bank-grade-agent-security-iam-gateways",
+      "claude-certified-architect-professional-exam-guide",
+      "dama-dmbok-data-governance",
+      "data-silos-breaking-information-barriers",
+      "dataiku-enterprise-data-ai-ecosystem",
+      "enterprise-agent-governance-lifecycle",
+      "enterprise-agents-governance-security-business",
+      "enterprise-ai-platform-selection",
+      "enterprise-knowledge-bases",
+      "finops-llm-agents-token-economics",
+      "gemini-knowledge-catalog-workshop",
+      "knowledge-as-a-product",
+      "magnifica-humanitas-ai-encyclical-analysis",
+      "mcp-production-enterprise",
+      "mcp-registry-gateway-tool-plane",
+      "neo4j-graphrag-and-agents",
+      "neo4j-semantic-layer-ontologies"
+    ],
+    "Ontologies": [
+      "apache-ossie-open-semantic-stack",
+      "defining-the-knowledge-stack",
+      "knowledge-catalog-vs-ontologies",
+      "knowledge-graphs-practice",
+      "neo4j-semantic-layer-ontologies",
+      "ontologies-building-knowledge-bases",
+      "ontology-grounded-rag-chunks-in-nodes",
+      "ontology-to-agent-toolbox",
+      "populating-knowledge-graph-llms-banking",
+      "production-graph-stack-agents-mcp-ontologies",
+      "spanner-graph-for-knowledge-and-agents"
+    ],
+    "Semantic Web": [
+      "knowledge-catalog-vs-ontologies",
+      "neo4j-semantic-layer-ontologies",
+      "ontologies-building-knowledge-bases"
+    ],
+    "Metadata": [
+      "apache-ossie-open-semantic-stack",
+      "dama-dmbok-data-governance",
+      "gemini-knowledge-catalog-workshop",
+      "neo4j-semantic-layer-ontologies"
+    ],
+    "Data Governance": [
+      "agent-golden-paths-multi-tenancy",
+      "apache-ossie-open-semantic-stack",
+      "application-data-flow-replicas-backups",
+      "dama-dmbok-data-governance",
+      "data-silos-breaking-information-barriers",
+      "enterprise-graph-mcp-architecture-gcp",
+      "gemini-knowledge-catalog-workshop",
+      "knowledge-as-a-product",
+      "lookml-semantic-layer-data-modeling",
+      "mcp-registry-gateway-tool-plane",
+      "neo4j-graph-governance",
+      "neo4j-semantic-layer-ontologies",
+      "organizational-network-analysis-company-graph"
+    ],
+    "Knowledge Engineering": [
+      "comparing-knowledge-bases-semantic-overlap",
+      "defining-the-knowledge-stack",
+      "enterprise-knowledge-bases",
+      "gemini-enterprise-knowledge-catalog-deep-dive",
+      "gemini-knowledge-catalog-workshop",
+      "knowledge-base-curation",
+      "knowledge-graphs-practice",
+      "llm-benchmarks",
+      "mteb-embedding-benchmarks",
+      "neo4j-semantic-layer-ontologies",
+      "ontologies-building-knowledge-bases",
+      "rag-advanced-patterns",
+      "vector-db-benchmarks"
+    ],
+    "Graph Theory": [
+      "100-posts-knowledge-graph-retrospective",
+      "centrality-communities-in-practice",
+      "graph-analytics-gds-execution-model",
+      "graph-fraud-detection-rings-synthetic-identity",
+      "graph-neural-networks-learning-structured-data",
+      "graph-theory-mathematics-of-connections",
+      "neo4j-graph-analytics-gds",
+      "network-science-communities-centrality",
+      "node-embeddings-fastrp-node2vec-graphsage",
+      "organizational-network-analysis-company-graph",
+      "pagerank-eigenvectors",
+      "querying-code-graphs-blast-radius-localization"
+    ],
+    "Fraud Detection": [
+      "benfords-law",
+      "graph-neural-networks-learning-structured-data",
+      "neo4j-graph-analytics-gds"
+    ],
+    "Entity Resolution": [
+      "comparing-knowledge-bases-semantic-overlap",
+      "neo4j-graph-analytics-gds",
+      "neo4j-ingestion-and-curation-gcp",
+      "populating-knowledge-graph-llms-banking"
+    ],
+    "BigQuery": [
+      "enterprise-agent-memory-continuity-adk-geap",
+      "neo4j-graph-analytics-gds",
+      "neo4j-ingestion-and-curation-gcp",
+      "neo4j-thinking-in-graphs",
+      "sql-pandas-pyspark-duckdb",
+      "text-to-sql"
+    ],
+    "Data Science": [
+      "benfords-law",
+      "centrality-communities-in-practice",
+      "dataiku-enterprise-data-ai-ecosystem",
+      "em-never-goes-down",
+      "graph-fraud-detection-rings-synthetic-identity",
+      "neo4j-graph-analytics-gds",
+      "network-science-communities-centrality",
+      "organizational-network-analysis-company-graph"
+    ],
+    "Scalability": [
+      "neo4j-scaling-and-limits",
+      "senior-product-engineering-scale-prioritization-architecture"
     ],
     "Data Architecture": [
       "agent-platform-control-plane-data-plane",
@@ -18149,149 +18974,6 @@
       "terraform-infrastructure-as-code",
       "vector-db-benchmarks"
     ],
-    "Best Practices": [
-      "100-posts-knowledge-graph-retrospective",
-      "adk-graph-workflows-deterministic-orchestration",
-      "agent-architecture-and-orchestration",
-      "agent-architectures-productive-patterns",
-      "agent-authentication-oauth-mcp-identity",
-      "agent-engineering-disciplines",
-      "agent-golden-paths-multi-tenancy",
-      "agent-graph-layer-why-grep-embeddings-fell-short",
-      "agent-guardrails-field-guide",
-      "agent-harness-build-fork-adopt-yc-qm",
-      "agent-integration-protocols-mcp-and-a2a",
-      "agent-memory-and-retrieval-embeddings-to-rag",
-      "agent-platform-control-plane-data-plane",
-      "agent-runtime-sessions-state-topology",
-      "application-data-flow-replicas-backups",
-      "centrality-communities-in-practice",
-      "choosing-a-graph-engine-2026",
-      "claude-certified-architect-professional-exam-guide",
-      "claude-certified-associate-exam-guide",
-      "claude-certified-developer-exam-guide",
-      "dama-dmbok-data-governance",
-      "dataiku-enterprise-data-ai-ecosystem",
-      "debugging-adk-agent-flows",
-      "dev-environments-for-ai-teams",
-      "dont-reinvent-the-agent-open-source-composition",
-      "em-never-goes-down",
-      "enterprise-agent-governance-lifecycle",
-      "enterprise-agent-memory-continuity-adk-geap",
-      "enterprise-agents-governance-security-business",
-      "enterprise-ai-platform-selection",
-      "experiment-tracking-mlops",
-      "finops-llm-agents-token-economics",
-      "foundations-of-agentic-ai-llms-to-agents",
-      "gemini-knowledge-catalog-workshop",
-      "git-and-github-complete-guide",
-      "google-cloud-certifications-2026-roadmap",
-      "gql-standard-cypher-sqlpgq",
-      "graph-analytics-gds-execution-model",
-      "graph-engine-internals-index-free-adjacency",
-      "graph-fraud-detection-rings-synthetic-identity",
-      "graph-layer-in-production-mcp-build-vs-buy",
-      "graph-memory-temporal-agents-graphiti-cognee",
-      "knowledge-as-a-product",
-      "knowledge-catalog-vs-ontologies",
-      "lookml-semantic-layer-data-modeling",
-      "magnifica-humanitas-ai-encyclical-analysis",
-      "mcp-registry-gateway-tool-plane",
-      "migrating-adk-1x-to-2x",
-      "ml-cert-review-part-1-foundations",
-      "ml-cert-review-part-2-deep-learning-and-beyond",
-      "ml-metrics-evaluation-monitoring",
-      "modular-ontologies-core-domains-pattern",
-      "neo4j-deployment-on-gcp",
-      "neo4j-graph-governance",
-      "neo4j-modeling-for-production",
-      "neo4j-scaling-and-limits",
-      "neo4j-thinking-in-graphs",
-      "no-free-lunch-theorem",
-      "openclaw-vs-hermes-self-hosted-agent-comparison",
-      "operating-agents-eval-observability-scale",
-      "organizational-network-analysis-company-graph",
-      "python-beyond-the-basics",
-      "querying-code-graphs-blast-radius-localization",
-      "repo-to-graph-ast-vs-llm-extraction",
-      "sandboxing-agents-microvm-gvisor",
-      "senior-api-design-contracts-versioning-dx",
-      "senior-data-modeling-query-patterns-database-design",
-      "senior-distributed-theory-cap-pacelc-tradeoffs",
-      "senior-infrastructure-distributed-systems-failure-networking",
-      "senior-product-engineering-scale-prioritization-architecture",
-      "software-engineering-classics",
-      "stack-recommendations-after-100-posts",
-      "structuring-ml-projects",
-      "terraform-infrastructure-as-code"
-    ],
-    "Banking": [
-      "modular-ontologies-core-domains-pattern",
-      "neo4j-deployment-on-gcp",
-      "neo4j-graph-governance",
-      "neo4j-ingestion-and-curation-gcp",
-      "neo4j-modeling-for-production",
-      "neo4j-scaling-and-limits",
-      "neo4j-thinking-in-graphs",
-      "populating-knowledge-graph-llms-banking",
-      "tbox-abox-schema-facts-distinction"
-    ],
-    "GCP": [
-      "adk-advanced-evolution-of-agent-engineering",
-      "adk-graph-workflows-deterministic-orchestration",
-      "bank-grade-agent-security-iam-gateways",
-      "cloud-ml-infrastructure",
-      "debugging-adk-agent-flows",
-      "dev-environments-for-ai-teams",
-      "dont-reinvent-the-agent-open-source-composition",
-      "enterprise-agent-governance-lifecycle",
-      "enterprise-graph-mcp-architecture-gcp",
-      "gcp-ai-stack-vertex-alloydb-knowledge-pipeline",
-      "gemini-knowledge-catalog-workshop",
-      "google-cloud-certifications-2026-roadmap",
-      "google-cloud-next-2026-agent-native-stack",
-      "knowledge-as-a-product",
-      "knowledge-catalog-vs-ontologies",
-      "lookml-semantic-layer-data-modeling",
-      "migrating-adk-1x-to-2x",
-      "neo4j-deployment-on-gcp",
-      "neo4j-graph-governance",
-      "neo4j-ingestion-and-curation-gcp",
-      "neo4j-scaling-and-limits",
-      "neo4j-thinking-in-graphs",
-      "ontology-production-pipeline-gcp",
-      "redis-for-ai-buy-vs-build-gcp",
-      "spanner-graph-for-knowledge-and-agents",
-      "terraform-infrastructure-as-code",
-      "vector-databases-indexes-to-vertex-search",
-      "vertex-ai-gcp-ml-platform-cli"
-    ],
-    "Data Governance": [
-      "agent-golden-paths-multi-tenancy",
-      "apache-ossie-open-semantic-stack",
-      "application-data-flow-replicas-backups",
-      "dama-dmbok-data-governance",
-      "data-silos-breaking-information-barriers",
-      "enterprise-graph-mcp-architecture-gcp",
-      "gemini-knowledge-catalog-workshop",
-      "knowledge-as-a-product",
-      "lookml-semantic-layer-data-modeling",
-      "mcp-registry-gateway-tool-plane",
-      "neo4j-graph-governance",
-      "organizational-network-analysis-company-graph"
-    ],
-    "Security": [
-      "agent-authentication-oauth-mcp-identity",
-      "agent-guardrails-field-guide",
-      "agent-platform-control-plane-data-plane",
-      "bank-grade-agent-security-iam-gateways",
-      "enterprise-agents-governance-security-business",
-      "mcp-registry-gateway-tool-plane",
-      "neo4j-graph-governance",
-      "network-fundamentals-every-concept",
-      "openclaw-vs-hermes-self-hosted-agent-comparison",
-      "sandboxing-agents-microvm-gvisor"
-    ],
     "AI Governance": [
       "bank-grade-agent-security-iam-gateways",
       "claude-certified-architect-professional-exam-guide",
@@ -18302,74 +18984,6 @@
       "enterprise-ai-platform-selection",
       "magnifica-humanitas-ai-encyclical-analysis",
       "neo4j-graph-governance"
-    ],
-    "Knowledge Graphs": [
-      "100-posts-knowledge-graph-retrospective",
-      "agent-graph-layer-why-grep-embeddings-fell-short",
-      "agent-memory-and-retrieval-embeddings-to-rag",
-      "apache-ossie-open-semantic-stack",
-      "centrality-communities-in-practice",
-      "choosing-a-graph-engine-2026",
-      "defining-the-knowledge-stack",
-      "enterprise-graph-mcp-architecture-gcp",
-      "enterprise-knowledge-bases",
-      "gemini-enterprise-knowledge-catalog-deep-dive",
-      "gql-standard-cypher-sqlpgq",
-      "graph-analytics-gds-execution-model",
-      "graph-engine-internals-index-free-adjacency",
-      "graph-fraud-detection-rings-synthetic-identity",
-      "graph-layer-in-production-mcp-build-vs-buy",
-      "graph-memory-temporal-agents-graphiti-cognee",
-      "graph-neural-networks-learning-structured-data",
-      "knowledge-as-a-product",
-      "knowledge-catalog-vs-ontologies",
-      "knowledge-graphs-practice",
-      "modular-ontologies-core-domains-pattern",
-      "neo4j-graph-governance",
-      "neo4j-ingestion-and-curation-gcp",
-      "neo4j-modeling-for-production",
-      "neo4j-thinking-in-graphs",
-      "network-science-communities-centrality",
-      "node-embeddings-fastrp-node2vec-graphsage",
-      "ontologies-building-knowledge-bases",
-      "ontology-grounded-rag-chunks-in-nodes",
-      "ontology-production-pipeline-gcp",
-      "ontology-to-agent-toolbox",
-      "organizational-network-analysis-company-graph",
-      "pagerank-eigenvectors",
-      "populating-knowledge-graph-llms-banking",
-      "production-graph-stack-agents-mcp-ontologies",
-      "query-routing-agent-decisions",
-      "querying-code-graphs-blast-radius-localization",
-      "repo-to-graph-ast-vs-llm-extraction",
-      "spanner-graph-for-knowledge-and-agents",
-      "tbox-abox-schema-facts-distinction"
-    ],
-    "Enterprise Data": [
-      "dama-dmbok-data-governance",
-      "data-silos-breaking-information-barriers",
-      "neo4j-graph-governance",
-      "neo4j-modeling-for-production",
-      "neo4j-thinking-in-graphs",
-      "ontologies-building-knowledge-bases",
-      "organizational-network-analysis-company-graph"
-    ],
-    "MCP": [
-      "agent-authentication-oauth-mcp-identity",
-      "agent-integration-protocols-mcp-and-a2a",
-      "bank-grade-agent-security-iam-gateways",
-      "claude-certified-developer-exam-guide",
-      "claude-code-complete-guide",
-      "comparing-knowledge-bases-semantic-overlap",
-      "defining-the-knowledge-stack",
-      "enterprise-knowledge-bases",
-      "gemini-enterprise-knowledge-catalog-deep-dive",
-      "google-cloud-next-2026-agent-native-stack",
-      "mcp-production-enterprise",
-      "mcp-server-nl-to-powerbi-dashboard",
-      "model-context-protocol",
-      "neo4j-graph-governance",
-      "production-llm-agents-patterns"
     ],
     "Kubernetes": [
       "agent-runtime-sessions-state-topology",
@@ -18464,18 +19078,6 @@
       "tbox-abox-schema-facts-distinction",
       "text-to-sql"
     ],
-    "BigQuery": [
-      "enterprise-agent-memory-continuity-adk-geap",
-      "neo4j-ingestion-and-curation-gcp",
-      "neo4j-thinking-in-graphs",
-      "sql-pandas-pyspark-duckdb",
-      "text-to-sql"
-    ],
-    "Entity Resolution": [
-      "comparing-knowledge-bases-semantic-overlap",
-      "neo4j-ingestion-and-curation-gcp",
-      "populating-knowledge-graph-llms-banking"
-    ],
     "Data Quality": [
       "application-data-flow-replicas-backups",
       "benfords-law",
@@ -18494,36 +19096,6 @@
     "ETL": [
       "data-engineering-fundamentals",
       "neo4j-ingestion-and-curation-gcp"
-    ],
-    "Data Modeling": [
-      "apache-ossie-open-semantic-stack",
-      "dama-dmbok-data-governance",
-      "dbt-analytics-engineering",
-      "dimensional-modeling-kimball",
-      "lakehouse-architecture",
-      "lookml-semantic-layer-data-modeling",
-      "neo4j-modeling-for-production",
-      "neo4j-thinking-in-graphs",
-      "ontologies-building-knowledge-bases",
-      "senior-data-modeling-query-patterns-database-design",
-      "spanner-graph-for-knowledge-and-agents"
-    ],
-    "Ontologies": [
-      "apache-ossie-open-semantic-stack",
-      "defining-the-knowledge-stack",
-      "knowledge-catalog-vs-ontologies",
-      "knowledge-graphs-practice",
-      "ontologies-building-knowledge-bases",
-      "ontology-grounded-rag-chunks-in-nodes",
-      "ontology-to-agent-toolbox",
-      "populating-knowledge-graph-llms-banking",
-      "production-graph-stack-agents-mcp-ontologies",
-      "spanner-graph-for-knowledge-and-agents"
-    ],
-    "Metadata": [
-      "apache-ossie-open-semantic-stack",
-      "dama-dmbok-data-governance",
-      "gemini-knowledge-catalog-workshop"
     ],
     "Business Intelligence": [
       "apache-ossie-open-semantic-stack",
@@ -18550,67 +19122,6 @@
       "local-llm-inference-tools",
       "openclaw-anatomy-viral-agent-platform",
       "openclaw-vs-hermes-self-hosted-agent-comparison"
-    ],
-    "Agents": [
-      "adk-advanced-evolution-of-agent-engineering",
-      "adk-graph-workflows-deterministic-orchestration",
-      "agent-architecture-and-orchestration",
-      "agent-architectures-productive-patterns",
-      "agent-authentication-oauth-mcp-identity",
-      "agent-engineering-disciplines",
-      "agent-golden-paths-multi-tenancy",
-      "agent-graph-layer-why-grep-embeddings-fell-short",
-      "agent-guardrails-field-guide",
-      "agent-harness-build-fork-adopt-yc-qm",
-      "agent-integration-protocols-mcp-and-a2a",
-      "agent-memory-and-retrieval-embeddings-to-rag",
-      "agent-platform-control-plane-data-plane",
-      "agent-runtime-sessions-state-topology",
-      "apache-ossie-open-semantic-stack",
-      "bank-grade-agent-security-iam-gateways",
-      "claude-certified-architect-professional-exam-guide",
-      "claude-certified-associate-exam-guide",
-      "claude-certified-developer-exam-guide",
-      "claude-code-complete-guide",
-      "debugging-adk-agent-flows",
-      "dont-reinvent-the-agent-open-source-composition",
-      "enterprise-agent-governance-lifecycle",
-      "enterprise-agent-memory-continuity-adk-geap",
-      "enterprise-agents-governance-security-business",
-      "enterprise-graph-mcp-architecture-gcp",
-      "enterprise-knowledge-bases",
-      "finops-llm-agents-token-economics",
-      "foundations-of-agentic-ai-llms-to-agents",
-      "gemini-enterprise-knowledge-catalog-deep-dive",
-      "google-adk-agent-development-deep-dive",
-      "google-cloud-next-2026-agent-native-stack",
-      "graph-layer-in-production-mcp-build-vs-buy",
-      "graph-memory-temporal-agents-graphiti-cognee",
-      "hermes-self-improving-agent-persistent-memory",
-      "knowledge-catalog-vs-ontologies",
-      "langgraph-multi-agent-workflows",
-      "llamaindex-langchain-llm-frameworks",
-      "magnifica-humanitas-ai-encyclical-analysis",
-      "mcp-production-enterprise",
-      "mcp-registry-gateway-tool-plane",
-      "mcp-server-nl-to-powerbi-dashboard",
-      "migrating-adk-1x-to-2x",
-      "model-context-protocol",
-      "ontology-to-agent-toolbox",
-      "openclaw-anatomy-viral-agent-platform",
-      "openclaw-vs-hermes-self-hosted-agent-comparison",
-      "operating-agents-eval-observability-scale",
-      "production-graph-stack-agents-mcp-ontologies",
-      "production-llm-agents-patterns",
-      "query-routing-agent-decisions",
-      "querying-code-graphs-blast-radius-localization",
-      "rag-advanced-patterns",
-      "redis-for-ai-buy-vs-build-gcp",
-      "repo-to-graph-ast-vs-llm-extraction",
-      "sandboxing-agents-microvm-gvisor",
-      "spanner-graph-for-knowledge-and-agents",
-      "stack-recommendations-after-100-posts",
-      "text-to-sql"
     ],
     "Embeddings": [
       "agent-graph-layer-why-grep-embeddings-fell-short",
@@ -18812,29 +19323,6 @@
       "rag-building-production-systems",
       "rag-retrieval-augmented-generation",
       "repo-to-graph-ast-vs-llm-extraction",
-      "the-representation-has-a-shape",
-      "vector-databases-indexes-to-vertex-search",
-      "vector-db-benchmarks"
-    ],
-    "Vector Databases": [
-      "agent-graph-layer-why-grep-embeddings-fell-short",
-      "agent-memory-and-retrieval-embeddings-to-rag",
-      "ai-poc-enterprise-evaluation",
-      "comparing-knowledge-bases-semantic-overlap",
-      "defining-the-knowledge-stack",
-      "dont-reinvent-the-agent-open-source-composition",
-      "enterprise-knowledge-bases",
-      "gcp-ai-stack-vertex-alloydb-knowledge-pipeline",
-      "graph-memory-temporal-agents-graphiti-cognee",
-      "multimodal-embeddings-metric-problem",
-      "ontology-grounded-rag-chunks-in-nodes",
-      "openclaw-anatomy-viral-agent-platform",
-      "production-graph-stack-agents-mcp-ontologies",
-      "query-routing-agent-decisions",
-      "rag-building-production-systems",
-      "rag-retrieval-augmented-generation",
-      "redis-for-ai-buy-vs-build-gcp",
-      "stack-recommendations-after-100-posts",
       "the-representation-has-a-shape",
       "vector-databases-indexes-to-vertex-search",
       "vector-db-benchmarks"
@@ -19104,28 +19592,9 @@
       "rl-algorithm-taxonomy-tour",
       "rlhf-dpo-alignment"
     ],
-    "Data Science": [
-      "benfords-law",
-      "centrality-communities-in-practice",
-      "dataiku-enterprise-data-ai-ecosystem",
-      "em-never-goes-down",
-      "graph-fraud-detection-rings-synthetic-identity",
-      "network-science-communities-centrality",
-      "organizational-network-analysis-company-graph"
-    ],
     "Theory of Computation": [
       "probably-approximately-correct",
       "regex-engines-finite-automata"
-    ],
-    "Google ADK": [
-      "adk-advanced-evolution-of-agent-engineering",
-      "adk-graph-workflows-deterministic-orchestration",
-      "debugging-adk-agent-flows",
-      "enterprise-agent-memory-continuity-adk-geap",
-      "gemini-enterprise-knowledge-catalog-deep-dive",
-      "google-adk-agent-development-deep-dive",
-      "google-cloud-next-2026-agent-native-stack",
-      "migrating-adk-1x-to-2x"
     ],
     "Agentic AI": [
       "adk-advanced-evolution-of-agent-engineering",
@@ -19439,27 +19908,6 @@
       "mcp-registry-gateway-tool-plane",
       "sandboxing-agents-microvm-gvisor"
     ],
-    "Enterprise AI": [
-      "agent-golden-paths-multi-tenancy",
-      "agent-platform-control-plane-data-plane",
-      "agent-runtime-sessions-state-topology",
-      "ai-poc-enterprise-evaluation",
-      "bank-grade-agent-security-iam-gateways",
-      "claude-certified-architect-professional-exam-guide",
-      "dama-dmbok-data-governance",
-      "data-silos-breaking-information-barriers",
-      "dataiku-enterprise-data-ai-ecosystem",
-      "enterprise-agent-governance-lifecycle",
-      "enterprise-agents-governance-security-business",
-      "enterprise-ai-platform-selection",
-      "enterprise-knowledge-bases",
-      "finops-llm-agents-token-economics",
-      "gemini-knowledge-catalog-workshop",
-      "knowledge-as-a-product",
-      "magnifica-humanitas-ai-encyclical-analysis",
-      "mcp-production-enterprise",
-      "mcp-registry-gateway-tool-plane"
-    ],
     "Model Context Protocol": [
       "agent-graph-layer-why-grep-embeddings-fell-short",
       "agent-platform-control-plane-data-plane",
@@ -19486,19 +19934,6 @@
       "senior-distributed-theory-cap-pacelc-tradeoffs",
       "senior-infrastructure-distributed-systems-failure-networking",
       "spanner-graph-for-knowledge-and-agents"
-    ],
-    "Graph Theory": [
-      "100-posts-knowledge-graph-retrospective",
-      "centrality-communities-in-practice",
-      "graph-analytics-gds-execution-model",
-      "graph-fraud-detection-rings-synthetic-identity",
-      "graph-neural-networks-learning-structured-data",
-      "graph-theory-mathematics-of-connections",
-      "network-science-communities-centrality",
-      "node-embeddings-fastrp-node2vec-graphsage",
-      "organizational-network-analysis-company-graph",
-      "pagerank-eigenvectors",
-      "querying-code-graphs-blast-radius-localization"
     ],
     "Benchmarks": [
       "ai-poc-enterprise-evaluation",
@@ -19534,51 +19969,6 @@
       "agent-harness-build-fork-adopt-yc-qm",
       "senior-product-engineering-scale-prioritization-architecture",
       "software-engineering-classics"
-    ],
-    "GraphRAG": [
-      "knowledge-graphs-practice",
-      "production-graph-stack-agents-mcp-ontologies",
-      "rag-advanced-patterns"
-    ],
-    "RAG": [
-      "agent-engineering-disciplines",
-      "agent-graph-layer-why-grep-embeddings-fell-short",
-      "agent-memory-and-retrieval-embeddings-to-rag",
-      "ai-poc-enterprise-evaluation",
-      "comparing-knowledge-bases-semantic-overlap",
-      "defining-the-knowledge-stack",
-      "document-processing-ocr-layout",
-      "enterprise-agent-memory-continuity-adk-geap",
-      "enterprise-agents-governance-security-business",
-      "enterprise-knowledge-bases",
-      "fine-tuning-embeddings",
-      "gcp-ai-stack-vertex-alloydb-knowledge-pipeline",
-      "gemini-enterprise-knowledge-catalog-deep-dive",
-      "google-cloud-next-2026-agent-native-stack",
-      "graph-layer-in-production-mcp-build-vs-buy",
-      "graph-memory-temporal-agents-graphiti-cognee",
-      "knowledge-as-a-product",
-      "knowledge-base-curation",
-      "knowledge-catalog-vs-ontologies",
-      "llamaindex-langchain-llm-frameworks",
-      "llm-benchmarks",
-      "llm-caching-four-layers",
-      "mcp-server-nl-to-powerbi-dashboard",
-      "mteb-embedding-benchmarks",
-      "ontology-grounded-rag-chunks-in-nodes",
-      "ontology-to-agent-toolbox",
-      "operating-agents-eval-observability-scale",
-      "production-graph-stack-agents-mcp-ontologies",
-      "query-routing-agent-decisions",
-      "querying-code-graphs-blast-radius-localization",
-      "rag-advanced-patterns",
-      "rag-building-production-systems",
-      "rag-retrieval-augmented-generation",
-      "ragas-evaluating-rag",
-      "repo-to-graph-ast-vs-llm-extraction",
-      "stack-recommendations-after-100-posts",
-      "vector-databases-indexes-to-vertex-search",
-      "vector-db-benchmarks"
     ],
     "LLMs": [
       "adk-advanced-evolution-of-agent-engineering",
@@ -19867,20 +20257,6 @@
     "Tokenization": [
       "foundations-of-agentic-ai-llms-to-agents"
     ],
-    "Knowledge Engineering": [
-      "comparing-knowledge-bases-semantic-overlap",
-      "defining-the-knowledge-stack",
-      "enterprise-knowledge-bases",
-      "gemini-enterprise-knowledge-catalog-deep-dive",
-      "gemini-knowledge-catalog-workshop",
-      "knowledge-base-curation",
-      "knowledge-graphs-practice",
-      "llm-benchmarks",
-      "mteb-embedding-benchmarks",
-      "ontologies-building-knowledge-bases",
-      "rag-advanced-patterns",
-      "vector-db-benchmarks"
-    ],
     "Knowledge Management": [
       "comparing-knowledge-bases-semantic-overlap",
       "dama-dmbok-data-governance",
@@ -20004,10 +20380,6 @@
       "modular-ontologies-core-domains-pattern",
       "tbox-abox-schema-facts-distinction"
     ],
-    "Semantic Web": [
-      "knowledge-catalog-vs-ontologies",
-      "ontologies-building-knowledge-bases"
-    ],
     "Information Extraction": [
       "populating-knowledge-graph-llms-banking"
     ],
@@ -20067,10 +20439,6 @@
       "algebraic-number-theory-when-factorization-breaks",
       "fermat-n4-infinite-descent",
       "rubiks-cube-group-theory"
-    ],
-    "Fraud Detection": [
-      "benfords-law",
-      "graph-neural-networks-learning-structured-data"
     ],
     "Attention": [
       "attention-is-all-you-need",
@@ -20545,10 +20913,14 @@
       "mteb-embedding-benchmarks",
       "multimodal-embeddings-metric-problem",
       "neo4j-deployment-on-gcp",
+      "neo4j-graph-analytics-gds",
       "neo4j-graph-governance",
+      "neo4j-graphrag-and-agents",
       "neo4j-ingestion-and-curation-gcp",
       "neo4j-modeling-for-production",
       "neo4j-scaling-and-limits",
+      "neo4j-semantic-layer-ontologies",
+      "neo4j-ten-traps",
       "neo4j-thinking-in-graphs",
       "network-fundamentals-every-concept",
       "node-embeddings-fastrp-node2vec-graphsage",
@@ -21053,8 +21425,16 @@
         "to": "neo4j-graph-governance"
       },
       {
+        "from": "neo4j-graph-analytics-gds",
+        "to": "neo4j-semantic-layer-ontologies"
+      },
+      {
         "from": "neo4j-graph-governance",
         "to": "neo4j-scaling-and-limits"
+      },
+      {
+        "from": "neo4j-graphrag-and-agents",
+        "to": "neo4j-ten-traps"
       },
       {
         "from": "neo4j-ingestion-and-curation-gcp",
@@ -21063,6 +21443,14 @@
       {
         "from": "neo4j-modeling-for-production",
         "to": "neo4j-ingestion-and-curation-gcp"
+      },
+      {
+        "from": "neo4j-scaling-and-limits",
+        "to": "neo4j-graph-analytics-gds"
+      },
+      {
+        "from": "neo4j-semantic-layer-ontologies",
+        "to": "neo4j-graphrag-and-agents"
       },
       {
         "from": "neo4j-thinking-in-graphs",

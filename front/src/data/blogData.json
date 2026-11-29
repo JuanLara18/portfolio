@@ -1,6 +1,95 @@
 {
   "posts": [
     {
+      "title": "Ten Things That Look Right in Neo4j and Are Not",
+      "date": "2029-06-07",
+      "excerpt": "Part 10 of Neo4j in the Enterprise. The incidents that hurt a graph in production rarely start with an exotic bug. They start with a choice that looked reasonable: a MERGE, a load balancer, a GRANT, a PageRank on the live cluster. Ten of them, with the evidence from Kestrel Bank and a checklist to run before go live.",
+      "tags": [
+        "Neo4j",
+        "Best Practices",
+        "Graph Databases",
+        "Data Modeling",
+        "Security",
+        "Performance",
+        "GraphRAG",
+        "Knowledge Graphs",
+        "Banking",
+        "Enterprise Data"
+      ],
+      "headerImage": "/blog/headers/pitcher-plant-header.jpg",
+      "estimatedWordCount": 2690,
+      "slug": "neo4j-ten-traps",
+      "category": "field-notes",
+      "readingTime": 14
+    },
+    {
+      "title": "GraphRAG and Agents on Neo4j: What Works, What Is Announced",
+      "date": "2029-05-31",
+      "excerpt": "Part 9 of Neo4j in the Enterprise. Retrieval over a graph is a Cypher clause plus a traversal, and an agent reaches the graph through one of three doors. This post runs the pattern on Kestrel Bank, separates what is GA from what is Labs or announced, and shows where the security boundary really is.",
+      "tags": [
+        "Neo4j",
+        "GraphRAG",
+        "RAG",
+        "Agents",
+        "MCP",
+        "Vector Databases",
+        "Knowledge Graphs",
+        "GCP",
+        "Google ADK",
+        "Enterprise AI",
+        "Banking"
+      ],
+      "headerImage": "/blog/headers/hedge-maze-header.jpg",
+      "estimatedWordCount": 3498,
+      "slug": "neo4j-graphrag-and-agents",
+      "category": "field-notes",
+      "readingTime": 18
+    },
+    {
+      "title": "Meaning on Top of the Graph: Semantic Layers, Ontologies, and Where Each One Lives",
+      "date": "2029-05-24",
+      "excerpt": "Part 8 of Neo4j in the Enterprise. Analytics says the semantic layer is in Looker, governance says it is the catalog, the AI team says it is the graph. All three are right about different things. This post draws the stack in six layers, puts ontologies, schemas and GraphRAG each in its place, and says who owns what.",
+      "tags": [
+        "Neo4j",
+        "Ontologies",
+        "Knowledge Graphs",
+        "Semantic Web",
+        "Metadata",
+        "Data Governance",
+        "GCP",
+        "Knowledge Engineering",
+        "Enterprise AI",
+        "Banking"
+      ],
+      "headerImage": "/blog/headers/specimen-drawer-labels-header.jpg",
+      "estimatedWordCount": 3484,
+      "slug": "neo4j-semantic-layer-ontologies",
+      "category": "field-notes",
+      "readingTime": 18
+    },
+    {
+      "title": "Graph Analytics That Pay Their Way",
+      "date": "2029-05-17",
+      "excerpt": "Part 7 of Neo4j in the Enterprise. Graph Data Science copies the graph into memory and computes there, so the projection is the real decision. This post runs it on Kestrel Bank, chooses where the computation should live, and takes the results back to BigQuery and to the analysts.",
+      "tags": [
+        "Neo4j",
+        "Graph Theory",
+        "Fraud Detection",
+        "Entity Resolution",
+        "BigQuery",
+        "GCP",
+        "Data Science",
+        "Banking",
+        "Knowledge Graphs",
+        "Best Practices"
+      ],
+      "headerImage": "/blog/headers/leafcutter-ant-header.jpg",
+      "estimatedWordCount": 3499,
+      "slug": "neo4j-graph-analytics-gds",
+      "category": "field-notes",
+      "readingTime": 18
+    },
+    {
       "title": "How Neo4j Scales, and Where It Stops",
       "date": "2029-05-10",
       "excerpt": "Most slow graph queries are slow plans, not small machines. This post reads real Neo4j plans from the Kestrel Bank case, sizes memory in its three buckets plus the part everyone forgets, and climbs the scaling ladder from one server to Infinigraph, up to the ceiling no rung removes: one writer per database.",
@@ -6960,6 +7049,6 @@
       }
     }
   ],
-  "lastUpdated": "2026-11-29T19:15:03.635Z",
-  "totalPosts": 191
+  "lastUpdated": "2026-11-29T23:48:19.197Z",
+  "totalPosts": 195
 }
