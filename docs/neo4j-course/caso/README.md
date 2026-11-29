@@ -29,7 +29,7 @@ sistema no sirve, por eso el wrapper fija el 21.
 | `02-load.cypher` | carga re-ejecutable: `MERGE` por llave, lotes `CALL () {} IN TRANSACTIONS`, `ON ERROR` y `REPORT STATUS`, etiquetas dinámicas, procedencia por corrida |
 | `03-checks.cypher` | diez comprobaciones: cada patrón sembrado se encuentra |
 | `04-gds.cypher` | estimar, proyección Cypher, WCC, limpiar |
-| `verify.sh` | todo lo anterior en orden |
+| `verify.sh` | todo lo anterior en orden (77.002 nodos y 144.251 relaciones) |
 
 ## Modelo
 
@@ -77,6 +77,12 @@ monte Enterprise en evaluación (pide aceptar su licencia).
   `standard-folding` (o `spanish`) al crear el índice.
 - `MATCH` de un patrón con `{n}` repetido devuelve una fila por camino: el ciclo del anillo sale
   varias veces sin `DISTINCT`.
+- `loadRunId` solo queda en las entidades: `Device`, `Phone`, `Email`, `Address` y `RiskState` no
+  lo llevan. Se deja así a propósito: el post 3 lo usa como hallazgo de la consulta de auditoría.
+- `DISJOINT BY AUTO` (Cypher 25) infiere la llave en una carga simple de `Device`, pero en la de
+  transferencias no infiere nada y no avisa: hay que leer el plan o declarar las llaves.
+- Hay 422 pares de clientes con el mismo nombre y ninguno comparte teléfono ni correo: resolver por
+  nombre fusionaría personas distintas.
 - El servidor manda datos de uso a Neo4j y difunde descubrimiento de Fleet en la red local por
   defecto. En un banco se apaga el primero (`dbms.usage_report.enabled=false`) y se revisa el
   segundo.
