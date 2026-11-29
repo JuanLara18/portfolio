@@ -95,7 +95,7 @@ WHERE me.customer_id = 'C00101'
   AND o.customer_id <> 'C00101';
 ```
 
-Widen it to "anyone who shares a device or an address with her, or with someone who does". Each hop adds two joins per kind of link, and unknown depth means a recursive CTE. In Cypher the depth is a number in the pattern:
+Widen it to "anyone who shares a device or an address with this customer, or with someone who does". Each hop adds two joins per kind of link, and unknown depth means a recursive CTE. In Cypher the depth is a number in the pattern:
 
 ```cypher
 MATCH (c:Customer {customerId: 'C00101'})
