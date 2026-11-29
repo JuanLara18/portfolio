@@ -213,7 +213,7 @@ primarios para escribir; compuestas como sharding; `DENY` deshecho con `GRANT`; 
 |---|---|---|---|
 | 0 | Rama, worktree, espacio de notas | `post/neo4j-course`, `docs/neo4j-course/` | hecha |
 | 1 | Investigación: seis frentes y una verificación | `notas/A` a `notas/G` | hecha |
-| 2 | Caso conductor en Cypher verificado; outline de cada post con sus diagramas | `caso/`, outlines en `outlines/` | siguiente |
+| 2 | Caso conductor en Cypher verificado; outline de cada post con sus diagramas | `caso/` (hecho), outlines en `outlines/` | en curso |
 | 3 | Escritura en tandas: 1 a 3 base; 4 a 6 empresa; 7 a 9 análisis e IA (y 10) | posts con diagramas renderizados y revisados | |
 | 4 | Revisión: vigencia por versión, enlaces, base de conocimiento, ruta de lectura, audio | serie lista; PDF del curso | |
 | 5 | Publicación: un PR por tanda a `main` | tres PR | |
@@ -241,11 +241,10 @@ La serie entra como capítulo de la línea Knowledge & Graphs. Según D5 de
 `docs/blog-restructure.md`, los posts nuevos van a `main` y `feat/blog-restructure` los recoge en
 su siguiente fusión con `main`. Esta rama no toca `feat/blog-restructure`.
 
-## Decisiones abiertas
+## Decisiones (tomadas el 2026-11-28)
 
-- **N1.** Nueve posts, o diez con el de trampas.
-- **N2.** Verificar el Cypher del caso: Aura Free (lo crea el autor) o Neo4j Community local con un
-  JDK 21 portable (hay JDK 24 instalado, que Neo4j no soporta; Docker no corre aquí). Aura Free
-  sirve además para probar graph types, `SEARCH` vectorial y Aura Agent.
-- **N3.** Banco ficticio como caso conductor, o un dominio neutro.
-- **N4.** Publicación por tandas (tres PR) o todo al final.
+- **N1.** Diez posts: el 10 es el de trampas.
+- **N2.** El Cypher se verifica en local con un JDK 21 portable y Neo4j sin instalar nada en el
+  sistema (`C:\Users\LaraJ\envs\neo4j\`).
+- **N3.** Banco ficticio como caso conductor.
+- **N4.** Tres PR: posts 1 a 3; 4 a 6; 7 a 10.
