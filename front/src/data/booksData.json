@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-16T00:09:09.366Z",
+  "generatedAt": "2026-11-29T18:34:01.944Z",
   "stats": {
     "books": 335,
     "papers": 370,
-    "bookMentions": 658,
-    "paperMentions": 463
+    "bookMentions": 664,
+    "paperMentions": 464
   },
   "books": [
     {
@@ -14,8 +14,18 @@
       "year": "2017",
       "url": "",
       "arxivId": "",
-      "count": 61,
+      "count": 63,
       "posts": [
+        {
+          "slug": "neo4j-ingestion-and-curation-gcp",
+          "title": "Getting Data into Neo4j and Keeping It True",
+          "category": "field-notes"
+        },
+        {
+          "slug": "neo4j-thinking-in-graphs",
+          "title": "Thinking in Graphs with Neo4j",
+          "category": "field-notes"
+        },
         {
           "slug": "debugging-adk-agent-flows",
           "title": "Nothing Threw: Debugging Agent Flows in ADK 2.x",
@@ -617,6 +627,82 @@
       ]
     },
     {
+      "key": "graph databases",
+      "title": "Graph Databases: New Opportunities for Connected Data",
+      "authors": "Robinson, I., Webber, J., & Eifrem, E.",
+      "year": "2015",
+      "url": "",
+      "arxivId": "",
+      "count": 13,
+      "posts": [
+        {
+          "slug": "neo4j-modeling-for-production",
+          "title": "Modeling a Graph That Survives Production",
+          "category": "field-notes"
+        },
+        {
+          "slug": "neo4j-thinking-in-graphs",
+          "title": "Thinking in Graphs with Neo4j",
+          "category": "field-notes"
+        },
+        {
+          "slug": "graph-analytics-gds-execution-model",
+          "title": "Graph Analytics at Scale: The GDS Execution Model",
+          "category": "field-notes"
+        },
+        {
+          "slug": "choosing-a-graph-engine-2026",
+          "title": "Choosing a Graph Engine in 2026",
+          "category": "field-notes"
+        },
+        {
+          "slug": "gql-standard-cypher-sqlpgq",
+          "title": "GQL: The First New ISO Query Language Standard Since SQL",
+          "category": "field-notes"
+        },
+        {
+          "slug": "graph-engine-internals-index-free-adjacency",
+          "title": "Inside a Graph Engine: Index-Free Adjacency and Why a Traversal Is Not a Join",
+          "category": "field-notes"
+        },
+        {
+          "slug": "enterprise-graph-mcp-architecture-gcp",
+          "title": "Enterprise Knowledge Graphs on GCP: Cloud Spanner Graph, Dataplex, and Transversal MCP Servers on Cloud Run",
+          "category": "field-notes"
+        },
+        {
+          "slug": "production-graph-stack-agents-mcp-ontologies",
+          "title": "The Production Graph Stack for Agents: Pragmatic Ontologies, LightRAG, and MCP Context Engines",
+          "category": "field-notes"
+        },
+        {
+          "slug": "graph-layer-in-production-mcp-build-vs-buy",
+          "title": "The Graph Layer in Production: MCP, Local-First, and Build vs Buy",
+          "category": "field-notes"
+        },
+        {
+          "slug": "graph-memory-temporal-agents-graphiti-cognee",
+          "title": "Graph Memory: Giving Agents a Temporal Knowledge Graph",
+          "category": "field-notes"
+        },
+        {
+          "slug": "repo-to-graph-ast-vs-llm-extraction",
+          "title": "Repo to Graph: AST-Derived vs LLM-Extracted Knowledge Graphs",
+          "category": "field-notes"
+        },
+        {
+          "slug": "agent-graph-layer-why-grep-embeddings-fell-short",
+          "title": "The Graph Layer for Agents: Why Grep and Embeddings Stopped Being Enough",
+          "category": "field-notes"
+        },
+        {
+          "slug": "knowledge-graphs-practice",
+          "title": "Knowledge Graphs in Practice: From Documents to Queryable Intelligence",
+          "category": "field-notes"
+        }
+      ]
+    },
+    {
       "key": "deep learning",
       "title": "Deep Learning",
       "authors": "Goodfellow, I., Bengio, Y., & Courville, A.",
@@ -749,72 +835,6 @@
         {
           "slug": "model-context-protocol",
           "title": "The Model Context Protocol: How AI Learned to Use Tools",
-          "category": "field-notes"
-        }
-      ]
-    },
-    {
-      "key": "graph databases",
-      "title": "Graph Databases: New Opportunities for Connected Data",
-      "authors": "Robinson, I., Webber, J., & Eifrem, E.",
-      "year": "2015",
-      "url": "",
-      "arxivId": "",
-      "count": 11,
-      "posts": [
-        {
-          "slug": "graph-analytics-gds-execution-model",
-          "title": "Graph Analytics at Scale: The GDS Execution Model",
-          "category": "field-notes"
-        },
-        {
-          "slug": "choosing-a-graph-engine-2026",
-          "title": "Choosing a Graph Engine in 2026",
-          "category": "field-notes"
-        },
-        {
-          "slug": "gql-standard-cypher-sqlpgq",
-          "title": "GQL: The First New ISO Query Language Standard Since SQL",
-          "category": "field-notes"
-        },
-        {
-          "slug": "graph-engine-internals-index-free-adjacency",
-          "title": "Inside a Graph Engine: Index-Free Adjacency and Why a Traversal Is Not a Join",
-          "category": "field-notes"
-        },
-        {
-          "slug": "enterprise-graph-mcp-architecture-gcp",
-          "title": "Enterprise Knowledge Graphs on GCP: Cloud Spanner Graph, Dataplex, and Transversal MCP Servers on Cloud Run",
-          "category": "field-notes"
-        },
-        {
-          "slug": "production-graph-stack-agents-mcp-ontologies",
-          "title": "The Production Graph Stack for Agents: Pragmatic Ontologies, LightRAG, and MCP Context Engines",
-          "category": "field-notes"
-        },
-        {
-          "slug": "graph-layer-in-production-mcp-build-vs-buy",
-          "title": "The Graph Layer in Production: MCP, Local-First, and Build vs Buy",
-          "category": "field-notes"
-        },
-        {
-          "slug": "graph-memory-temporal-agents-graphiti-cognee",
-          "title": "Graph Memory: Giving Agents a Temporal Knowledge Graph",
-          "category": "field-notes"
-        },
-        {
-          "slug": "repo-to-graph-ast-vs-llm-extraction",
-          "title": "Repo to Graph: AST-Derived vs LLM-Extracted Knowledge Graphs",
-          "category": "field-notes"
-        },
-        {
-          "slug": "agent-graph-layer-why-grep-embeddings-fell-short",
-          "title": "The Graph Layer for Agents: Why Grep and Embeddings Stopped Being Enough",
-          "category": "field-notes"
-        },
-        {
-          "slug": "knowledge-graphs-practice",
-          "title": "Knowledge Graphs in Practice: From Documents to Queryable Intelligence",
           "category": "field-notes"
         }
       ]
@@ -1407,6 +1427,42 @@
       ]
     },
     {
+      "key": "building knowledge graphs",
+      "title": "Building Knowledge Graphs: A Practitioner's Guide",
+      "authors": "Barrasa, J., & Webber, J.",
+      "year": "2023",
+      "url": "",
+      "arxivId": "",
+      "count": 5,
+      "posts": [
+        {
+          "slug": "neo4j-modeling-for-production",
+          "title": "Modeling a Graph That Survives Production",
+          "category": "field-notes"
+        },
+        {
+          "slug": "graph-analytics-gds-execution-model",
+          "title": "Graph Analytics at Scale: The GDS Execution Model",
+          "category": "field-notes"
+        },
+        {
+          "slug": "graph-engine-internals-index-free-adjacency",
+          "title": "Inside a Graph Engine: Index-Free Adjacency and Why a Traversal Is Not a Join",
+          "category": "field-notes"
+        },
+        {
+          "slug": "ontology-production-pipeline-gcp",
+          "title": "Ontologies in Production: A CI/CD Pipeline for Enterprise Schemas on GCP",
+          "category": "field-notes"
+        },
+        {
+          "slug": "tbox-abox-schema-facts-distinction",
+          "title": "TBox and ABox: Why the Schema/Facts Split Matters in Production Knowledge Graphs",
+          "category": "field-notes"
+        }
+      ]
+    },
+    {
       "key": "dama dmbok data management body of knowledge",
       "title": "DAMA-DMBOK: Data Management Body of Knowledge, 2nd Edition",
       "authors": "DAMA International",
@@ -1649,37 +1705,6 @@
         {
           "slug": "reinforcement-learning-in-practice",
           "title": "Reinforcement Learning in Practice: The Engineering That Makes It Work",
-          "category": "field-notes"
-        }
-      ]
-    },
-    {
-      "key": "building knowledge graphs",
-      "title": "Building Knowledge Graphs: A Practitioner's Guide",
-      "authors": "Barrasa, J., & Webber, J.",
-      "year": "2023",
-      "url": "",
-      "arxivId": "",
-      "count": 4,
-      "posts": [
-        {
-          "slug": "graph-analytics-gds-execution-model",
-          "title": "Graph Analytics at Scale: The GDS Execution Model",
-          "category": "field-notes"
-        },
-        {
-          "slug": "graph-engine-internals-index-free-adjacency",
-          "title": "Inside a Graph Engine: Index-Free Adjacency and Why a Traversal Is Not a Join",
-          "category": "field-notes"
-        },
-        {
-          "slug": "ontology-production-pipeline-gcp",
-          "title": "Ontologies in Production: A CI/CD Pipeline for Enterprise Schemas on GCP",
-          "category": "field-notes"
-        },
-        {
-          "slug": "tbox-abox-schema-facts-distinction",
-          "title": "TBox and ABox: Why the Schema/Facts Split Matters in Production Knowledge Graphs",
           "category": "field-notes"
         }
       ]
@@ -2242,6 +2267,27 @@
         {
           "slug": "git-and-github-complete-guide",
           "title": "Git and GitHub: The Complete Mental Model for Working with Code",
+          "category": "field-notes"
+        }
+      ]
+    },
+    {
+      "key": "data matching concepts and techniques for record linkage entity resolution and duplicate detection",
+      "title": "Data Matching: Concepts and Techniques for Record Linkage, Entity Resolution, and Duplicate Detection",
+      "authors": "Christen, P.",
+      "year": "2012",
+      "url": "",
+      "arxivId": "",
+      "count": 2,
+      "posts": [
+        {
+          "slug": "neo4j-ingestion-and-curation-gcp",
+          "title": "Getting Data into Neo4j and Keeping It True",
+          "category": "field-notes"
+        },
+        {
+          "slug": "populating-knowledge-graph-llms-banking",
+          "title": "Populating a Knowledge Graph with LLMs: A Banking Case Study",
           "category": "field-notes"
         }
       ]
@@ -3938,22 +3984,6 @@
         {
           "slug": "dama-dmbok-data-governance",
           "title": "DAMA DMBOK: The Data Governance Framework Every Data Engineer Should Know",
-          "category": "field-notes"
-        }
-      ]
-    },
-    {
-      "key": "data matching concepts and techniques for record linkage entity resolution and duplicate detection",
-      "title": "Data Matching: Concepts and Techniques for Record Linkage, Entity Resolution, and Duplicate Detection",
-      "authors": "Christen, P.",
-      "year": "2012",
-      "url": "",
-      "arxivId": "",
-      "count": 1,
-      "posts": [
-        {
-          "slug": "populating-knowledge-graph-llms-banking",
-          "title": "Populating a Knowledge Graph with LLMs: A Banking Case Study",
           "category": "field-notes"
         }
       ]
@@ -7395,6 +7425,32 @@
       ]
     },
     {
+      "key": "2112.06217",
+      "title": "Graph Pattern Matching in GQL and SQL/PGQ",
+      "authors": "Deutsch, A., Francis, N., Green, A., Hare, K., Li, B., Libkin, L., et al.",
+      "year": "2022",
+      "url": "https://arxiv.org/abs/2112.06217",
+      "arxivId": "2112.06217",
+      "count": 3,
+      "posts": [
+        {
+          "slug": "neo4j-thinking-in-graphs",
+          "title": "Thinking in Graphs with Neo4j",
+          "category": "field-notes"
+        },
+        {
+          "slug": "choosing-a-graph-engine-2026",
+          "title": "Choosing a Graph Engine in 2026",
+          "category": "field-notes"
+        },
+        {
+          "slug": "gql-standard-cypher-sqlpgq",
+          "title": "GQL: The First New ISO Query Language Standard Since SQL",
+          "category": "field-notes"
+        }
+      ]
+    },
+    {
       "key": "hidden technical debt in machine learning systems",
       "title": "Hidden Technical Debt in Machine Learning Systems",
       "authors": "Sculley, D., Holt, G., Golovin, D., Davydov, E., Phillips, T., Ebner, D., Chaudhary, V., Young, M., Crespo, J.-F., & Dennison, D.",
@@ -7787,27 +7843,6 @@
         {
           "slug": "graph-analytics-gds-execution-model",
           "title": "Graph Analytics at Scale: The GDS Execution Model",
-          "category": "field-notes"
-        }
-      ]
-    },
-    {
-      "key": "2112.06217",
-      "title": "Graph Pattern Matching in GQL and SQL/PGQ",
-      "authors": "Deutsch, A., Francis, N., Green, A., Hare, K., Li, B., Libkin, L., et al.",
-      "year": "2022",
-      "url": "https://arxiv.org/abs/2112.06217",
-      "arxivId": "2112.06217",
-      "count": 2,
-      "posts": [
-        {
-          "slug": "choosing-a-graph-engine-2026",
-          "title": "Choosing a Graph Engine in 2026",
-          "category": "field-notes"
-        },
-        {
-          "slug": "gql-standard-cypher-sqlpgq",
-          "title": "GQL: The First New ISO Query Language Standard Since SQL",
           "category": "field-notes"
         }
       ]
