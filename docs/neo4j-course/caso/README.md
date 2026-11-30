@@ -6,7 +6,7 @@ antes de publicarse. Datos sintéticos, deterministas (semilla 42), solo bibliot
 ## Entorno local
 
 Neo4j Community 2026.10.2 con GDS 2026.10.2 y JDK 21 (Temurin 21.0.13), portables, en
-`C:\Users\LaraJ\envs\neo4j\` (fuera del Drive y de OneDrive; nada instalado en el sistema).
+`~/envs/neo4j/` (fuera del Drive y de OneDrive; nada instalado en el sistema).
 Escucha solo en `localhost`; el reporte de uso a Neo4j está apagado en `conf/neo4j.conf`.
 
 ```bash

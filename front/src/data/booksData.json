@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T19:15:05.815Z",
+  "generatedAt": "2026-11-30T00:15:26.253Z",
   "stats": {
     "books": 335,
-    "papers": 370,
-    "bookMentions": 668,
-    "paperMentions": 464
+    "papers": 373,
+    "bookMentions": 673,
+    "paperMentions": 470
   },
   "books": [
     {
@@ -14,8 +14,13 @@
       "year": "2017",
       "url": "",
       "arxivId": "",
-      "count": 65,
+      "count": 66,
       "posts": [
+        {
+          "slug": "neo4j-ten-traps",
+          "title": "Ten Things That Look Right in Neo4j and Are Not",
+          "category": "field-notes"
+        },
         {
           "slug": "neo4j-scaling-and-limits",
           "title": "How Neo4j Scales, and Where It Stops",
@@ -562,8 +567,13 @@
       "year": "2015",
       "url": "",
       "arxivId": "",
-      "count": 14,
+      "count": 15,
       "posts": [
+        {
+          "slug": "neo4j-ten-traps",
+          "title": "Ten Things That Look Right in Neo4j and Are Not",
+          "category": "field-notes"
+        },
         {
           "slug": "neo4j-scaling-and-limits",
           "title": "How Neo4j Scales, and Where It Stops",
@@ -643,8 +653,13 @@
       "year": "2020",
       "url": "",
       "arxivId": "",
-      "count": 14,
+      "count": 15,
       "posts": [
+        {
+          "slug": "neo4j-semantic-layer-ontologies",
+          "title": "Meaning on Top of the Graph: Semantic Layers, Ontologies, and Where Each One Lives",
+          "category": "field-notes"
+        },
         {
           "slug": "apache-ossie-open-semantic-stack",
           "title": "Apache Ossie: Ontologies, Semantic Models, and Data Contracts as One Open Stack",
@@ -916,6 +931,67 @@
       ]
     },
     {
+      "key": "graph algorithms practical examples in apache spark and neo4j",
+      "title": "Graph Algorithms: Practical Examples in Apache Spark and Neo4j",
+      "authors": "Needham, M., & Hodler, A. E.",
+      "year": "2019",
+      "url": "",
+      "arxivId": "",
+      "count": 10,
+      "posts": [
+        {
+          "slug": "neo4j-graph-analytics-gds",
+          "title": "Graph Analytics That Pay Their Way",
+          "category": "field-notes"
+        },
+        {
+          "slug": "graph-fraud-detection-rings-synthetic-identity",
+          "title": "Graph Fraud Detection: Rings, Synthetic Identity, and the Pipeline That Ships",
+          "category": "field-notes"
+        },
+        {
+          "slug": "node-embeddings-fastrp-node2vec-graphsage",
+          "title": "Node Embeddings: FastRP, Node2Vec, and GraphSAGE in Production",
+          "category": "field-notes"
+        },
+        {
+          "slug": "centrality-communities-in-practice",
+          "title": "Centrality and Communities in Practice",
+          "category": "field-notes"
+        },
+        {
+          "slug": "graph-analytics-gds-execution-model",
+          "title": "Graph Analytics at Scale: The GDS Execution Model",
+          "category": "field-notes"
+        },
+        {
+          "slug": "choosing-a-graph-engine-2026",
+          "title": "Choosing a Graph Engine in 2026",
+          "category": "field-notes"
+        },
+        {
+          "slug": "gql-standard-cypher-sqlpgq",
+          "title": "GQL: The First New ISO Query Language Standard Since SQL",
+          "category": "field-notes"
+        },
+        {
+          "slug": "graph-engine-internals-index-free-adjacency",
+          "title": "Inside a Graph Engine: Index-Free Adjacency and Why a Traversal Is Not a Join",
+          "category": "field-notes"
+        },
+        {
+          "slug": "production-graph-stack-agents-mcp-ontologies",
+          "title": "The Production Graph Stack for Agents: Pragmatic Ontologies, LightRAG, and MCP Context Engines",
+          "category": "field-notes"
+        },
+        {
+          "slug": "spanner-graph-for-knowledge-and-agents",
+          "title": "Understanding Cloud Spanner: Graphs, Knowledge, and Where Ontologies Fit",
+          "category": "field-notes"
+        }
+      ]
+    },
+    {
       "key": "building microservices",
       "title": "Building Microservices, 2nd Edition",
       "authors": "Newman, S.",
@@ -967,62 +1043,6 @@
         {
           "slug": "google-cloud-next-2026-agent-native-stack",
           "title": "Google Cloud Next 2026: The Agent-Native Stack, Decoded",
-          "category": "field-notes"
-        }
-      ]
-    },
-    {
-      "key": "graph algorithms practical examples in apache spark and neo4j",
-      "title": "Graph Algorithms: Practical Examples in Apache Spark and Neo4j",
-      "authors": "Needham, M. and Hodler, A. E.",
-      "year": "2019",
-      "url": "",
-      "arxivId": "",
-      "count": 9,
-      "posts": [
-        {
-          "slug": "graph-fraud-detection-rings-synthetic-identity",
-          "title": "Graph Fraud Detection: Rings, Synthetic Identity, and the Pipeline That Ships",
-          "category": "field-notes"
-        },
-        {
-          "slug": "node-embeddings-fastrp-node2vec-graphsage",
-          "title": "Node Embeddings: FastRP, Node2Vec, and GraphSAGE in Production",
-          "category": "field-notes"
-        },
-        {
-          "slug": "centrality-communities-in-practice",
-          "title": "Centrality and Communities in Practice",
-          "category": "field-notes"
-        },
-        {
-          "slug": "graph-analytics-gds-execution-model",
-          "title": "Graph Analytics at Scale: The GDS Execution Model",
-          "category": "field-notes"
-        },
-        {
-          "slug": "choosing-a-graph-engine-2026",
-          "title": "Choosing a Graph Engine in 2026",
-          "category": "field-notes"
-        },
-        {
-          "slug": "gql-standard-cypher-sqlpgq",
-          "title": "GQL: The First New ISO Query Language Standard Since SQL",
-          "category": "field-notes"
-        },
-        {
-          "slug": "graph-engine-internals-index-free-adjacency",
-          "title": "Inside a Graph Engine: Index-Free Adjacency and Why a Traversal Is Not a Join",
-          "category": "field-notes"
-        },
-        {
-          "slug": "production-graph-stack-agents-mcp-ontologies",
-          "title": "The Production Graph Stack for Agents: Pragmatic Ontologies, LightRAG, and MCP Context Engines",
-          "category": "field-notes"
-        },
-        {
-          "slug": "spanner-graph-for-knowledge-and-agents",
-          "title": "Understanding Cloud Spanner: Graphs, Knowledge, and Where Ontologies Fit",
           "category": "field-notes"
         }
       ]
@@ -1283,6 +1303,47 @@
       ]
     },
     {
+      "key": "building knowledge graphs",
+      "title": "Building Knowledge Graphs: A Practitioner's Guide",
+      "authors": "Barrasa, J., & Webber, J.",
+      "year": "2023",
+      "url": "",
+      "arxivId": "",
+      "count": 6,
+      "posts": [
+        {
+          "slug": "neo4j-semantic-layer-ontologies",
+          "title": "Meaning on Top of the Graph: Semantic Layers, Ontologies, and Where Each One Lives",
+          "category": "field-notes"
+        },
+        {
+          "slug": "neo4j-modeling-for-production",
+          "title": "Modeling a Graph That Survives Production",
+          "category": "field-notes"
+        },
+        {
+          "slug": "graph-analytics-gds-execution-model",
+          "title": "Graph Analytics at Scale: The GDS Execution Model",
+          "category": "field-notes"
+        },
+        {
+          "slug": "graph-engine-internals-index-free-adjacency",
+          "title": "Inside a Graph Engine: Index-Free Adjacency and Why a Traversal Is Not a Join",
+          "category": "field-notes"
+        },
+        {
+          "slug": "ontology-production-pipeline-gcp",
+          "title": "Ontologies in Production: A CI/CD Pipeline for Enterprise Schemas on GCP",
+          "category": "field-notes"
+        },
+        {
+          "slug": "tbox-abox-schema-facts-distinction",
+          "title": "TBox and ABox: Why the Schema/Facts Split Matters in Production Knowledge Graphs",
+          "category": "field-notes"
+        }
+      ]
+    },
+    {
       "key": "dama dmbok data management body of knowledge",
       "title": "DAMA-DMBOK: Data Management Body of Knowledge, 2nd Edition",
       "authors": "DAMA International.",
@@ -1478,42 +1539,6 @@
         {
           "slug": "git-and-github-complete-guide",
           "title": "Git and GitHub: The Complete Mental Model for Working with Code",
-          "category": "field-notes"
-        }
-      ]
-    },
-    {
-      "key": "building knowledge graphs",
-      "title": "Building Knowledge Graphs: A Practitioner's Guide",
-      "authors": "Barrasa, J., & Webber, J.",
-      "year": "2023",
-      "url": "",
-      "arxivId": "",
-      "count": 5,
-      "posts": [
-        {
-          "slug": "neo4j-modeling-for-production",
-          "title": "Modeling a Graph That Survives Production",
-          "category": "field-notes"
-        },
-        {
-          "slug": "graph-analytics-gds-execution-model",
-          "title": "Graph Analytics at Scale: The GDS Execution Model",
-          "category": "field-notes"
-        },
-        {
-          "slug": "graph-engine-internals-index-free-adjacency",
-          "title": "Inside a Graph Engine: Index-Free Adjacency and Why a Traversal Is Not a Join",
-          "category": "field-notes"
-        },
-        {
-          "slug": "ontology-production-pipeline-gcp",
-          "title": "Ontologies in Production: A CI/CD Pipeline for Enterprise Schemas on GCP",
-          "category": "field-notes"
-        },
-        {
-          "slug": "tbox-abox-schema-facts-distinction",
-          "title": "TBox and ABox: Why the Schema/Facts Split Matters in Production Knowledge Graphs",
           "category": "field-notes"
         }
       ]
@@ -7847,6 +7872,27 @@
       ]
     },
     {
+      "key": "1908.11512",
+      "title": "Fast and Accurate Network Embeddings via Very Sparse Random Projection",
+      "authors": "Chen, H., Sultan, S. F., Tian, Y., Chen, M., & Skiena, S.",
+      "year": "2019",
+      "url": "https://arxiv.org/abs/1908.11512",
+      "arxivId": "1908.11512",
+      "count": 2,
+      "posts": [
+        {
+          "slug": "neo4j-graph-analytics-gds",
+          "title": "Graph Analytics That Pay Their Way",
+          "category": "field-notes"
+        },
+        {
+          "slug": "node-embeddings-fastrp-node2vec-graphsage",
+          "title": "Node Embeddings: FastRP, Node2Vec, and GraphSAGE in Production",
+          "category": "field-notes"
+        }
+      ]
+    },
+    {
       "key": "from louvain to leiden guaranteeing well connected communities",
       "title": "From Louvain to Leiden: guaranteeing well-connected communities",
       "authors": "Traag, V. A., Waltman, L. and van Eck, N. J.",
@@ -8057,6 +8103,27 @@
       ]
     },
     {
+      "key": "2502.11371",
+      "title": "RAG vs. GraphRAG: A Systematic Evaluation and Key Insights",
+      "authors": "Han, H., Ma, L., Wang, Y., Shomer, H., Lei, Y., Qi, Z., et al.",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2502.11371",
+      "arxivId": "2502.11371",
+      "count": 2,
+      "posts": [
+        {
+          "slug": "neo4j-ten-traps",
+          "title": "Ten Things That Look Right in Neo4j and Are Not",
+          "category": "field-notes"
+        },
+        {
+          "slug": "neo4j-graphrag-and-agents",
+          "title": "GraphRAG and Agents on Neo4j: What Works, What Is Announced",
+          "category": "field-notes"
+        }
+      ]
+    },
+    {
       "key": "2401.05856",
       "title": "Seven Failure Points When Engineering a Retrieval Augmented Generation System",
       "authors": "Barnett, S. et al.",
@@ -8178,6 +8245,27 @@
         {
           "slug": "senior-data-modeling-query-patterns-database-design",
           "title": "The Shelf That Outlives the Building: Data Modeling for the Senior Engineer",
+          "category": "field-notes"
+        }
+      ]
+    },
+    {
+      "key": "2506.05690",
+      "title": "When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation",
+      "authors": "Xiang, Z., Wu, C., Zhang, Q., Chen, S., Hong, Z., Huang, X., & Su, J.",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2506.05690",
+      "arxivId": "2506.05690",
+      "count": 2,
+      "posts": [
+        {
+          "slug": "neo4j-ten-traps",
+          "title": "Ten Things That Look Right in Neo4j and Are Not",
+          "category": "field-notes"
+        },
+        {
+          "slug": "neo4j-graphrag-and-agents",
+          "title": "GraphRAG and Agents on Neo4j: What Works, What Is Announced",
           "category": "field-notes"
         }
       ]
@@ -10049,22 +10137,6 @@
       ]
     },
     {
-      "key": "1908.11512",
-      "title": "Fast and Accurate Network Embeddings via Very Sparse Random Projection",
-      "authors": "Chen, H., Sultan, S. F., Tian, Y., Chen, M., and Skiena, S.",
-      "year": "2019",
-      "url": "https://arxiv.org/abs/1908.11512",
-      "arxivId": "1908.11512",
-      "count": 1,
-      "posts": [
-        {
-          "slug": "node-embeddings-fastrp-node2vec-graphsage",
-          "title": "Node Embeddings: FastRP, Node2Vec, and GraphSAGE in Production",
-          "category": "field-notes"
-        }
-      ]
-    },
-    {
       "key": "fast exact multiplication by the hessian",
       "title": "Fast Exact Multiplication by the Hessian",
       "authors": "Pearlmutter, B. A.",
@@ -10141,6 +10213,22 @@
           "slug": "fourier-transform",
           "title": "The Fourier Transform: Every Signal Is a Sum of Sine Waves",
           "category": "curiosities"
+        }
+      ]
+    },
+    {
+      "key": "1810.08473",
+      "title": "From Louvain to Leiden: guaranteeing well-connected communities",
+      "authors": "Traag, V. A., Waltman, L., & van Eck, N. J.",
+      "year": "2019",
+      "url": "https://arxiv.org/abs/1810.08473",
+      "arxivId": "1810.08473",
+      "count": 1,
+      "posts": [
+        {
+          "slug": "neo4j-graph-analytics-gds",
+          "title": "Graph Analytics That Pay Their Way",
+          "category": "field-notes"
         }
       ]
     },

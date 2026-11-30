@@ -14,8 +14,85 @@
       <link>https://juanlara18.github.io/portfolio/blog/</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 May 2029 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 07 Jun 2029 00:00:00 GMT</lastBuildDate>
     <generator>build-rss.js</generator>
+  <item>
+    <title>Ten Things That Look Right in Neo4j and Are Not</title>
+    <link>https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-ten-traps/</link>
+    <guid isPermaLink="true">https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-ten-traps</guid>
+    <pubDate>Thu, 07 Jun 2029 00:00:00 GMT</pubDate>
+    <description><![CDATA[Part 10 of Neo4j in the Enterprise. The incidents that hurt a graph in production rarely start with an exotic bug. They start with a choice that looked reasonable: a MERGE, a load balancer, a GRANT, a PageRank on the live cluster. Ten of them, with the evidence from Kestrel Bank and a checklist to run before go live.]]></description>
+    <category>field-notes</category>
+    <category>Neo4j</category>
+    <category>Best Practices</category>
+    <category>Graph Databases</category>
+    <category>Data Modeling</category>
+    <category>Security</category>
+    <category>Performance</category>
+    <category>GraphRAG</category>
+    <category>Knowledge Graphs</category>
+    <category>Banking</category>
+    <category>Enterprise Data</category>
+    <dc:creator>Juan Lara</dc:creator>
+  </item>
+  <item>
+    <title>GraphRAG and Agents on Neo4j: What Works, What Is Announced</title>
+    <link>https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-graphrag-and-agents/</link>
+    <guid isPermaLink="true">https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-graphrag-and-agents</guid>
+    <pubDate>Thu, 31 May 2029 00:00:00 GMT</pubDate>
+    <description><![CDATA[Part 9 of Neo4j in the Enterprise. Retrieval over a graph is a Cypher clause plus a traversal, and an agent reaches the graph through one of three doors. This post runs the pattern on Kestrel Bank, separates what is GA from what is Labs or announced, and shows where the security boundary really is.]]></description>
+    <category>field-notes</category>
+    <category>Neo4j</category>
+    <category>GraphRAG</category>
+    <category>RAG</category>
+    <category>Agents</category>
+    <category>MCP</category>
+    <category>Vector Databases</category>
+    <category>Knowledge Graphs</category>
+    <category>GCP</category>
+    <category>Google ADK</category>
+    <category>Enterprise AI</category>
+    <category>Banking</category>
+    <dc:creator>Juan Lara</dc:creator>
+  </item>
+  <item>
+    <title>Meaning on Top of the Graph: Semantic Layers, Ontologies, and Where Each One Lives</title>
+    <link>https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-semantic-layer-ontologies/</link>
+    <guid isPermaLink="true">https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-semantic-layer-ontologies</guid>
+    <pubDate>Thu, 24 May 2029 00:00:00 GMT</pubDate>
+    <description><![CDATA[Part 8 of Neo4j in the Enterprise. Analytics says the semantic layer is in Looker, governance says it is the catalog, the AI team says it is the graph. All three are right about different things. This post draws the stack in six layers, puts ontologies, schemas and GraphRAG each in its place, and says who owns what.]]></description>
+    <category>field-notes</category>
+    <category>Neo4j</category>
+    <category>Ontologies</category>
+    <category>Knowledge Graphs</category>
+    <category>Semantic Web</category>
+    <category>Metadata</category>
+    <category>Data Governance</category>
+    <category>GCP</category>
+    <category>Knowledge Engineering</category>
+    <category>Enterprise AI</category>
+    <category>Banking</category>
+    <dc:creator>Juan Lara</dc:creator>
+  </item>
+  <item>
+    <title>Graph Analytics That Pay Their Way</title>
+    <link>https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-graph-analytics-gds/</link>
+    <guid isPermaLink="true">https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-graph-analytics-gds</guid>
+    <pubDate>Thu, 17 May 2029 00:00:00 GMT</pubDate>
+    <description><![CDATA[Part 7 of Neo4j in the Enterprise. Graph Data Science copies the graph into memory and computes there, so the projection is the real decision. This post runs it on Kestrel Bank, chooses where the computation should live, and takes the results back to BigQuery and to the analysts.]]></description>
+    <category>field-notes</category>
+    <category>Neo4j</category>
+    <category>Graph Theory</category>
+    <category>Fraud Detection</category>
+    <category>Entity Resolution</category>
+    <category>BigQuery</category>
+    <category>GCP</category>
+    <category>Data Science</category>
+    <category>Banking</category>
+    <category>Knowledge Graphs</category>
+    <category>Best Practices</category>
+    <dc:creator>Juan Lara</dc:creator>
+  </item>
   <item>
     <title>How Neo4j Scales, and Where It Stops</title>
     <link>https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-scaling-and-limits/</link>
