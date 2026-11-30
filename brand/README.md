@@ -39,7 +39,6 @@ Generated files are committed, so the site build and CI never run these. Run `np
 |---|---|
 | `color`, `font` | `brand-tokens.css` (CSS variables, `.type-*` classes), `tailwind.config.js` (reads the JSON directly), `brandTokens.json` (React), every template, the brand book |
 | `categories` | `categoryToneClass()` in `front/src/utils/blogUtils.js` |
-| `duotone` | The `#brand-duotone` SVG filter in `front/src/App.js` |
 | `motif` | `HeroVisual.jsx` (live), `brandGraph()` in every template (still frame), the motif plate of the brand book |
 | `logo` | `build_logo.py` (masters) and `front/src/components/ui/Logo.jsx` (inline symbol; keep its geometry in sync) |
 | `verbal` | Templates (tagline, strap, URL). The full verbal layer lives in `docs/brand.md` and `front/src/data/brand.js` |

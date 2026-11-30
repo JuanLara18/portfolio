@@ -7,5 +7,5 @@
 | `text` | Body and headings. Night text is a dimmed white to avoid halation on black. | `#E9E9E4` | 16.6:1 | `#0B1120` | 18.8:1 |
 | `muted` | Secondary text, metadata, the Curiosities category. | `#9AA2B1` | 7.9:1 | `#4B5568` | 7.5:1 |
 | `primary` | Links, active state, labels, the first line of the hero, Field Notes. | `#22D3EE` | 11.2:1 | `#0E7490` | 5.4:1 |
-| `harmonic` | Graph edges, chips, Research Notes, names in code, duotone mid-tones. | `#7C9CFF` | 7.7:1 | `#3557D0` | 6.1:1 |
+| `harmonic` | Graph edges, chips, Research Notes, names in code. | `#7C9CFF` | 7.7:1 | `#3557D0` | 6.1:1 |
 | `contrast` | The logo node and the period that closes a title. Nothing else. | `#F5B544` | 11.1:1 | `#B45309` | 5.0:1 |

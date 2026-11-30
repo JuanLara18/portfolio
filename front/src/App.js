@@ -3,7 +3,6 @@ import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-route
 import { HelmetProvider } from 'react-helmet-async';
 import { TransitionProvider, Navigation as Navbar, Footer } from './components/layout';
 import useNavbarHeight from './hooks/useNavbarHeight';
-import BRAND_TOKENS from './data/brandTokens.json';
 import { lazyWithRetry } from './utils/chunkRetry';
 
 // Lazy-loaded pages: each page bundle is only downloaded when the user navigates to it
@@ -90,18 +89,6 @@ function App() {
         <ScrollToTop />
         <TransitionProvider>
         <div className="App min-h-screen bg-white dark:bg-brand-bg text-gray-900 dark:text-brand-fg relative overflow-x-clip">
-          {/* Brand duotone for blog photos (class .brand-duotone): shadows -> night bg,
-              mid-tones -> cobalt, highlights -> light cyan. Source images stay untouched. */}
-          <svg width="0" height="0" style={{ position: 'absolute' }} aria-hidden="true" focusable="false">
-            <filter id="brand-duotone" colorInterpolationFilters="sRGB">
-              <feColorMatrix type="matrix" values=".3 .59 .11 0 0  .3 .59 .11 0 0  .3 .59 .11 0 0  0 0 0 1 0" />
-              <feComponentTransfer>
-                <feFuncR type="table" tableValues={BRAND_TOKENS.duotone.r} />
-                <feFuncG type="table" tableValues={BRAND_TOKENS.duotone.g} />
-                <feFuncB type="table" tableValues={BRAND_TOKENS.duotone.b} />
-              </feComponentTransfer>
-            </filter>
-          </svg>
           <Navbar
             darkMode={darkMode} 
             toggleDarkMode={toggleDarkMode} 

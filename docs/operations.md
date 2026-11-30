@@ -25,6 +25,9 @@ All commands run from `front/`.
 | `npm run sync:check` | Validation only, no side effects. Runs in CI |
 | `npm run validate-links` | Check every link between posts. `-- --fix` rewrites the mechanical cases |
 | `npm run validate-mermaid` | Parse-check every Mermaid diagram |
+| `npm run diagrams:lint -- <slug>` | Check a post's diagrams against the diagram grammar |
+| `npm run diagrams:render -- <slug>` | Render a post's diagrams to PNG, day and night |
+| `npm run brand` | Rebuild every brand asset from `brand/tokens.json` (see [`brand/README.md`](../brand/README.md)) |
 | `npm run optimize-images` | WebP twins and size-capped variants for new images |
 | `npm run build-blog-data` | Rebuild `src/data/blogData.json` only |
 | `npm run build-knowledge-graph` | Validate the graph of posts and rebuild `graphData.json`, `graphPrereqs.json` and the JSON-LD and Cypher exports |

@@ -70,7 +70,7 @@ export function graphNeighbours(post, exclude = new Set(), limit = 3) {
 
 const imageUrl = (path) => `${process.env.PUBLIC_URL || ''}${path}`;
 
-// `thumb` adds the post's header image (duotone, like every blog photo); the
+// `thumb` adds the post's header image; the
 // series neighbours carry one, the related list stays text only.
 const PostLink = ({ p, kicker, thumb = false }) => {
   const header = p.headerImage || `/blog/headers/default-${p.category}.jpg`;
@@ -79,7 +79,7 @@ const PostLink = ({ p, kicker, thumb = false }) => {
       {thumb && (
         <picture className="related-thumb">
           <source srcSet={imageUrl(getWebPPath(header))} type="image/webp" />
-          <img src={imageUrl(header)} alt="" loading="lazy" decoding="async" className="brand-duotone" />
+          <img src={imageUrl(header)} alt="" loading="lazy" decoding="async" />
         </picture>
       )}
       <span className="related-text">

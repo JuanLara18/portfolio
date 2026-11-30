@@ -449,7 +449,7 @@ export default function BlogPostPage() {
             <img 
               src={headerImage}
               alt={post.title}
-              className="w-full h-full object-cover brand-duotone"
+              className="w-full h-full object-cover"
               onError={(e) => {
                 const fallbackByCat = withPublicUrl(`/blog/headers/default-${post.category}.jpg`);
                 const fallback = withPublicUrl('/blog/headers/default.jpg');
@@ -461,13 +461,13 @@ export default function BlogPostPage() {
               }}
             />
           </picture>
-          {/* Theme-aware overlay. Light mode = black gradient (max text contrast).
-              Dark mode = night gradient that blends seamlessly into the page bg below. */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/65 to-black/45 dark:from-brand-bg dark:via-brand-bg/85 dark:to-brand-bg/55"></div>
         </div>
         
         {/* Content Overlay */}
         <div className="relative z-10 h-full min-h-[450px] sm:min-h-[500px] md:min-h-[550px] flex items-end">
+          {/* The veil (.post-hero-veil) starts above the text and is as tall as it,
+              so the photo stays clear wherever there is no text on it. */}
+          <div className="post-hero-veil w-full">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 pb-8 sm:pb-12 md:pb-16">
             <motion.div
               initial="hidden"
@@ -526,6 +526,7 @@ export default function BlogPostPage() {
                 </button>
               </div>
             </motion.div>
+          </div>
           </div>
         </div>
       </motion.section>

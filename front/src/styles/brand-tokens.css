@@ -37,4 +37,3 @@
 .type-ui{font-family:var(--font-sans);font-style:normal;font-weight:500;letter-spacing:0;}
 .type-label{font-family:var(--font-mono);font-style:normal;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;}
 .type-code{font-family:var(--font-mono);font-style:normal;font-weight:400;letter-spacing:0;}
-.brand-duotone{filter:url(#brand-duotone)}

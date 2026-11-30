@@ -87,7 +87,7 @@ Posts are nodes. Edges point from a post to what it relies on.
 
 The slug is the file name and the stable identifier of a post. The category is the folder. Moving a post between folders changes its URL but not its identity, and the app redirects the old address (see [Links between posts](#links-between-posts)).
 
-Post bodies are deliberately not in `blogData.json`. That file is bundled into the app, and carrying 180 bodies made every page download about 3 MB of gzipped text. The post page fetches its own `.md` from `public/blog/posts/` instead, and the Series page fetches bodies only when a reader downloads a series.
+Post bodies are deliberately not in `blogData.json`. That file is bundled into the app, and carrying every body made every page download about 3 MB of gzipped text. The post page fetches its own `.md` from `public/blog/posts/` instead, and the Series page fetches bodies only when a reader downloads a series.
 
 ## Routing on GitHub Pages
 
@@ -103,7 +103,7 @@ Canonical URLs carry a trailing slash (`/blog/research/double-descent/`) because
 |---|---|
 | `/`, `/about`, `/projects` | Landing, About, Projects |
 | `/blog` | Index with search, tag and category filters |
-| `/blog/series`, `/blog/books`, `/blog/graph` | Reading series, books and papers, topic graph |
+| `/blog/series`, `/blog/books`, `/blog/graph` | Reading series, books and papers, knowledge graph |
 | `/blog/category/:category`, `/blog/tag/:tag` | Filtered listings |
 | `/blog/:category/:slug` | A post |
 | `/blog/:slug` | Redirects to the post's canonical address |
