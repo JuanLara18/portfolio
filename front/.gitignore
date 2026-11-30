@@ -26,6 +26,9 @@ yarn-error.log*
 !/src/data/brand.js
 !/src/data/brandTokens.json
 !/src/data/series.js
+!/src/data/graphModel.json
+!/src/data/graphData.json
+!/src/data/graphPrereqs.json
 !/src/data/blogData.json
 !/src/data/book-aliases.json
 !/src/data/booksData.json

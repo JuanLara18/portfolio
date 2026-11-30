@@ -207,6 +207,7 @@ def upload_audio_to_r2() -> bool:
 def build_blog_data() -> None:
     run(["node", "scripts/build-blog-data.js"])
     run(["node", "scripts/build-knowledge-base.js"])
+    run(["node", "scripts/build-knowledge-graph.mjs"])
 
 
 # ---------- main ----------

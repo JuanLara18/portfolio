@@ -21,6 +21,7 @@ for troubleshooting or surgical edits.
 | `build-books.js` | `build-books` (auto via `prebuild`) | Index every book and paper cited in *Going Deeper* sections into `src/data/booksData.json` |
 | `build-sitemap.js`, `build-rss.js` | auto via `prebuild` | `public/sitemap.xml` and `public/rss.xml` |
 | `inject-blog-meta.js` | auto via `postbuild` | One `index.html` per route with its own title, description, and Open Graph tags |
+| `build-knowledge-graph.mjs` | `build-knowledge-graph` (auto via `prebuild`) | Validate the graph of posts, lay it out and emit `src/data/graphData.json`, `src/data/graphPrereqs.json` and `public/blog/data/knowledge-graph.*`. Runs after `build-knowledge-base.js`. See `docs/architecture.md` |
 | `build-knowledge-base.js` | `build-knowledge-base` (auto via `prebuild`) | Derive `knowledge-base/posts.json` (machine-queryable post index) and re-inject the auto-catalog into `knowledge-base/KNOWLEDGE_BASE.md`. Consumed by agents — see repo-root `CLAUDE.md` |
 | `optimize-images.js` | `optimize-images` | WebP + size-capped variants (idempotent) |
 | `validate-mermaid.js` | `validate-mermaid` | Lint Mermaid fences against the renderer's v11 normalization |

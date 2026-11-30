@@ -18,14 +18,16 @@ flowchart TD
         VL["validate-links"]
         BB["build-books: booksData.json"]
         KB["build-knowledge-base: posts.json"]
+        KG["build-knowledge-graph: graphData.json"]
         SM["build-sitemap, build-rss"]
     end
     subgraph Build
         CRA["react-scripts build"]
         INJ["inject-blog-meta: one index.html per route"]
     end
-    MD --> BD --> VL --> BB --> KB --> SM --> CRA --> INJ --> PAGES["GitHub Pages artifact"]
+    MD --> BD --> VL --> BB --> KB --> KG --> SM --> CRA --> INJ --> PAGES["GitHub Pages artifact"]
     KBMD --> KB
+    SER --> KG
     SER --> CRA
 ```
 
@@ -61,6 +63,27 @@ flowchart TD
 | `src/data/booksData.json` | `build-books.js` | books and papers cited in each post's *Going Deeper* section | the Books page, loaded on demand |
 | `src/data/series.js` | the author | reading series as ordered slug lists | the Series page |
 | `knowledge-base/posts.json` | `build-knowledge-base.js` | concepts, prerequisites, technologies per post | AI agents, the PDF builder |
+
+| `src/data/graphModel.json` | the author | areas, subject synonyms, definition of each relation | `build-knowledge-graph.mjs`, the graph page |
+| `src/data/graphData.json`, `graphPrereqs.json` | `build-knowledge-graph.mjs` | the graph with its layout; prerequisites alone for the post page | `/blog/graph`, Keep reading |
+| `public/blog/data/knowledge-graph.{jsonld,cypher}` | `build-knowledge-graph.mjs` | the same graph as linked data and for Neo4j | readers, crawlers |
+
+### Knowledge graph
+
+Posts are nodes. Edges point from a post to what it relies on.
+
+| Relation | Source | Basis |
+|---|---|---|
+| `requires` | `prereqs` in `KNOWLEDGE_BASE.md` | stated, transitive |
+| `follows` | `series.js` | stated |
+| `cites` | `/blog/<slug>` links in the body | stated |
+| `related` | subjects two posts share, weighted by rarity | computed; only for pairs with no stated relation |
+
+- **The build fails** on a prerequisite cycle, an edge to an unknown post, a series without an area, or a stale entry in `graphModel.json`. **It warns** when a series puts a post before its own prerequisite, and when it had to infer an area (add the post to a series or to `areaOverrides`).
+- **Layout is computed at build time** with a seeded simulation, so the map is identical on every visit and small changes give small diffs.
+- **Subjects** merge tags, concepts and technologies; synonyms go in `subjectAliases`.
+- `indexPosts` lists posts that link to many others by design. Their links are drawn but do not count in PageRank or betweenness.
+- The selection on the page is in the URL: `?post=`, `?subject=`, `?series=`, `?area=`.
 
 The slug is the file name and the stable identifier of a post. The category is the folder. Moving a post between folders changes its URL but not its identity, and the app redirects the old address (see [Links between posts](#links-between-posts)).
 

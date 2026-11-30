@@ -1,12 +1,14 @@
 // "Keep reading": the box at the end of a post.
 //
 // If the post belongs to a reading series, its neighbours in the series come
-// first. Then the posts closest to this one: tags shared with it, with rare
+// first. Then what to read before it and what builds on it (knowledge graph),
+// then the posts closest to this one: tags shared with it, with rare
 // tags counting more than common ones (a shared "Mamba" says more than a
 // shared "Deep Learning"), and a small bonus for the same category.
 import { Link } from 'react-router-dom';
 import blogData from '../../../data/blogData.json';
 import { SERIES } from '../../../data/series';
+import PREREQS from '../../../data/graphPrereqs.json';
 import { BLOG_CONFIG, categoryToneClass, getWebPPath } from '../../../utils/blogUtils';
 import SeriesCover from './SeriesCover';
 
@@ -56,6 +58,16 @@ export function seriesNeighbours(post) {
   return null;
 }
 
+/** Posts to read before this one, and posts that ask for it (knowledge graph). */
+export function graphNeighbours(post, exclude = new Set(), limit = 3) {
+  const bySlug = new Map(POSTS.map((p) => [p.slug, p]));
+  const pick = (slugs) => slugs.filter((s) => bySlug.has(s) && !exclude.has(s)).slice(0, limit).map((s) => bySlug.get(s));
+  return {
+    before: pick(PREREQS[post.slug] || []),
+    after: pick(Object.keys(PREREQS).filter((s) => PREREQS[s].includes(post.slug))),
+  };
+}
+
 const imageUrl = (path) => `${process.env.PUBLIC_URL || ''}${path}`;
 
 // `thumb` adds the post's header image (duotone, like every blog photo); the
@@ -84,8 +96,10 @@ const PostLink = ({ p, kicker, thumb = false }) => {
 export default function RelatedPosts({ post }) {
   const inSeries = seriesNeighbours(post);
   const skip = new Set([inSeries?.prev?.slug, inSeries?.next?.slug].filter(Boolean));
+  const { before, after } = graphNeighbours(post, skip);
+  [...before, ...after].forEach((p) => skip.add(p.slug));
   const related = relatedPosts(post, 3, skip);
-  if (!inSeries && related.length === 0) return null;
+  if (!inSeries && related.length === 0 && before.length + after.length === 0) return null;
 
   return (
     <section className="related" aria-label="Keep reading">
@@ -115,11 +129,22 @@ export default function RelatedPosts({ post }) {
         </div>
       )}
 
+      {before.length > 0 && (
+        <div className="related-grid">
+          {before.map((p) => <PostLink key={p.slug} p={p} kicker="Read before this" />)}
+        </div>
+      )}
+      {after.length > 0 && (
+        <div className="related-grid">
+          {after.map((p) => <PostLink key={p.slug} p={p} kicker="Builds on this" />)}
+        </div>
+      )}
       {related.length > 0 && (
         <div className="related-grid">
           {related.map((p) => <PostLink key={p.slug} p={p} />)}
         </div>
       )}
+      <Link to={`/blog/graph?post=${post.slug}`} className="related-graph">See this post in the knowledge graph</Link>
     </section>
   );
 }

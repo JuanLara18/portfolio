@@ -37,7 +37,7 @@ Posts are organized for reading, not just browsing.
 
 - **Reading series.** 20+ curated arcs, such as *Machine Learning from First Principles* and *Why Learning Works*.
 - **Print editions.** Series and reading paths compile into print-ready PDFs in four page layouts.
-- **Topic graph.** An interactive map of every topic and the posts that connect them.
+- **Knowledge graph.** A validated graph of every post: prerequisites, series, citations and subjects, with the reading path to any post. Also published as JSON-LD and Cypher.
 - **Books and papers.** Every work cited across the blog, ranked by how many posts rely on it.
 - **Narration.** Listen to a post instead of reading it, in English or in Spanish.
 
@@ -45,12 +45,12 @@ Posts are organized for reading, not just browsing.
   <tr>
     <td width="33%"><img src=".github/assets/blog.jpg" alt="Blog index" /></td>
     <td width="33%"><img src=".github/assets/post.jpg" alt="A post with narration and table of contents" /></td>
-    <td width="33%"><img src=".github/assets/graph.jpg" alt="Interactive topic graph" /></td>
+    <td width="33%"><img src=".github/assets/graph.jpg" alt="Knowledge graph of the blog" /></td>
   </tr>
   <tr>
     <td align="center"><sub>Blog index</sub></td>
     <td align="center"><sub>Post with narration</sub></td>
-    <td align="center"><sub>Topic graph</sub></td>
+    <td align="center"><sub>Knowledge graph</sub></td>
   </tr>
 </table>
 
