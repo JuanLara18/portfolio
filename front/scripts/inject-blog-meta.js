@@ -128,8 +128,8 @@ function staticPages(categories) {
     },
     {
       path: 'blog/graph',
-      title: 'Topic Graph · Juan Lara',
-      description: 'An interactive map of the blog: every topic as a node, linked by the posts that share it.',
+      title: 'Knowledge Graph · Juan Lara',
+      description: 'Every post and how it relies on the others: prerequisites, series, citations and subjects, with the reading path to any post.',
     },
     ...categories.map((category) => {
       const name = CATEGORY_NAMES[category] || category;

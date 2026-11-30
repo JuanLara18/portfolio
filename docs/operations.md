@@ -27,6 +27,7 @@ All commands run from `front/`.
 | `npm run validate-mermaid` | Parse-check every Mermaid diagram |
 | `npm run optimize-images` | WebP twins and size-capped variants for new images |
 | `npm run build-blog-data` | Rebuild `src/data/blogData.json` only |
+| `npm run build-knowledge-graph` | Validate the graph of posts and rebuild `graphData.json`, `graphPrereqs.json` and the JSON-LD and Cypher exports |
 | `npm run build-knowledge-base` | Rebuild `knowledge-base/posts.json` and the catalog in `KNOWLEDGE_BASE.md` |
 | `npm run pdf:series:list` | Series and reading paths that can be compiled to PDF |
 | `npm run pdf:series -- <id> --layout=all` | Compile one of them in every page layout |

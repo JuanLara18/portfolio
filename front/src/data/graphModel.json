@@ -1,0 +1,100 @@
+{
+  "version": "1.0.0",
+  "areas": [
+    { "id": "machine-learning", "label": "Machine Learning", "short": "Machine Learning", "series": ["foundations-of-ml", "deep-learning-architectures", "reinforcement-learning"] },
+    { "id": "retrieval", "label": "Retrieval", "short": "Retrieval", "series": ["production-rag", "embeddings-and-retrieval"] },
+    { "id": "knowledge", "label": "Knowledge Engineering", "short": "Knowledge", "series": ["ontology-engineering", "knowledge-systems"] },
+    { "id": "graphs", "label": "Graph Engineering", "short": "Graphs", "series": ["graph-engineering", "graph-layer-for-agents", "neo4j-in-the-enterprise"] },
+    { "id": "agents", "label": "Agents", "short": "Agents", "series": ["agentic-ai-foundations", "agent-platform", "agent-security-finops", "adk-in-depth", "agent-tooling-ecosystem", "mcp-in-depth"] },
+    { "id": "data", "label": "Data Engineering", "short": "Data", "series": ["data-engineering-stack"] },
+    { "id": "cloud", "label": "Cloud & Infrastructure", "short": "Cloud", "series": ["google-cloud-for-ai", "devops-infra-for-ml"] },
+    { "id": "software", "label": "Software Engineering", "short": "Software", "series": ["senior-judgment-ai-era"] },
+    { "id": "mathematics", "label": "Mathematics", "short": "Mathematics", "series": ["why-learning-works", "shape-of-a-problem", "algebraic-number-theory", "mathematical-curiosities"] }
+  ],
+  "areaOverrides": {
+    "apache-ossie-open-semantic-stack": "knowledge",
+    "organizational-network-analysis-company-graph": "graphs",
+    "enterprise-graph-mcp-architecture-gcp": "graphs",
+    "production-graph-stack-agents-mcp-ontologies": "graphs",
+    "spanner-graph-for-knowledge-and-agents": "graphs",
+    "magnifica-humanitas-ai-encyclical-analysis": "agents",
+    "claude-certified-architect-professional-exam-guide": "agents",
+    "claude-certified-developer-exam-guide": "agents",
+    "claude-certified-associate-exam-guide": "agents",
+    "production-llm-agents-patterns": "agents",
+    "claude-code-complete-guide": "agents",
+    "llamaindex-langchain-llm-frameworks": "agents",
+    "redis-for-ai-buy-vs-build-gcp": "cloud",
+    "google-cloud-certifications-2026-roadmap": "cloud",
+    "cloud-ml-infrastructure": "cloud",
+    "local-llm-inference-tools": "cloud",
+    "enterprise-ai-platform-selection": "cloud",
+    "dataiku-enterprise-data-ai-ecosystem": "cloud",
+    "application-data-flow-replicas-backups": "data",
+    "text-to-sql": "data",
+    "stack-recommendations-after-100-posts": "software",
+    "content-addressable-hash-as-engineering-tool": "software",
+    "software-engineering-classics": "software",
+    "files-under-the-hood": "software",
+    "100-posts-knowledge-graph-retrospective": "graphs",
+    "emotion-concepts-in-llms": "machine-learning",
+    "elevenlabs-voice-ai-engineering": "machine-learning",
+    "llm-as-a-judge": "retrieval",
+    "ai-poc-enterprise-evaluation": "retrieval",
+    "llm-benchmarks": "retrieval",
+    "pytorch-tensorflow-deep-learning-frameworks": "machine-learning",
+    "fine-tuning-gemma4-lora-qlora": "machine-learning",
+    "collatz-conjecture": "mathematics",
+    "godels-incompleteness-theorems": "mathematics",
+    "benfords-law": "mathematics",
+    "sum-of-naturals-minus-one-twelfth": "mathematics",
+    "rubiks-cube-group-theory": "mathematics"
+  },
+  "indexPosts": ["100-posts-knowledge-graph-retrospective", "stack-recommendations-after-100-posts"],
+  "subjectAliases": {
+    "MCP": ["Model Context Protocol"],
+    "GCP": ["Google Cloud", "Google Cloud Platform"],
+    "Knowledge Graphs": ["Knowledge Graph"],
+    "Ontologies": ["Ontology"],
+    "RAG": ["Retrieval-Augmented Generation", "Retrieval Augmented Generation"],
+    "LLMs": ["LLM", "Large Language Models"],
+    "Agents": ["AI Agents", "Agentic AI"],
+    "Google ADK": ["ADK", "Agent Development Kit"],
+    "Knowledge Bases": ["Knowledge Base"],
+    "GNN": ["Graph Neural Networks", "GNNs"]
+  },
+  "relations": {
+    "requires": {
+      "label": "Requires",
+      "inverse": "Prepares for",
+      "definition": "Read the target first. The author states it, post by post.",
+      "source": "Prerequisites in the knowledge base",
+      "asserted": true,
+      "transitive": true
+    },
+    "follows": {
+      "label": "Follows",
+      "inverse": "Continues in",
+      "definition": "The next part of the same reading series.",
+      "source": "Reading series",
+      "asserted": true,
+      "transitive": false
+    },
+    "cites": {
+      "label": "Cites",
+      "inverse": "Cited by",
+      "definition": "The text of one post links to the other.",
+      "source": "Links in the Markdown",
+      "asserted": true,
+      "transitive": false
+    },
+    "related": {
+      "label": "Related",
+      "inverse": "Related",
+      "definition": "They share uncommon subjects, and no stated relation joins them.",
+      "source": "Computed from subjects, rare ones count more",
+      "asserted": false,
+      "transitive": false
+    }
+  }
+}
