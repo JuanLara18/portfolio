@@ -173,6 +173,19 @@ export const SERIES = [
       'graph-layer-in-production-mcp-build-vs-buy',
     ],
   },
+  {
+    id: 'neo4j-in-the-enterprise',
+    title: 'Neo4j in the Enterprise',
+    description:
+      'A short course on Neo4j as a shared enterprise platform on GCP, built on one fictional ' +
+      'bank: thinking in graphs, modeling for production, ingestion and curation, deployment, ' +
+      'governance, scale, analytics, the semantic layer, GraphRAG and agents, and the traps.',
+    posts: [
+      'neo4j-thinking-in-graphs',
+      'neo4j-modeling-for-production',
+      'neo4j-ingestion-and-curation-gcp',
+    ],
+  },
 
   // ── Agentic AI ────────────────────────────────────────────────────────
   {

@@ -1,6 +1,72 @@
 {
   "posts": [
     {
+      "title": "Getting Data into Neo4j and Keeping It True",
+      "date": "2029-04-19",
+      "excerpt": "A graph in a bank is a derived store, and it is only as good as the pipeline that feeds it. This post covers the load paths from GCP into Neo4j, how to make every load safe to run twice, and the curation that keeps the graph honest: provenance, deletes and entity resolution.",
+      "tags": [
+        "Neo4j",
+        "Data Pipelines",
+        "Data Engineering",
+        "GCP",
+        "BigQuery",
+        "Entity Resolution",
+        "Data Quality",
+        "Data Curation",
+        "Knowledge Graphs",
+        "Banking",
+        "ETL"
+      ],
+      "headerImage": "/blog/headers/salt-evaporation-ponds-header.jpg",
+      "estimatedWordCount": 3492,
+      "slug": "neo4j-ingestion-and-curation-gcp",
+      "category": "field-notes",
+      "readingTime": 18
+    },
+    {
+      "title": "Modeling a Graph That Survives Production",
+      "date": "2029-04-12",
+      "excerpt": "Graph models rarely fail in production for exotic reasons. They fail because a category became a node, a MERGE had no constraint behind it, or history was bolted on after the first audit. This post builds Kestrel Bank's model from its questions and turns it into a contract the database enforces.",
+      "tags": [
+        "Neo4j",
+        "Data Modeling",
+        "Graph Databases",
+        "Knowledge Graphs",
+        "Best Practices",
+        "Data Architecture",
+        "Banking",
+        "Data Quality",
+        "Enterprise Data"
+      ],
+      "headerImage": "/blog/headers/wax-foundation-comb-header.jpg",
+      "estimatedWordCount": 3516,
+      "slug": "neo4j-modeling-for-production",
+      "category": "field-notes",
+      "readingTime": 18
+    },
+    {
+      "title": "Thinking in Graphs with Neo4j",
+      "date": "2029-04-05",
+      "excerpt": "Part 1 of Neo4j in the Enterprise. What a property graph is, why a traversal is not a join, when a graph pays and when it does not, the Cypher you need on day one, and the three ideas that decide how Neo4j fits next to BigQuery in a bank.",
+      "tags": [
+        "Neo4j",
+        "Graph Databases",
+        "Knowledge Graphs",
+        "Data Modeling",
+        "Data Architecture",
+        "GCP",
+        "BigQuery",
+        "Banking",
+        "Enterprise Data",
+        "Best Practices"
+      ],
+      "headerImage": "/blog/headers/leaf-veins-network-header.jpg",
+      "estimatedWordCount": 3480,
+      "slug": "neo4j-thinking-in-graphs",
+      "category": "field-notes",
+      "readingTime": 18
+    },
+    {
       "title": "Apache Ossie: Ontologies, Semantic Models, and Data Contracts as One Open Stack",
       "date": "2029-03-29",
       "excerpt": "Every company defines 'customer' and 'revenue' five times, in five tools, in five formats. Apache Ossie, the former Open Semantic Interchange, is the first serious attempt to write those definitions once in an open format, from the business concept down to the SQL. This is the complete guide: the vocabulary, the theory behind it, the three layers, a banking example that validates against the real schemas, and an honest account of what the standard still leaves out.",
@@ -49,13 +115,13 @@
       "readingTime": 34,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/the-representation-has-a-shape.mp3",
+          "url": "/blog/audio/research/the-representation-has-a-shape.mp3",
           "durationSec": 1476.072,
           "byteSize": 8856432,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/the-representation-has-a-shape.mp3",
+          "url": "/blog/audio-es/research/the-representation-has-a-shape.mp3",
           "durationSec": 1424.856,
           "byteSize": 8549136,
           "voice": "es-CO-GonzaloNeural"
@@ -86,13 +152,13 @@
       "readingTime": 38,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/the-distribution-has-a-shape.mp3",
+          "url": "/blog/audio/research/the-distribution-has-a-shape.mp3",
           "durationSec": 1873.368,
           "byteSize": 11240208,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/the-distribution-has-a-shape.mp3",
+          "url": "/blog/audio-es/research/the-distribution-has-a-shape.mp3",
           "durationSec": 1836.384,
           "byteSize": 11018304,
           "voice": "es-CO-GonzaloNeural"
@@ -123,13 +189,13 @@
       "readingTime": 42,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/the-objective-has-a-shape.mp3",
+          "url": "/blog/audio/research/the-objective-has-a-shape.mp3",
           "durationSec": 1884.912,
           "byteSize": 11309472,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/the-objective-has-a-shape.mp3",
+          "url": "/blog/audio-es/research/the-objective-has-a-shape.mp3",
           "durationSec": 1807.848,
           "byteSize": 10847088,
           "voice": "es-CO-GonzaloNeural"
@@ -160,13 +226,13 @@
       "readingTime": 27,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/double-descent.mp3",
+          "url": "/blog/audio/research/double-descent.mp3",
           "durationSec": 1464.408,
           "byteSize": 8786448,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/double-descent.mp3",
+          "url": "/blog/audio-es/research/double-descent.mp3",
           "durationSec": 1429.872,
           "byteSize": 8579232,
           "voice": "es-CO-GonzaloNeural"
@@ -197,13 +263,13 @@
       "readingTime": 28,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/backprop-is-reverse-mode-differentiation.mp3",
+          "url": "/blog/audio/research/backprop-is-reverse-mode-differentiation.mp3",
           "durationSec": 1443.144,
           "byteSize": 8658864,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/backprop-is-reverse-mode-differentiation.mp3",
+          "url": "/blog/audio-es/research/backprop-is-reverse-mode-differentiation.mp3",
           "durationSec": 1387.584,
           "byteSize": 8325504,
           "voice": "es-CO-GonzaloNeural"
@@ -233,13 +299,13 @@
       "readingTime": 27,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/universal-approximation-and-what-it-does-not-give-you.mp3",
+          "url": "/blog/audio/research/universal-approximation-and-what-it-does-not-give-you.mp3",
           "durationSec": 1472.112,
           "byteSize": 8832672,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/universal-approximation-and-what-it-does-not-give-you.mp3",
+          "url": "/blog/audio-es/research/universal-approximation-and-what-it-does-not-give-you.mp3",
           "durationSec": 1391.208,
           "byteSize": 8347248,
           "voice": "es-CO-GonzaloNeural"
@@ -270,13 +336,13 @@
       "readingTime": 27,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/bellman-operator-is-a-contraction.mp3",
+          "url": "/blog/audio/research/bellman-operator-is-a-contraction.mp3",
           "durationSec": 1352.64,
           "byteSize": 8115840,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/bellman-operator-is-a-contraction.mp3",
+          "url": "/blog/audio-es/research/bellman-operator-is-a-contraction.mp3",
           "durationSec": 1357.512,
           "byteSize": 8145072,
           "voice": "es-CO-GonzaloNeural"
@@ -307,13 +373,13 @@
       "readingTime": 24,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/em-never-goes-down.mp3",
+          "url": "/blog/audio/research/em-never-goes-down.mp3",
           "durationSec": 1140.792,
           "byteSize": 6844752,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/em-never-goes-down.mp3",
+          "url": "/blog/audio-es/research/em-never-goes-down.mp3",
           "durationSec": 1114.848,
           "byteSize": 6689088,
           "voice": "es-CO-GonzaloNeural"
@@ -343,13 +409,13 @@
       "readingTime": 27,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/one-eigendecomposition-four-algorithms.mp3",
+          "url": "/blog/audio/research/one-eigendecomposition-four-algorithms.mp3",
           "durationSec": 1292.688,
           "byteSize": 7756128,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/one-eigendecomposition-four-algorithms.mp3",
+          "url": "/blog/audio-es/research/one-eigendecomposition-four-algorithms.mp3",
           "durationSec": 1221.672,
           "byteSize": 7330032,
           "voice": "es-CO-GonzaloNeural"
@@ -379,13 +445,13 @@
       "readingTime": 28,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/weak-learnability-equals-strong.mp3",
+          "url": "/blog/audio/research/weak-learnability-equals-strong.mp3",
           "durationSec": 1442.784,
           "byteSize": 8656704,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/weak-learnability-equals-strong.mp3",
+          "url": "/blog/audio-es/research/weak-learnability-equals-strong.mp3",
           "durationSec": 1398.024,
           "byteSize": 8388144,
           "voice": "es-CO-GonzaloNeural"
@@ -415,13 +481,13 @@
       "readingTime": 30,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/kernel-trick-representer-theorem.mp3",
+          "url": "/blog/audio/research/kernel-trick-representer-theorem.mp3",
           "durationSec": 1649.568,
           "byteSize": 9897408,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/kernel-trick-representer-theorem.mp3",
+          "url": "/blog/audio-es/research/kernel-trick-representer-theorem.mp3",
           "durationSec": 1653.12,
           "byteSize": 9918720,
           "voice": "es-CO-GonzaloNeural"
@@ -452,13 +518,13 @@
       "readingTime": 30,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/penalizing-is-constraining.mp3",
+          "url": "/blog/audio/research/penalizing-is-constraining.mp3",
           "durationSec": 1548.624,
           "byteSize": 9291744,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/penalizing-is-constraining.mp3",
+          "url": "/blog/audio-es/research/penalizing-is-constraining.mp3",
           "durationSec": 1549.776,
           "byteSize": 9298656,
           "voice": "es-CO-GonzaloNeural"
@@ -489,13 +555,13 @@
       "readingTime": 28,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/no-free-lunch-theorem.mp3",
+          "url": "/blog/audio/research/no-free-lunch-theorem.mp3",
           "durationSec": 1620.744,
           "byteSize": 9724464,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/no-free-lunch-theorem.mp3",
+          "url": "/blog/audio-es/research/no-free-lunch-theorem.mp3",
           "durationSec": 1571.352,
           "byteSize": 9428112,
           "voice": "es-CO-GonzaloNeural"
@@ -525,13 +591,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/vc-dimension-sauer-shelah.mp3",
+          "url": "/blog/audio/research/vc-dimension-sauer-shelah.mp3",
           "durationSec": 1658.088,
           "byteSize": 9948528,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/vc-dimension-sauer-shelah.mp3",
+          "url": "/blog/audio-es/research/vc-dimension-sauer-shelah.mp3",
           "durationSec": 1630.632,
           "byteSize": 9783792,
           "voice": "es-CO-GonzaloNeural"
@@ -561,13 +627,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/probably-approximately-correct.mp3",
+          "url": "/blog/audio/research/probably-approximately-correct.mp3",
           "durationSec": 1544.064,
           "byteSize": 9264384,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/probably-approximately-correct.mp3",
+          "url": "/blog/audio-es/research/probably-approximately-correct.mp3",
           "durationSec": 1484.184,
           "byteSize": 8905104,
           "voice": "es-CO-GonzaloNeural"
@@ -597,13 +663,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/markov-to-hoeffding-concentration-inequalities.mp3",
+          "url": "/blog/audio/research/markov-to-hoeffding-concentration-inequalities.mp3",
           "durationSec": 1559.76,
           "byteSize": 9358560,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/markov-to-hoeffding-concentration-inequalities.mp3",
+          "url": "/blog/audio-es/research/markov-to-hoeffding-concentration-inequalities.mp3",
           "durationSec": 1540.176,
           "byteSize": 9241056,
           "voice": "es-CO-GonzaloNeural"
@@ -634,13 +700,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/what-are-we-minimizing-erm-bias-variance.mp3",
+          "url": "/blog/audio/research/what-are-we-minimizing-erm-bias-variance.mp3",
           "durationSec": 1579.8,
           "byteSize": 9478800,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/what-are-we-minimizing-erm-bias-variance.mp3",
+          "url": "/blog/audio-es/research/what-are-we-minimizing-erm-bias-variance.mp3",
           "durationSec": 1546.56,
           "byteSize": 9279360,
           "voice": "es-CO-GonzaloNeural"
@@ -671,13 +737,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/loss-functions-are-probability-assumptions.mp3",
+          "url": "/blog/audio/research/loss-functions-are-probability-assumptions.mp3",
           "durationSec": 1579.032,
           "byteSize": 9474192,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/loss-functions-are-probability-assumptions.mp3",
+          "url": "/blog/audio-es/research/loss-functions-are-probability-assumptions.mp3",
           "durationSec": 1509.456,
           "byteSize": 9056736,
           "voice": "es-CO-GonzaloNeural"
@@ -710,13 +776,13 @@
       "readingTime": 53,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/debugging-adk-agent-flows.mp3",
+          "url": "/blog/audio/field-notes/debugging-adk-agent-flows.mp3",
           "durationSec": 2454.216,
           "byteSize": 14725296,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/debugging-adk-agent-flows.mp3",
+          "url": "/blog/audio-es/field-notes/debugging-adk-agent-flows.mp3",
           "durationSec": 2467.728,
           "byteSize": 14806368,
           "voice": "es-CO-GonzaloNeural"
@@ -749,13 +815,13 @@
       "readingTime": 39,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/migrating-adk-1x-to-2x.mp3",
+          "url": "/blog/audio/field-notes/migrating-adk-1x-to-2x.mp3",
           "durationSec": 1644.24,
           "byteSize": 9865440,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/migrating-adk-1x-to-2x.mp3",
+          "url": "/blog/audio-es/field-notes/migrating-adk-1x-to-2x.mp3",
           "durationSec": 2074.296,
           "byteSize": 12445776,
           "voice": "es-CO-GonzaloNeural"
@@ -787,13 +853,13 @@
       "readingTime": 49,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/adk-graph-workflows-deterministic-orchestration.mp3",
+          "url": "/blog/audio/field-notes/adk-graph-workflows-deterministic-orchestration.mp3",
           "durationSec": 2484.888,
           "byteSize": 14909328,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/adk-graph-workflows-deterministic-orchestration.mp3",
+          "url": "/blog/audio-es/field-notes/adk-graph-workflows-deterministic-orchestration.mp3",
           "durationSec": 2485.656,
           "byteSize": 14913936,
           "voice": "es-CO-GonzaloNeural"
@@ -824,13 +890,13 @@
       "readingTime": 47,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/agent-golden-paths-multi-tenancy.mp3",
+          "url": "/blog/audio/field-notes/agent-golden-paths-multi-tenancy.mp3",
           "durationSec": 2390.76,
           "byteSize": 14344560,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/agent-golden-paths-multi-tenancy.mp3",
+          "url": "/blog/audio-es/field-notes/agent-golden-paths-multi-tenancy.mp3",
           "durationSec": 2378.352,
           "byteSize": 14270112,
           "voice": "es-CO-GonzaloNeural"
@@ -861,13 +927,13 @@
       "readingTime": 55,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/mcp-registry-gateway-tool-plane.mp3",
+          "url": "/blog/audio/field-notes/mcp-registry-gateway-tool-plane.mp3",
           "durationSec": 2893.896,
           "byteSize": 17363376,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/mcp-registry-gateway-tool-plane.mp3",
+          "url": "/blog/audio-es/field-notes/mcp-registry-gateway-tool-plane.mp3",
           "durationSec": 2867.736,
           "byteSize": 17206416,
           "voice": "es-CO-GonzaloNeural"
@@ -898,13 +964,13 @@
       "readingTime": 42,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/sandboxing-agents-microvm-gvisor.mp3",
+          "url": "/blog/audio/field-notes/sandboxing-agents-microvm-gvisor.mp3",
           "durationSec": 2522.832,
           "byteSize": 15136992,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/sandboxing-agents-microvm-gvisor.mp3",
+          "url": "/blog/audio-es/field-notes/sandboxing-agents-microvm-gvisor.mp3",
           "durationSec": 2461.608,
           "byteSize": 14769648,
           "voice": "es-CO-GonzaloNeural"
@@ -935,13 +1001,13 @@
       "readingTime": 48,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/agent-runtime-sessions-state-topology.mp3",
+          "url": "/blog/audio/field-notes/agent-runtime-sessions-state-topology.mp3",
           "durationSec": 2419.104,
           "byteSize": 14514624,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/agent-runtime-sessions-state-topology.mp3",
+          "url": "/blog/audio-es/field-notes/agent-runtime-sessions-state-topology.mp3",
           "durationSec": 2450.16,
           "byteSize": 14700960,
           "voice": "es-CO-GonzaloNeural"
@@ -972,13 +1038,13 @@
       "readingTime": 49,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/agent-platform-control-plane-data-plane.mp3",
+          "url": "/blog/audio/field-notes/agent-platform-control-plane-data-plane.mp3",
           "durationSec": 2538.576,
           "byteSize": 15231456,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/agent-platform-control-plane-data-plane.mp3",
+          "url": "/blog/audio-es/field-notes/agent-platform-control-plane-data-plane.mp3",
           "durationSec": 2587.104,
           "byteSize": 15522624,
           "voice": "es-CO-GonzaloNeural"
@@ -1009,13 +1075,13 @@
       "readingTime": 48,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/graph-fraud-detection-rings-synthetic-identity.mp3",
+          "url": "/blog/audio/field-notes/graph-fraud-detection-rings-synthetic-identity.mp3",
           "durationSec": 2649.816,
           "byteSize": 15898896,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/graph-fraud-detection-rings-synthetic-identity.mp3",
+          "url": "/blog/audio-es/field-notes/graph-fraud-detection-rings-synthetic-identity.mp3",
           "durationSec": 2626.272,
           "byteSize": 15757632,
           "voice": "es-CO-GonzaloNeural"
@@ -1046,13 +1112,13 @@
       "readingTime": 42,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/organizational-network-analysis-company-graph.mp3",
+          "url": "/blog/audio/field-notes/organizational-network-analysis-company-graph.mp3",
           "durationSec": 2377.656,
           "byteSize": 14265936,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/organizational-network-analysis-company-graph.mp3",
+          "url": "/blog/audio-es/field-notes/organizational-network-analysis-company-graph.mp3",
           "durationSec": 2329.776,
           "byteSize": 13978656,
           "voice": "es-CO-GonzaloNeural"
@@ -1083,13 +1149,13 @@
       "readingTime": 44,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/node-embeddings-fastrp-node2vec-graphsage.mp3",
+          "url": "/blog/audio/field-notes/node-embeddings-fastrp-node2vec-graphsage.mp3",
           "durationSec": 2345.568,
           "byteSize": 14073408,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/node-embeddings-fastrp-node2vec-graphsage.mp3",
+          "url": "/blog/audio-es/field-notes/node-embeddings-fastrp-node2vec-graphsage.mp3",
           "durationSec": 2349.48,
           "byteSize": 14096880,
           "voice": "es-CO-GonzaloNeural"
@@ -1120,13 +1186,13 @@
       "readingTime": 47,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/centrality-communities-in-practice.mp3",
+          "url": "/blog/audio/field-notes/centrality-communities-in-practice.mp3",
           "durationSec": 2614.032,
           "byteSize": 15684192,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/centrality-communities-in-practice.mp3",
+          "url": "/blog/audio-es/field-notes/centrality-communities-in-practice.mp3",
           "durationSec": 2582.28,
           "byteSize": 15493680,
           "voice": "es-CO-GonzaloNeural"
@@ -1157,13 +1223,13 @@
       "readingTime": 39,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/graph-analytics-gds-execution-model.mp3",
+          "url": "/blog/audio/field-notes/graph-analytics-gds-execution-model.mp3",
           "durationSec": 2251.104,
           "byteSize": 13506624,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/graph-analytics-gds-execution-model.mp3",
+          "url": "/blog/audio-es/field-notes/graph-analytics-gds-execution-model.mp3",
           "durationSec": 2260.752,
           "byteSize": 13564512,
           "voice": "es-CO-GonzaloNeural"
@@ -1194,13 +1260,13 @@
       "readingTime": 39,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/choosing-a-graph-engine-2026.mp3",
+          "url": "/blog/audio/field-notes/choosing-a-graph-engine-2026.mp3",
           "durationSec": 2230.032,
           "byteSize": 13380192,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/choosing-a-graph-engine-2026.mp3",
+          "url": "/blog/audio-es/field-notes/choosing-a-graph-engine-2026.mp3",
           "durationSec": 2209.968,
           "byteSize": 13259808,
           "voice": "es-CO-GonzaloNeural"
@@ -1230,13 +1296,13 @@
       "readingTime": 38,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/gql-standard-cypher-sqlpgq.mp3",
+          "url": "/blog/audio/field-notes/gql-standard-cypher-sqlpgq.mp3",
           "durationSec": 2237.16,
           "byteSize": 13422960,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/gql-standard-cypher-sqlpgq.mp3",
+          "url": "/blog/audio-es/field-notes/gql-standard-cypher-sqlpgq.mp3",
           "durationSec": 2216.736,
           "byteSize": 13300416,
           "voice": "es-CO-GonzaloNeural"
@@ -1267,13 +1333,13 @@
       "readingTime": 43,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/graph-engine-internals-index-free-adjacency.mp3",
+          "url": "/blog/audio/field-notes/graph-engine-internals-index-free-adjacency.mp3",
           "durationSec": 2181.888,
           "byteSize": 13091328,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/graph-engine-internals-index-free-adjacency.mp3",
+          "url": "/blog/audio-es/field-notes/graph-engine-internals-index-free-adjacency.mp3",
           "durationSec": 2157.336,
           "byteSize": 12944016,
           "voice": "es-CO-GonzaloNeural"
@@ -1304,13 +1370,13 @@
       "readingTime": 28,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/agent-harness-build-fork-adopt-yc-qm.mp3",
+          "url": "/blog/audio/field-notes/agent-harness-build-fork-adopt-yc-qm.mp3",
           "durationSec": 1238.976,
           "byteSize": 7433856,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/agent-harness-build-fork-adopt-yc-qm.mp3",
+          "url": "/blog/audio-es/field-notes/agent-harness-build-fork-adopt-yc-qm.mp3",
           "durationSec": 1214.688,
           "byteSize": 7288128,
           "voice": "es-CO-GonzaloNeural"
@@ -1341,13 +1407,13 @@
       "readingTime": 31,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/dont-reinvent-the-agent-open-source-composition.mp3",
+          "url": "/blog/audio/field-notes/dont-reinvent-the-agent-open-source-composition.mp3",
           "durationSec": 1779.504,
           "byteSize": 10677024,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/dont-reinvent-the-agent-open-source-composition.mp3",
+          "url": "/blog/audio-es/field-notes/dont-reinvent-the-agent-open-source-composition.mp3",
           "durationSec": 1655.112,
           "byteSize": 9930672,
           "voice": "es-CO-GonzaloNeural"
@@ -1378,13 +1444,13 @@
       "readingTime": 34,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/enterprise-graph-mcp-architecture-gcp.mp3",
+          "url": "/blog/audio/field-notes/enterprise-graph-mcp-architecture-gcp.mp3",
           "durationSec": 1771.656,
           "byteSize": 10629936,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/enterprise-graph-mcp-architecture-gcp.mp3",
+          "url": "/blog/audio-es/field-notes/enterprise-graph-mcp-architecture-gcp.mp3",
           "durationSec": 1739.616,
           "byteSize": 10437696,
           "voice": "es-CO-GonzaloNeural"
@@ -1415,13 +1481,13 @@
       "readingTime": 35,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/production-graph-stack-agents-mcp-ontologies.mp3",
+          "url": "/blog/audio/field-notes/production-graph-stack-agents-mcp-ontologies.mp3",
           "durationSec": 2022,
           "byteSize": 12132000,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/production-graph-stack-agents-mcp-ontologies.mp3",
+          "url": "/blog/audio-es/field-notes/production-graph-stack-agents-mcp-ontologies.mp3",
           "durationSec": 1991.496,
           "byteSize": 11948976,
           "voice": "es-CO-GonzaloNeural"
@@ -1454,13 +1520,13 @@
       "readingTime": 44,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/enterprise-agent-memory-continuity-adk-geap.mp3",
+          "url": "/blog/audio/field-notes/enterprise-agent-memory-continuity-adk-geap.mp3",
           "durationSec": 2694,
           "byteSize": 16164000,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/enterprise-agent-memory-continuity-adk-geap.mp3",
+          "url": "/blog/audio-es/field-notes/enterprise-agent-memory-continuity-adk-geap.mp3",
           "durationSec": 2611.344,
           "byteSize": 15668064,
           "voice": "es-CO-GonzaloNeural"
@@ -1492,13 +1558,13 @@
       "readingTime": 28,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/openclaw-vs-hermes-self-hosted-agent-comparison.mp3",
+          "url": "/blog/audio/field-notes/openclaw-vs-hermes-self-hosted-agent-comparison.mp3",
           "durationSec": 1581.288,
           "byteSize": 9487728,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/openclaw-vs-hermes-self-hosted-agent-comparison.mp3",
+          "url": "/blog/audio-es/field-notes/openclaw-vs-hermes-self-hosted-agent-comparison.mp3",
           "durationSec": 1566.408,
           "byteSize": 9398448,
           "voice": "es-CO-GonzaloNeural"
@@ -1530,13 +1596,13 @@
       "readingTime": 31,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/hermes-self-improving-agent-persistent-memory.mp3",
+          "url": "/blog/audio/field-notes/hermes-self-improving-agent-persistent-memory.mp3",
           "durationSec": 1863.912,
           "byteSize": 11183472,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/hermes-self-improving-agent-persistent-memory.mp3",
+          "url": "/blog/audio-es/field-notes/hermes-self-improving-agent-persistent-memory.mp3",
           "durationSec": 1813.272,
           "byteSize": 10879632,
           "voice": "es-CO-GonzaloNeural"
@@ -1567,13 +1633,13 @@
       "readingTime": 32,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/openclaw-anatomy-viral-agent-platform.mp3",
+          "url": "/blog/audio/field-notes/openclaw-anatomy-viral-agent-platform.mp3",
           "durationSec": 1918.296,
           "byteSize": 11509776,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/openclaw-anatomy-viral-agent-platform.mp3",
+          "url": "/blog/audio-es/field-notes/openclaw-anatomy-viral-agent-platform.mp3",
           "durationSec": 1855.224,
           "byteSize": 11131344,
           "voice": "es-CO-GonzaloNeural"
@@ -1604,13 +1670,13 @@
       "readingTime": 33,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/magnifica-humanitas-ai-encyclical-analysis.mp3",
+          "url": "/blog/audio/research/magnifica-humanitas-ai-encyclical-analysis.mp3",
           "durationSec": 2194.2,
           "byteSize": 13165200,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/magnifica-humanitas-ai-encyclical-analysis.mp3",
+          "url": "/blog/audio-es/research/magnifica-humanitas-ai-encyclical-analysis.mp3",
           "durationSec": 2079.24,
           "byteSize": 12475440,
           "voice": "es-CO-GonzaloNeural"
@@ -1641,13 +1707,13 @@
       "readingTime": 35,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/finops-llm-agents-token-economics.mp3",
+          "url": "/blog/audio/field-notes/finops-llm-agents-token-economics.mp3",
           "durationSec": 2075.616,
           "byteSize": 12453696,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/finops-llm-agents-token-economics.mp3",
+          "url": "/blog/audio-es/field-notes/finops-llm-agents-token-economics.mp3",
           "durationSec": 2102.712,
           "byteSize": 12616272,
           "voice": "es-CO-GonzaloNeural"
@@ -1680,13 +1746,13 @@
       "readingTime": 35,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/bank-grade-agent-security-iam-gateways.mp3",
+          "url": "/blog/audio/field-notes/bank-grade-agent-security-iam-gateways.mp3",
           "durationSec": 2138.592,
           "byteSize": 12831552,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/bank-grade-agent-security-iam-gateways.mp3",
+          "url": "/blog/audio-es/field-notes/bank-grade-agent-security-iam-gateways.mp3",
           "durationSec": 2161.272,
           "byteSize": 12967632,
           "voice": "es-CO-GonzaloNeural"
@@ -1719,13 +1785,13 @@
       "readingTime": 33,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/agent-authentication-oauth-mcp-identity.mp3",
+          "url": "/blog/audio/field-notes/agent-authentication-oauth-mcp-identity.mp3",
           "durationSec": 2038.368,
           "byteSize": 12230208,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/agent-authentication-oauth-mcp-identity.mp3",
+          "url": "/blog/audio-es/field-notes/agent-authentication-oauth-mcp-identity.mp3",
           "durationSec": 2063.784,
           "byteSize": 12382704,
           "voice": "es-CO-GonzaloNeural"
@@ -1758,13 +1824,13 @@
       "readingTime": 40,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/claude-certified-architect-professional-exam-guide.mp3",
+          "url": "/blog/audio/field-notes/claude-certified-architect-professional-exam-guide.mp3",
           "durationSec": 2670.312,
           "byteSize": 16021872,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/claude-certified-architect-professional-exam-guide.mp3",
+          "url": "/blog/audio-es/field-notes/claude-certified-architect-professional-exam-guide.mp3",
           "durationSec": 2705.04,
           "byteSize": 16230240,
           "voice": "es-CO-GonzaloNeural"
@@ -1797,13 +1863,13 @@
       "readingTime": 35,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/claude-certified-developer-exam-guide.mp3",
+          "url": "/blog/audio/field-notes/claude-certified-developer-exam-guide.mp3",
           "durationSec": 1841.448,
           "byteSize": 11048688,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/claude-certified-developer-exam-guide.mp3",
+          "url": "/blog/audio-es/field-notes/claude-certified-developer-exam-guide.mp3",
           "durationSec": 1865.952,
           "byteSize": 11195712,
           "voice": "es-CO-GonzaloNeural"
@@ -1834,13 +1900,13 @@
       "readingTime": 36,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/claude-certified-associate-exam-guide.mp3",
+          "url": "/blog/audio/field-notes/claude-certified-associate-exam-guide.mp3",
           "durationSec": 2449.488,
           "byteSize": 14696928,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/claude-certified-associate-exam-guide.mp3",
+          "url": "/blog/audio-es/field-notes/claude-certified-associate-exam-guide.mp3",
           "durationSec": 2461.488,
           "byteSize": 14768928,
           "voice": "es-CO-GonzaloNeural"
@@ -1871,13 +1937,13 @@
       "readingTime": 38,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/graph-layer-in-production-mcp-build-vs-buy.mp3",
+          "url": "/blog/audio/field-notes/graph-layer-in-production-mcp-build-vs-buy.mp3",
           "durationSec": 1956.216,
           "byteSize": 11737296,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/graph-layer-in-production-mcp-build-vs-buy.mp3",
+          "url": "/blog/audio-es/field-notes/graph-layer-in-production-mcp-build-vs-buy.mp3",
           "durationSec": 2146.488,
           "byteSize": 12878928,
           "voice": "es-CO-GonzaloNeural"
@@ -1908,13 +1974,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/graph-memory-temporal-agents-graphiti-cognee.mp3",
+          "url": "/blog/audio/field-notes/graph-memory-temporal-agents-graphiti-cognee.mp3",
           "durationSec": 1522.248,
           "byteSize": 9133488,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/graph-memory-temporal-agents-graphiti-cognee.mp3",
+          "url": "/blog/audio-es/field-notes/graph-memory-temporal-agents-graphiti-cognee.mp3",
           "durationSec": 1471.128,
           "byteSize": 8826768,
           "voice": "es-CO-GonzaloNeural"
@@ -1945,13 +2011,13 @@
       "readingTime": 34,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/querying-code-graphs-blast-radius-localization.mp3",
+          "url": "/blog/audio/field-notes/querying-code-graphs-blast-radius-localization.mp3",
           "durationSec": 1985.568,
           "byteSize": 11913408,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/querying-code-graphs-blast-radius-localization.mp3",
+          "url": "/blog/audio-es/field-notes/querying-code-graphs-blast-radius-localization.mp3",
           "durationSec": 2016.456,
           "byteSize": 12098736,
           "voice": "es-CO-GonzaloNeural"
@@ -1982,13 +2048,13 @@
       "readingTime": 33,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/repo-to-graph-ast-vs-llm-extraction.mp3",
+          "url": "/blog/audio/field-notes/repo-to-graph-ast-vs-llm-extraction.mp3",
           "durationSec": 1829.064,
           "byteSize": 10974384,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/repo-to-graph-ast-vs-llm-extraction.mp3",
+          "url": "/blog/audio-es/field-notes/repo-to-graph-ast-vs-llm-extraction.mp3",
           "durationSec": 1830.816,
           "byteSize": 10984896,
           "voice": "es-CO-GonzaloNeural"
@@ -2019,13 +2085,13 @@
       "readingTime": 33,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/agent-graph-layer-why-grep-embeddings-fell-short.mp3",
+          "url": "/blog/audio/field-notes/agent-graph-layer-why-grep-embeddings-fell-short.mp3",
           "durationSec": 2008.296,
           "byteSize": 12049776,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/agent-graph-layer-why-grep-embeddings-fell-short.mp3",
+          "url": "/blog/audio-es/field-notes/agent-graph-layer-why-grep-embeddings-fell-short.mp3",
           "durationSec": 2009.616,
           "byteSize": 12057696,
           "voice": "es-CO-GonzaloNeural"
@@ -2055,13 +2121,13 @@
       "readingTime": 38,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/senior-product-engineering-scale-prioritization-architecture.mp3",
+          "url": "/blog/audio/field-notes/senior-product-engineering-scale-prioritization-architecture.mp3",
           "durationSec": 1897.872,
           "byteSize": 11387232,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/senior-product-engineering-scale-prioritization-architecture.mp3",
+          "url": "/blog/audio-es/field-notes/senior-product-engineering-scale-prioritization-architecture.mp3",
           "durationSec": 2359.056,
           "byteSize": 14154336,
           "voice": "es-CO-GonzaloNeural"
@@ -2091,13 +2157,13 @@
       "readingTime": 34,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/senior-distributed-theory-cap-pacelc-tradeoffs.mp3",
+          "url": "/blog/audio/field-notes/senior-distributed-theory-cap-pacelc-tradeoffs.mp3",
           "durationSec": 2071.752,
           "byteSize": 12430512,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/senior-distributed-theory-cap-pacelc-tradeoffs.mp3",
+          "url": "/blog/audio-es/field-notes/senior-distributed-theory-cap-pacelc-tradeoffs.mp3",
           "durationSec": 2026.56,
           "byteSize": 12159360,
           "voice": "es-CO-GonzaloNeural"
@@ -2127,13 +2193,13 @@
       "readingTime": 37,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/senior-api-design-contracts-versioning-dx.mp3",
+          "url": "/blog/audio/field-notes/senior-api-design-contracts-versioning-dx.mp3",
           "durationSec": 2203.968,
           "byteSize": 13223808,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/senior-api-design-contracts-versioning-dx.mp3",
+          "url": "/blog/audio-es/field-notes/senior-api-design-contracts-versioning-dx.mp3",
           "durationSec": 2268.984,
           "byteSize": 13613904,
           "voice": "es-CO-GonzaloNeural"
@@ -2164,13 +2230,13 @@
       "readingTime": 38,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/senior-data-modeling-query-patterns-database-design.mp3",
+          "url": "/blog/audio/field-notes/senior-data-modeling-query-patterns-database-design.mp3",
           "durationSec": 2372.88,
           "byteSize": 14237280,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/senior-data-modeling-query-patterns-database-design.mp3",
+          "url": "/blog/audio-es/field-notes/senior-data-modeling-query-patterns-database-design.mp3",
           "durationSec": 2364.576,
           "byteSize": 14187456,
           "voice": "es-CO-GonzaloNeural"
@@ -2201,13 +2267,13 @@
       "readingTime": 38,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/senior-infrastructure-distributed-systems-failure-networking.mp3",
+          "url": "/blog/audio/field-notes/senior-infrastructure-distributed-systems-failure-networking.mp3",
           "durationSec": 2333.64,
           "byteSize": 14001840,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/senior-infrastructure-distributed-systems-failure-networking.mp3",
+          "url": "/blog/audio-es/field-notes/senior-infrastructure-distributed-systems-failure-networking.mp3",
           "durationSec": 2244.624,
           "byteSize": 13467744,
           "voice": "es-CO-GonzaloNeural"
@@ -2239,13 +2305,13 @@
       "readingTime": 42,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/enterprise-agents-governance-security-business.mp3",
+          "url": "/blog/audio/field-notes/enterprise-agents-governance-security-business.mp3",
           "durationSec": 2383.272,
           "byteSize": 14299632,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/enterprise-agents-governance-security-business.mp3",
+          "url": "/blog/audio-es/field-notes/enterprise-agents-governance-security-business.mp3",
           "durationSec": 2557.68,
           "byteSize": 15346080,
           "voice": "es-CO-GonzaloNeural"
@@ -2276,13 +2342,13 @@
       "readingTime": 39,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/operating-agents-eval-observability-scale.mp3",
+          "url": "/blog/audio/field-notes/operating-agents-eval-observability-scale.mp3",
           "durationSec": 2283.36,
           "byteSize": 13700160,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/operating-agents-eval-observability-scale.mp3",
+          "url": "/blog/audio-es/field-notes/operating-agents-eval-observability-scale.mp3",
           "durationSec": 2298.024,
           "byteSize": 13788144,
           "voice": "es-CO-GonzaloNeural"
@@ -2313,13 +2379,13 @@
       "readingTime": 27,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/agent-integration-protocols-mcp-and-a2a.mp3",
+          "url": "/blog/audio/field-notes/agent-integration-protocols-mcp-and-a2a.mp3",
           "durationSec": 1400.976,
           "byteSize": 8405856,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/agent-integration-protocols-mcp-and-a2a.mp3",
+          "url": "/blog/audio-es/field-notes/agent-integration-protocols-mcp-and-a2a.mp3",
           "durationSec": 1697.928,
           "byteSize": 10187568,
           "voice": "es-CO-GonzaloNeural"
@@ -2350,13 +2416,13 @@
       "readingTime": 33,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/agent-memory-and-retrieval-embeddings-to-rag.mp3",
+          "url": "/blog/audio/field-notes/agent-memory-and-retrieval-embeddings-to-rag.mp3",
           "durationSec": 1902.456,
           "byteSize": 11414736,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/agent-memory-and-retrieval-embeddings-to-rag.mp3",
+          "url": "/blog/audio-es/field-notes/agent-memory-and-retrieval-embeddings-to-rag.mp3",
           "durationSec": 1990.488,
           "byteSize": 11942928,
           "voice": "es-CO-GonzaloNeural"
@@ -2387,13 +2453,13 @@
       "readingTime": 34,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/agent-architecture-and-orchestration.mp3",
+          "url": "/blog/audio/field-notes/agent-architecture-and-orchestration.mp3",
           "durationSec": 2047.536,
           "byteSize": 12285216,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/agent-architecture-and-orchestration.mp3",
+          "url": "/blog/audio-es/field-notes/agent-architecture-and-orchestration.mp3",
           "durationSec": 2026.056,
           "byteSize": 12156336,
           "voice": "es-CO-GonzaloNeural"
@@ -2424,13 +2490,13 @@
       "readingTime": 32,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/foundations-of-agentic-ai-llms-to-agents.mp3",
+          "url": "/blog/audio/field-notes/foundations-of-agentic-ai-llms-to-agents.mp3",
           "durationSec": 1672.992,
           "byteSize": 10037952,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/foundations-of-agentic-ai-llms-to-agents.mp3",
+          "url": "/blog/audio-es/field-notes/foundations-of-agentic-ai-llms-to-agents.mp3",
           "durationSec": 1838.616,
           "byteSize": 11031696,
           "voice": "es-CO-GonzaloNeural"
@@ -2463,13 +2529,13 @@
       "readingTime": 36,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/defining-the-knowledge-stack.mp3",
+          "url": "/blog/audio/field-notes/defining-the-knowledge-stack.mp3",
           "durationSec": 2054.232,
           "byteSize": 12325392,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/defining-the-knowledge-stack.mp3",
+          "url": "/blog/audio-es/field-notes/defining-the-knowledge-stack.mp3",
           "durationSec": 2028.36,
           "byteSize": 12170160,
           "voice": "es-CO-GonzaloNeural"
@@ -2501,13 +2567,13 @@
       "readingTime": 32,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/comparing-knowledge-bases-semantic-overlap.mp3",
+          "url": "/blog/audio/field-notes/comparing-knowledge-bases-semantic-overlap.mp3",
           "durationSec": 1665.048,
           "byteSize": 9990288,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/comparing-knowledge-bases-semantic-overlap.mp3",
+          "url": "/blog/audio-es/field-notes/comparing-knowledge-bases-semantic-overlap.mp3",
           "durationSec": 1630.344,
           "byteSize": 9782064,
           "voice": "es-CO-GonzaloNeural"
@@ -2540,13 +2606,13 @@
       "readingTime": 47,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/adk-advanced-evolution-of-agent-engineering.mp3",
+          "url": "/blog/audio/field-notes/adk-advanced-evolution-of-agent-engineering.mp3",
           "durationSec": 2897.28,
           "byteSize": 17383680,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/adk-advanced-evolution-of-agent-engineering.mp3",
+          "url": "/blog/audio-es/field-notes/adk-advanced-evolution-of-agent-engineering.mp3",
           "durationSec": 2853.336,
           "byteSize": 17120016,
           "voice": "es-CO-GonzaloNeural"
@@ -2578,13 +2644,13 @@
       "readingTime": 32,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/redis-for-ai-buy-vs-build-gcp.mp3",
+          "url": "/blog/audio/field-notes/redis-for-ai-buy-vs-build-gcp.mp3",
           "durationSec": 1682.928,
           "byteSize": 10097568,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/redis-for-ai-buy-vs-build-gcp.mp3",
+          "url": "/blog/audio-es/field-notes/redis-for-ai-buy-vs-build-gcp.mp3",
           "durationSec": 1900.272,
           "byteSize": 11401632,
           "voice": "es-CO-GonzaloNeural"
@@ -2616,13 +2682,13 @@
       "readingTime": 35,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/spanner-graph-for-knowledge-and-agents.mp3",
+          "url": "/blog/audio/field-notes/spanner-graph-for-knowledge-and-agents.mp3",
           "durationSec": 2031.408,
           "byteSize": 12188448,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/spanner-graph-for-knowledge-and-agents.mp3",
+          "url": "/blog/audio-es/field-notes/spanner-graph-for-knowledge-and-agents.mp3",
           "durationSec": 1979.328,
           "byteSize": 11875968,
           "voice": "es-CO-GonzaloNeural"
@@ -2654,13 +2720,13 @@
       "readingTime": 32,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/gemini-knowledge-catalog-workshop.mp3",
+          "url": "/blog/audio/field-notes/gemini-knowledge-catalog-workshop.mp3",
           "durationSec": 1710.504,
           "byteSize": 10263024,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/gemini-knowledge-catalog-workshop.mp3",
+          "url": "/blog/audio-es/field-notes/gemini-knowledge-catalog-workshop.mp3",
           "durationSec": 1858.776,
           "byteSize": 11152656,
           "voice": "es-CO-GonzaloNeural"
@@ -2692,13 +2758,13 @@
       "readingTime": 34,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/vector-databases-indexes-to-vertex-search.mp3",
+          "url": "/blog/audio/field-notes/vector-databases-indexes-to-vertex-search.mp3",
           "durationSec": 2094.48,
           "byteSize": 12566880,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/vector-databases-indexes-to-vertex-search.mp3",
+          "url": "/blog/audio-es/field-notes/vector-databases-indexes-to-vertex-search.mp3",
           "durationSec": 2075.784,
           "byteSize": 12454704,
           "voice": "es-CO-GonzaloNeural"
@@ -2729,13 +2795,13 @@
       "readingTime": 30,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/curiosities/regex-engines-finite-automata.mp3",
+          "url": "/blog/audio/curiosities/regex-engines-finite-automata.mp3",
           "durationSec": 1676.832,
           "byteSize": 10060992,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/curiosities/regex-engines-finite-automata.mp3",
+          "url": "/blog/audio-es/curiosities/regex-engines-finite-automata.mp3",
           "durationSec": 1641.456,
           "byteSize": 9848736,
           "voice": "es-CO-GonzaloNeural"
@@ -2768,13 +2834,13 @@
       "readingTime": 40,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/enterprise-agent-governance-lifecycle.mp3",
+          "url": "/blog/audio/field-notes/enterprise-agent-governance-lifecycle.mp3",
           "durationSec": 2452.512,
           "byteSize": 14715072,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/enterprise-agent-governance-lifecycle.mp3",
+          "url": "/blog/audio-es/field-notes/enterprise-agent-governance-lifecycle.mp3",
           "durationSec": 2439.936,
           "byteSize": 14639616,
           "voice": "es-CO-GonzaloNeural"
@@ -2807,13 +2873,13 @@
       "readingTime": 40,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/knowledge-as-a-product.mp3",
+          "url": "/blog/audio/field-notes/knowledge-as-a-product.mp3",
           "durationSec": 2200.68,
           "byteSize": 13204080,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/knowledge-as-a-product.mp3",
+          "url": "/blog/audio-es/field-notes/knowledge-as-a-product.mp3",
           "durationSec": 2234.832,
           "byteSize": 13408992,
           "voice": "es-CO-GonzaloNeural"
@@ -2844,13 +2910,13 @@
       "readingTime": 33,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/dev-environments-for-ai-teams.mp3",
+          "url": "/blog/audio/field-notes/dev-environments-for-ai-teams.mp3",
           "durationSec": 1814.28,
           "byteSize": 10885680,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/dev-environments-for-ai-teams.mp3",
+          "url": "/blog/audio-es/field-notes/dev-environments-for-ai-teams.mp3",
           "durationSec": 2083.56,
           "byteSize": 12501360,
           "voice": "es-CO-GonzaloNeural"
@@ -2880,13 +2946,13 @@
       "readingTime": 23,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/agent-architectures-productive-patterns.mp3",
+          "url": "/blog/audio/field-notes/agent-architectures-productive-patterns.mp3",
           "durationSec": 1800.576,
           "byteSize": 10803456,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/agent-architectures-productive-patterns.mp3",
+          "url": "/blog/audio-es/field-notes/agent-architectures-productive-patterns.mp3",
           "durationSec": 1749.648,
           "byteSize": 10497888,
           "voice": "es-CO-GonzaloNeural"
@@ -2917,13 +2983,13 @@
       "readingTime": 35,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/rl-algorithm-taxonomy-tour.mp3",
+          "url": "/blog/audio/field-notes/rl-algorithm-taxonomy-tour.mp3",
           "durationSec": 1706.688,
           "byteSize": 10240128,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/rl-algorithm-taxonomy-tour.mp3",
+          "url": "/blog/audio-es/field-notes/rl-algorithm-taxonomy-tour.mp3",
           "durationSec": 2212.92,
           "byteSize": 13277520,
           "voice": "es-CO-GonzaloNeural"
@@ -2955,13 +3021,13 @@
       "readingTime": 37,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/ml-cert-review-part-2-deep-learning-and-beyond.mp3",
+          "url": "/blog/audio/field-notes/ml-cert-review-part-2-deep-learning-and-beyond.mp3",
           "durationSec": 1990.032,
           "byteSize": 11940192,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/ml-cert-review-part-2-deep-learning-and-beyond.mp3",
+          "url": "/blog/audio-es/field-notes/ml-cert-review-part-2-deep-learning-and-beyond.mp3",
           "durationSec": 2220.696,
           "byteSize": 13324176,
           "voice": "es-CO-GonzaloNeural"
@@ -2992,13 +3058,13 @@
       "readingTime": 38,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/ml-cert-review-part-1-foundations.mp3",
+          "url": "/blog/audio/field-notes/ml-cert-review-part-1-foundations.mp3",
           "durationSec": 2159.328,
           "byteSize": 12955968,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/ml-cert-review-part-1-foundations.mp3",
+          "url": "/blog/audio-es/field-notes/ml-cert-review-part-1-foundations.mp3",
           "durationSec": 2327.064,
           "byteSize": 13962384,
           "voice": "es-CO-GonzaloNeural"
@@ -3027,13 +3093,13 @@
       "readingTime": 27,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/google-cloud-certifications-2026-roadmap.mp3",
+          "url": "/blog/audio/field-notes/google-cloud-certifications-2026-roadmap.mp3",
           "durationSec": 1588.872,
           "byteSize": 9533232,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/google-cloud-certifications-2026-roadmap.mp3",
+          "url": "/blog/audio-es/field-notes/google-cloud-certifications-2026-roadmap.mp3",
           "durationSec": 1657.944,
           "byteSize": 9947664,
           "voice": "es-CO-GonzaloNeural"
@@ -3064,13 +3130,13 @@
       "readingTime": 35,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/application-data-flow-replicas-backups.mp3",
+          "url": "/blog/audio/field-notes/application-data-flow-replicas-backups.mp3",
           "durationSec": 2038.992,
           "byteSize": 12233952,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/application-data-flow-replicas-backups.mp3",
+          "url": "/blog/audio-es/field-notes/application-data-flow-replicas-backups.mp3",
           "durationSec": 1996.2,
           "byteSize": 11977200,
           "voice": "es-CO-GonzaloNeural"
@@ -3103,13 +3169,13 @@
       "readingTime": 46,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/google-adk-agent-development-deep-dive.mp3",
+          "url": "/blog/audio/field-notes/google-adk-agent-development-deep-dive.mp3",
           "durationSec": 2470.128,
           "byteSize": 14820768,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/google-adk-agent-development-deep-dive.mp3",
+          "url": "/blog/audio-es/field-notes/google-adk-agent-development-deep-dive.mp3",
           "durationSec": 2440.56,
           "byteSize": 14643360,
           "voice": "es-CO-GonzaloNeural"
@@ -3142,13 +3208,13 @@
       "readingTime": 40,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/stack-recommendations-after-100-posts.mp3",
+          "url": "/blog/audio/field-notes/stack-recommendations-after-100-posts.mp3",
           "durationSec": 2286.744,
           "byteSize": 13720464,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/stack-recommendations-after-100-posts.mp3",
+          "url": "/blog/audio-es/field-notes/stack-recommendations-after-100-posts.mp3",
           "durationSec": 2354.136,
           "byteSize": 14124816,
           "voice": "es-CO-GonzaloNeural"
@@ -3179,13 +3245,13 @@
       "readingTime": 32,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/curiosities/100-posts-knowledge-graph-retrospective.mp3",
+          "url": "/blog/audio/curiosities/100-posts-knowledge-graph-retrospective.mp3",
           "durationSec": 1120.68,
           "byteSize": 6724080,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/curiosities/100-posts-knowledge-graph-retrospective.mp3",
+          "url": "/blog/audio-es/curiosities/100-posts-knowledge-graph-retrospective.mp3",
           "durationSec": 2181.984,
           "byteSize": 13091904,
           "voice": "es-CO-GonzaloNeural"
@@ -3218,13 +3284,13 @@
       "readingTime": 47,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/agent-engineering-disciplines.mp3",
+          "url": "/blog/audio/field-notes/agent-engineering-disciplines.mp3",
           "durationSec": 1821.6,
           "byteSize": 10929600,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/agent-engineering-disciplines.mp3",
+          "url": "/blog/audio-es/field-notes/agent-engineering-disciplines.mp3",
           "durationSec": 2651.616,
           "byteSize": 15909696,
           "voice": "es-CO-GonzaloNeural"
@@ -3257,13 +3323,13 @@
       "readingTime": 37,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/knowledge-catalog-vs-ontologies.mp3",
+          "url": "/blog/audio/field-notes/knowledge-catalog-vs-ontologies.mp3",
           "durationSec": 1675.392,
           "byteSize": 10052352,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/knowledge-catalog-vs-ontologies.mp3",
+          "url": "/blog/audio-es/field-notes/knowledge-catalog-vs-ontologies.mp3",
           "durationSec": 1855.68,
           "byteSize": 11134080,
           "voice": "es-CO-GonzaloNeural"
@@ -3296,13 +3362,13 @@
       "readingTime": 38,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/gemini-enterprise-knowledge-catalog-deep-dive.mp3",
+          "url": "/blog/audio/field-notes/gemini-enterprise-knowledge-catalog-deep-dive.mp3",
           "durationSec": 1696.248,
           "byteSize": 10177488,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/gemini-enterprise-knowledge-catalog-deep-dive.mp3",
+          "url": "/blog/audio-es/field-notes/gemini-enterprise-knowledge-catalog-deep-dive.mp3",
           "durationSec": 2146.704,
           "byteSize": 12880224,
           "voice": "es-CO-GonzaloNeural"
@@ -3335,13 +3401,13 @@
       "readingTime": 37,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/google-cloud-next-2026-agent-native-stack.mp3",
+          "url": "/blog/audio/field-notes/google-cloud-next-2026-agent-native-stack.mp3",
           "durationSec": 1786.68,
           "byteSize": 10720080,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/google-cloud-next-2026-agent-native-stack.mp3",
+          "url": "/blog/audio-es/field-notes/google-cloud-next-2026-agent-native-stack.mp3",
           "durationSec": 2341.656,
           "byteSize": 14049936,
           "voice": "es-CO-GonzaloNeural"
@@ -3373,13 +3439,13 @@
       "readingTime": 41,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/agent-guardrails-field-guide.mp3",
+          "url": "/blog/audio/field-notes/agent-guardrails-field-guide.mp3",
           "durationSec": 2248.176,
           "byteSize": 13489056,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/agent-guardrails-field-guide.mp3",
+          "url": "/blog/audio-es/field-notes/agent-guardrails-field-guide.mp3",
           "durationSec": 2297.952,
           "byteSize": 13787712,
           "voice": "es-CO-GonzaloNeural"
@@ -3412,13 +3478,13 @@
       "readingTime": 30,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/populating-knowledge-graph-llms-banking.mp3",
+          "url": "/blog/audio/field-notes/populating-knowledge-graph-llms-banking.mp3",
           "durationSec": 1390.728,
           "byteSize": 8344368,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/populating-knowledge-graph-llms-banking.mp3",
+          "url": "/blog/audio-es/field-notes/populating-knowledge-graph-llms-banking.mp3",
           "durationSec": 1652.64,
           "byteSize": 9915840,
           "voice": "es-CO-GonzaloNeural"
@@ -3450,13 +3516,13 @@
       "readingTime": 30,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/ontology-production-pipeline-gcp.mp3",
+          "url": "/blog/audio/field-notes/ontology-production-pipeline-gcp.mp3",
           "durationSec": 1455.528,
           "byteSize": 8733168,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/ontology-production-pipeline-gcp.mp3",
+          "url": "/blog/audio-es/field-notes/ontology-production-pipeline-gcp.mp3",
           "durationSec": 1471.896,
           "byteSize": 8831376,
           "voice": "es-CO-GonzaloNeural"
@@ -3488,13 +3554,13 @@
       "readingTime": 33,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/modular-ontologies-core-domains-pattern.mp3",
+          "url": "/blog/audio/field-notes/modular-ontologies-core-domains-pattern.mp3",
           "durationSec": 1800.744,
           "byteSize": 10804464,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/modular-ontologies-core-domains-pattern.mp3",
+          "url": "/blog/audio-es/field-notes/modular-ontologies-core-domains-pattern.mp3",
           "durationSec": 1757.712,
           "byteSize": 10546272,
           "voice": "es-CO-GonzaloNeural"
@@ -3526,13 +3592,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/tbox-abox-schema-facts-distinction.mp3",
+          "url": "/blog/audio/field-notes/tbox-abox-schema-facts-distinction.mp3",
           "durationSec": 1542.456,
           "byteSize": 9254736,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/tbox-abox-schema-facts-distinction.mp3",
+          "url": "/blog/audio-es/field-notes/tbox-abox-schema-facts-distinction.mp3",
           "durationSec": 1540.536,
           "byteSize": 9243216,
           "voice": "es-CO-GonzaloNeural"
@@ -3563,13 +3629,13 @@
       "readingTime": 37,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/ontology-grounded-rag-chunks-in-nodes.mp3",
+          "url": "/blog/audio/research/ontology-grounded-rag-chunks-in-nodes.mp3",
           "durationSec": 2166.36,
           "byteSize": 12998160,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/ontology-grounded-rag-chunks-in-nodes.mp3",
+          "url": "/blog/audio-es/research/ontology-grounded-rag-chunks-in-nodes.mp3",
           "durationSec": 2160.144,
           "byteSize": 12960864,
           "voice": "es-CO-GonzaloNeural"
@@ -3600,13 +3666,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/query-routing-agent-decisions.mp3",
+          "url": "/blog/audio/field-notes/query-routing-agent-decisions.mp3",
           "durationSec": 1462.032,
           "byteSize": 8772192,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/query-routing-agent-decisions.mp3",
+          "url": "/blog/audio-es/field-notes/query-routing-agent-decisions.mp3",
           "durationSec": 1522.536,
           "byteSize": 9135216,
           "voice": "es-CO-GonzaloNeural"
@@ -3637,13 +3703,13 @@
       "readingTime": 31,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/ontology-to-agent-toolbox.mp3",
+          "url": "/blog/audio/field-notes/ontology-to-agent-toolbox.mp3",
           "durationSec": 1572.744,
           "byteSize": 9436464,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/ontology-to-agent-toolbox.mp3",
+          "url": "/blog/audio-es/field-notes/ontology-to-agent-toolbox.mp3",
           "durationSec": 1642.656,
           "byteSize": 9855936,
           "voice": "es-CO-GonzaloNeural"
@@ -3674,13 +3740,13 @@
       "readingTime": 31,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/lookml-semantic-layer-data-modeling.mp3",
+          "url": "/blog/audio/field-notes/lookml-semantic-layer-data-modeling.mp3",
           "durationSec": 1756.368,
           "byteSize": 10538208,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/lookml-semantic-layer-data-modeling.mp3",
+          "url": "/blog/audio-es/field-notes/lookml-semantic-layer-data-modeling.mp3",
           "durationSec": 1685.904,
           "byteSize": 10115424,
           "voice": "es-CO-GonzaloNeural"
@@ -3709,13 +3775,13 @@
       "readingTime": 23,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/curiosities/network-science-communities-centrality.mp3",
+          "url": "/blog/audio/curiosities/network-science-communities-centrality.mp3",
           "durationSec": 1517.232,
           "byteSize": 9103392,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/curiosities/network-science-communities-centrality.mp3",
+          "url": "/blog/audio-es/curiosities/network-science-communities-centrality.mp3",
           "durationSec": 1505.136,
           "byteSize": 9030816,
           "voice": "es-CO-GonzaloNeural"
@@ -3744,13 +3810,13 @@
       "readingTime": 26,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/curiosities/graph-theory-mathematics-of-connections.mp3",
+          "url": "/blog/audio/curiosities/graph-theory-mathematics-of-connections.mp3",
           "durationSec": 1481.376,
           "byteSize": 8888256,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/curiosities/graph-theory-mathematics-of-connections.mp3",
+          "url": "/blog/audio-es/curiosities/graph-theory-mathematics-of-connections.mp3",
           "durationSec": 1465.512,
           "byteSize": 8793072,
           "voice": "es-CO-GonzaloNeural"
@@ -3779,13 +3845,13 @@
       "readingTime": 23,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/curiosities/ramanujan-constant-almost-integer.mp3",
+          "url": "/blog/audio/curiosities/ramanujan-constant-almost-integer.mp3",
           "durationSec": 1209.936,
           "byteSize": 7259616,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/curiosities/ramanujan-constant-almost-integer.mp3",
+          "url": "/blog/audio-es/curiosities/ramanujan-constant-almost-integer.mp3",
           "durationSec": 1205.784,
           "byteSize": 7234704,
           "voice": "es-CO-GonzaloNeural"
@@ -3814,13 +3880,13 @@
       "readingTime": 27,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/curiosities/fermat-n4-infinite-descent.mp3",
+          "url": "/blog/audio/curiosities/fermat-n4-infinite-descent.mp3",
           "durationSec": 992.544,
           "byteSize": 5955264,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/curiosities/fermat-n4-infinite-descent.mp3",
+          "url": "/blog/audio-es/curiosities/fermat-n4-infinite-descent.mp3",
           "durationSec": 1146.72,
           "byteSize": 6880320,
           "voice": "es-CO-GonzaloNeural"
@@ -3851,13 +3917,13 @@
       "readingTime": 27,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/curiosities/algebraic-number-theory-when-factorization-breaks.mp3",
+          "url": "/blog/audio/curiosities/algebraic-number-theory-when-factorization-breaks.mp3",
           "durationSec": 1243.872,
           "byteSize": 7463232,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/curiosities/algebraic-number-theory-when-factorization-breaks.mp3",
+          "url": "/blog/audio-es/curiosities/algebraic-number-theory-when-factorization-breaks.mp3",
           "durationSec": 1232.712,
           "byteSize": 7396272,
           "voice": "es-CO-GonzaloNeural"
@@ -3888,13 +3954,13 @@
       "readingTime": 24,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/curiosities/pagerank-eigenvectors.mp3",
+          "url": "/blog/audio/curiosities/pagerank-eigenvectors.mp3",
           "durationSec": 1286.832,
           "byteSize": 7720992,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/curiosities/pagerank-eigenvectors.mp3",
+          "url": "/blog/audio-es/curiosities/pagerank-eigenvectors.mp3",
           "durationSec": 1306.488,
           "byteSize": 7838928,
           "voice": "es-CO-GonzaloNeural"
@@ -3926,13 +3992,13 @@
       "readingTime": 31,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/graph-neural-networks-learning-structured-data.mp3",
+          "url": "/blog/audio/field-notes/graph-neural-networks-learning-structured-data.mp3",
           "durationSec": 1938.816,
           "byteSize": 11632896,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/graph-neural-networks-learning-structured-data.mp3",
+          "url": "/blog/audio-es/field-notes/graph-neural-networks-learning-structured-data.mp3",
           "durationSec": 2000.76,
           "byteSize": 12004560,
           "voice": "es-CO-GonzaloNeural"
@@ -3963,13 +4029,13 @@
       "readingTime": 35,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/vertex-ai-gcp-ml-platform-cli.mp3",
+          "url": "/blog/audio/field-notes/vertex-ai-gcp-ml-platform-cli.mp3",
           "durationSec": 1723.92,
           "byteSize": 10343520,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/vertex-ai-gcp-ml-platform-cli.mp3",
+          "url": "/blog/audio-es/field-notes/vertex-ai-gcp-ml-platform-cli.mp3",
           "durationSec": 1965.096,
           "byteSize": 11790576,
           "voice": "es-CO-GonzaloNeural"
@@ -3999,13 +4065,13 @@
       "readingTime": 38,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/network-fundamentals-every-concept.mp3",
+          "url": "/blog/audio/field-notes/network-fundamentals-every-concept.mp3",
           "durationSec": 2557.968,
           "byteSize": 15347808,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/network-fundamentals-every-concept.mp3",
+          "url": "/blog/audio-es/field-notes/network-fundamentals-every-concept.mp3",
           "durationSec": 2575.872,
           "byteSize": 15455232,
           "voice": "es-CO-GonzaloNeural"
@@ -4036,13 +4102,13 @@
       "readingTime": 32,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/terraform-infrastructure-as-code.mp3",
+          "url": "/blog/audio/field-notes/terraform-infrastructure-as-code.mp3",
           "durationSec": 1626.936,
           "byteSize": 9761616,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/terraform-infrastructure-as-code.mp3",
+          "url": "/blog/audio-es/field-notes/terraform-infrastructure-as-code.mp3",
           "durationSec": 1674.432,
           "byteSize": 10046592,
           "voice": "es-CO-GonzaloNeural"
@@ -4071,13 +4137,13 @@
       "readingTime": 26,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/curiosities/shannon-number-chess-game-tree.mp3",
+          "url": "/blog/audio/curiosities/shannon-number-chess-game-tree.mp3",
           "durationSec": 1600.944,
           "byteSize": 9605664,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/curiosities/shannon-number-chess-game-tree.mp3",
+          "url": "/blog/audio-es/curiosities/shannon-number-chess-game-tree.mp3",
           "durationSec": 1593.456,
           "byteSize": 9560736,
           "voice": "es-CO-GonzaloNeural"
@@ -4108,13 +4174,13 @@
       "readingTime": 32,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/mcp-server-nl-to-powerbi-dashboard.mp3",
+          "url": "/blog/audio/field-notes/mcp-server-nl-to-powerbi-dashboard.mp3",
           "durationSec": 1374.576,
           "byteSize": 8247456,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/mcp-server-nl-to-powerbi-dashboard.mp3",
+          "url": "/blog/audio-es/field-notes/mcp-server-nl-to-powerbi-dashboard.mp3",
           "durationSec": 1418.976,
           "byteSize": 8513856,
           "voice": "es-CO-GonzaloNeural"
@@ -4145,13 +4211,13 @@
       "readingTime": 34,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/kubernetes-minimum-subset-ml.mp3",
+          "url": "/blog/audio/field-notes/kubernetes-minimum-subset-ml.mp3",
           "durationSec": 1894.2,
           "byteSize": 11365200,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/kubernetes-minimum-subset-ml.mp3",
+          "url": "/blog/audio-es/field-notes/kubernetes-minimum-subset-ml.mp3",
           "durationSec": 1951.944,
           "byteSize": 11711664,
           "voice": "es-CO-GonzaloNeural"
@@ -4182,13 +4248,13 @@
       "readingTime": 31,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/multimodal-embeddings-metric-problem.mp3",
+          "url": "/blog/audio/field-notes/multimodal-embeddings-metric-problem.mp3",
           "durationSec": 1917.168,
           "byteSize": 11503008,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/multimodal-embeddings-metric-problem.mp3",
+          "url": "/blog/audio-es/field-notes/multimodal-embeddings-metric-problem.mp3",
           "durationSec": 1940.04,
           "byteSize": 11640240,
           "voice": "es-CO-GonzaloNeural"
@@ -4217,13 +4283,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/bash-daily-driver-ml-engineer.mp3",
+          "url": "/blog/audio/field-notes/bash-daily-driver-ml-engineer.mp3",
           "durationSec": 1212.312,
           "byteSize": 7273872,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/bash-daily-driver-ml-engineer.mp3",
+          "url": "/blog/audio-es/field-notes/bash-daily-driver-ml-engineer.mp3",
           "durationSec": 1276.68,
           "byteSize": 7660080,
           "voice": "es-CO-GonzaloNeural"
@@ -4254,13 +4320,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/llm-caching-four-layers.mp3",
+          "url": "/blog/audio/field-notes/llm-caching-four-layers.mp3",
           "durationSec": 1515.96,
           "byteSize": 9095760,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/llm-caching-four-layers.mp3",
+          "url": "/blog/audio-es/field-notes/llm-caching-four-layers.mp3",
           "durationSec": 1576.488,
           "byteSize": 9458928,
           "voice": "es-CO-GonzaloNeural"
@@ -4291,13 +4357,13 @@
       "readingTime": 33,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/production-llm-agents-patterns.mp3",
+          "url": "/blog/audio/field-notes/production-llm-agents-patterns.mp3",
           "durationSec": 1707.696,
           "byteSize": 10246176,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/production-llm-agents-patterns.mp3",
+          "url": "/blog/audio-es/field-notes/production-llm-agents-patterns.mp3",
           "durationSec": 1740.936,
           "byteSize": 10445616,
           "voice": "es-CO-GonzaloNeural"
@@ -4328,13 +4394,13 @@
       "readingTime": 32,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/content-addressable-hash-as-engineering-tool.mp3",
+          "url": "/blog/audio/field-notes/content-addressable-hash-as-engineering-tool.mp3",
           "durationSec": 1754.232,
           "byteSize": 10525392,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/content-addressable-hash-as-engineering-tool.mp3",
+          "url": "/blog/audio-es/field-notes/content-addressable-hash-as-engineering-tool.mp3",
           "durationSec": 1750.752,
           "byteSize": 10504512,
           "voice": "es-CO-GonzaloNeural"
@@ -4365,13 +4431,13 @@
       "readingTime": 25,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/emotion-concepts-in-llms.mp3",
+          "url": "/blog/audio/research/emotion-concepts-in-llms.mp3",
           "durationSec": 1556.616,
           "byteSize": 9339696,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/emotion-concepts-in-llms.mp3",
+          "url": "/blog/audio-es/research/emotion-concepts-in-llms.mp3",
           "durationSec": 1541.664,
           "byteSize": 9249984,
           "voice": "es-CO-GonzaloNeural"
@@ -4401,13 +4467,13 @@
       "readingTime": 38,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/microgpt-reading-karpathy.mp3",
+          "url": "/blog/audio/research/microgpt-reading-karpathy.mp3",
           "durationSec": 2250.408,
           "byteSize": 13502448,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/microgpt-reading-karpathy.mp3",
+          "url": "/blog/audio-es/research/microgpt-reading-karpathy.mp3",
           "durationSec": 2584.224,
           "byteSize": 15505344,
           "voice": "es-CO-GonzaloNeural"
@@ -4438,13 +4504,13 @@
       "readingTime": 44,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/claude-code-complete-guide.mp3",
+          "url": "/blog/audio/field-notes/claude-code-complete-guide.mp3",
           "durationSec": 1464.264,
           "byteSize": 8785584,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/claude-code-complete-guide.mp3",
+          "url": "/blog/audio-es/field-notes/claude-code-complete-guide.mp3",
           "durationSec": 1347.624,
           "byteSize": 8085744,
           "voice": "es-CO-GonzaloNeural"
@@ -4475,13 +4541,13 @@
       "readingTime": 44,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/git-and-github-complete-guide.mp3",
+          "url": "/blog/audio/field-notes/git-and-github-complete-guide.mp3",
           "durationSec": 2879.304,
           "byteSize": 17275824,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/git-and-github-complete-guide.mp3",
+          "url": "/blog/audio-es/field-notes/git-and-github-complete-guide.mp3",
           "durationSec": 3101.76,
           "byteSize": 18610560,
           "voice": "es-CO-GonzaloNeural"
@@ -4512,13 +4578,13 @@
       "readingTime": 25,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/apache-airflow-orchestration.mp3",
+          "url": "/blog/audio/field-notes/apache-airflow-orchestration.mp3",
           "durationSec": 1530.72,
           "byteSize": 9184320,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/apache-airflow-orchestration.mp3",
+          "url": "/blog/audio-es/field-notes/apache-airflow-orchestration.mp3",
           "durationSec": 1540.44,
           "byteSize": 9242640,
           "voice": "es-CO-GonzaloNeural"
@@ -4549,13 +4615,13 @@
       "readingTime": 28,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/fine-tuning-embeddings.mp3",
+          "url": "/blog/audio/field-notes/fine-tuning-embeddings.mp3",
           "durationSec": 1625.256,
           "byteSize": 9751536,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/fine-tuning-embeddings.mp3",
+          "url": "/blog/audio-es/field-notes/fine-tuning-embeddings.mp3",
           "durationSec": 1661.328,
           "byteSize": 9967968,
           "voice": "es-CO-GonzaloNeural"
@@ -4586,13 +4652,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/mamba-selective-state-spaces.mp3",
+          "url": "/blog/audio/research/mamba-selective-state-spaces.mp3",
           "durationSec": 1791.48,
           "byteSize": 10748880,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/mamba-selective-state-spaces.mp3",
+          "url": "/blog/audio-es/research/mamba-selective-state-spaces.mp3",
           "durationSec": 1783.968,
           "byteSize": 10703808,
           "voice": "es-CO-GonzaloNeural"
@@ -4623,13 +4689,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/elevenlabs-voice-ai-engineering.mp3",
+          "url": "/blog/audio/field-notes/elevenlabs-voice-ai-engineering.mp3",
           "durationSec": 1710.048,
           "byteSize": 10260288,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/elevenlabs-voice-ai-engineering.mp3",
+          "url": "/blog/audio-es/field-notes/elevenlabs-voice-ai-engineering.mp3",
           "durationSec": 1740.576,
           "byteSize": 10443456,
           "voice": "es-CO-GonzaloNeural"
@@ -4660,13 +4726,13 @@
       "readingTime": 28,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/knowledge-base-curation.mp3",
+          "url": "/blog/audio/field-notes/knowledge-base-curation.mp3",
           "durationSec": 1270.224,
           "byteSize": 7621344,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/knowledge-base-curation.mp3",
+          "url": "/blog/audio-es/field-notes/knowledge-base-curation.mp3",
           "durationSec": 1434.6,
           "byteSize": 8607600,
           "voice": "es-CO-GonzaloNeural"
@@ -4697,13 +4763,13 @@
       "readingTime": 25,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/knowledge-graphs-practice.mp3",
+          "url": "/blog/audio/field-notes/knowledge-graphs-practice.mp3",
           "durationSec": 1086.408,
           "byteSize": 6518448,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/knowledge-graphs-practice.mp3",
+          "url": "/blog/audio-es/field-notes/knowledge-graphs-practice.mp3",
           "durationSec": 1362.456,
           "byteSize": 8174736,
           "voice": "es-CO-GonzaloNeural"
@@ -4734,13 +4800,13 @@
       "readingTime": 25,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/enterprise-ai-platform-selection.mp3",
+          "url": "/blog/audio/field-notes/enterprise-ai-platform-selection.mp3",
           "durationSec": 1352.568,
           "byteSize": 8115408,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/enterprise-ai-platform-selection.mp3",
+          "url": "/blog/audio-es/field-notes/enterprise-ai-platform-selection.mp3",
           "durationSec": 1377.504,
           "byteSize": 8265024,
           "voice": "es-CO-GonzaloNeural"
@@ -4770,13 +4836,13 @@
       "readingTime": 26,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/ontologies-building-knowledge-bases.mp3",
+          "url": "/blog/audio/field-notes/ontologies-building-knowledge-bases.mp3",
           "durationSec": 1470.36,
           "byteSize": 8822160,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/ontologies-building-knowledge-bases.mp3",
+          "url": "/blog/audio-es/field-notes/ontologies-building-knowledge-bases.mp3",
           "durationSec": 1500.456,
           "byteSize": 9002736,
           "voice": "es-CO-GonzaloNeural"
@@ -4807,13 +4873,13 @@
       "readingTime": 26,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/data-silos-breaking-information-barriers.mp3",
+          "url": "/blog/audio/field-notes/data-silos-breaking-information-barriers.mp3",
           "durationSec": 1596.96,
           "byteSize": 9581760,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/data-silos-breaking-information-barriers.mp3",
+          "url": "/blog/audio-es/field-notes/data-silos-breaking-information-barriers.mp3",
           "durationSec": 1616.424,
           "byteSize": 9698544,
           "voice": "es-CO-GonzaloNeural"
@@ -4844,13 +4910,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/dama-dmbok-data-governance.mp3",
+          "url": "/blog/audio/field-notes/dama-dmbok-data-governance.mp3",
           "durationSec": 1643.904,
           "byteSize": 9863424,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/dama-dmbok-data-governance.mp3",
+          "url": "/blog/audio-es/field-notes/dama-dmbok-data-governance.mp3",
           "durationSec": 1660.848,
           "byteSize": 9965088,
           "voice": "es-CO-GonzaloNeural"
@@ -4881,13 +4947,13 @@
       "readingTime": 25,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/apache-spark-ecosystem-guide.mp3",
+          "url": "/blog/audio/field-notes/apache-spark-ecosystem-guide.mp3",
           "durationSec": 1442.28,
           "byteSize": 8653680,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/apache-spark-ecosystem-guide.mp3",
+          "url": "/blog/audio-es/field-notes/apache-spark-ecosystem-guide.mp3",
           "durationSec": 1433.568,
           "byteSize": 8601408,
           "voice": "es-CO-GonzaloNeural"
@@ -4918,13 +4984,13 @@
       "readingTime": 28,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/dataiku-enterprise-data-ai-ecosystem.mp3",
+          "url": "/blog/audio/field-notes/dataiku-enterprise-data-ai-ecosystem.mp3",
           "durationSec": 1555.992,
           "byteSize": 9335952,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/dataiku-enterprise-data-ai-ecosystem.mp3",
+          "url": "/blog/audio-es/field-notes/dataiku-enterprise-data-ai-ecosystem.mp3",
           "durationSec": 1682.88,
           "byteSize": 10097280,
           "voice": "es-CO-GonzaloNeural"
@@ -4955,13 +5021,13 @@
       "readingTime": 27,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/document-processing-ocr-layout.mp3",
+          "url": "/blog/audio/field-notes/document-processing-ocr-layout.mp3",
           "durationSec": 1587.888,
           "byteSize": 9527328,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/document-processing-ocr-layout.mp3",
+          "url": "/blog/audio-es/field-notes/document-processing-ocr-layout.mp3",
           "durationSec": 1701.192,
           "byteSize": 10207152,
           "voice": "es-CO-GonzaloNeural"
@@ -4992,13 +5058,13 @@
       "readingTime": 27,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/llm-as-a-judge.mp3",
+          "url": "/blog/audio/research/llm-as-a-judge.mp3",
           "durationSec": 1579.8,
           "byteSize": 9478800,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/llm-as-a-judge.mp3",
+          "url": "/blog/audio-es/research/llm-as-a-judge.mp3",
           "durationSec": 1527.696,
           "byteSize": 9166176,
           "voice": "es-CO-GonzaloNeural"
@@ -5029,13 +5095,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/ai-poc-enterprise-evaluation.mp3",
+          "url": "/blog/audio/field-notes/ai-poc-enterprise-evaluation.mp3",
           "durationSec": 1398.768,
           "byteSize": 8392608,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/ai-poc-enterprise-evaluation.mp3",
+          "url": "/blog/audio-es/field-notes/ai-poc-enterprise-evaluation.mp3",
           "durationSec": 1577.136,
           "byteSize": 9462816,
           "voice": "es-CO-GonzaloNeural"
@@ -5066,13 +5132,13 @@
       "readingTime": 24,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/mcp-production-enterprise.mp3",
+          "url": "/blog/audio/field-notes/mcp-production-enterprise.mp3",
           "durationSec": 666.936,
           "byteSize": 4001616,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/mcp-production-enterprise.mp3",
+          "url": "/blog/audio-es/field-notes/mcp-production-enterprise.mp3",
           "durationSec": 689.544,
           "byteSize": 4137264,
           "voice": "es-CO-GonzaloNeural"
@@ -5102,13 +5168,13 @@
       "readingTime": 24,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/curiosities/fourier-transform.mp3",
+          "url": "/blog/audio/curiosities/fourier-transform.mp3",
           "durationSec": 1463.088,
           "byteSize": 8778528,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/curiosities/fourier-transform.mp3",
+          "url": "/blog/audio-es/curiosities/fourier-transform.mp3",
           "durationSec": 1410.864,
           "byteSize": 8465184,
           "voice": "es-CO-GonzaloNeural"
@@ -5138,13 +5204,13 @@
       "readingTime": 27,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/pytorch-tensorflow-deep-learning-frameworks.mp3",
+          "url": "/blog/audio/field-notes/pytorch-tensorflow-deep-learning-frameworks.mp3",
           "durationSec": 1595.112,
           "byteSize": 9570672,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/pytorch-tensorflow-deep-learning-frameworks.mp3",
+          "url": "/blog/audio-es/field-notes/pytorch-tensorflow-deep-learning-frameworks.mp3",
           "durationSec": 1631.976,
           "byteSize": 9791856,
           "voice": "es-CO-GonzaloNeural"
@@ -5172,13 +5238,13 @@
       "readingTime": 25,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/software-engineering-classics.mp3",
+          "url": "/blog/audio/field-notes/software-engineering-classics.mp3",
           "durationSec": 1373.424,
           "byteSize": 8240544,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/software-engineering-classics.mp3",
+          "url": "/blog/audio-es/field-notes/software-engineering-classics.mp3",
           "durationSec": 1394.64,
           "byteSize": 8367840,
           "voice": "es-CO-GonzaloNeural"
@@ -5209,13 +5275,13 @@
       "readingTime": 21,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/llamaindex-langchain-llm-frameworks.mp3",
+          "url": "/blog/audio/field-notes/llamaindex-langchain-llm-frameworks.mp3",
           "durationSec": 1132.44,
           "byteSize": 6794640,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/llamaindex-langchain-llm-frameworks.mp3",
+          "url": "/blog/audio-es/field-notes/llamaindex-langchain-llm-frameworks.mp3",
           "durationSec": 1135.488,
           "byteSize": 6812928,
           "voice": "es-CO-GonzaloNeural"
@@ -5246,13 +5312,13 @@
       "readingTime": 17,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/local-llm-inference-tools.mp3",
+          "url": "/blog/audio/field-notes/local-llm-inference-tools.mp3",
           "durationSec": 827.016,
           "byteSize": 4962096,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/local-llm-inference-tools.mp3",
+          "url": "/blog/audio-es/field-notes/local-llm-inference-tools.mp3",
           "durationSec": 850.152,
           "byteSize": 5100912,
           "voice": "es-CO-GonzaloNeural"
@@ -5283,13 +5349,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/rlhf-dpo-alignment.mp3",
+          "url": "/blog/audio/field-notes/rlhf-dpo-alignment.mp3",
           "durationSec": 1962.408,
           "byteSize": 11774448,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/rlhf-dpo-alignment.mp3",
+          "url": "/blog/audio-es/field-notes/rlhf-dpo-alignment.mp3",
           "durationSec": 1988.784,
           "byteSize": 11932704,
           "voice": "es-CO-GonzaloNeural"
@@ -5320,13 +5386,13 @@
       "readingTime": 36,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/fine-tuning-gemma4-lora-qlora.mp3",
+          "url": "/blog/audio/field-notes/fine-tuning-gemma4-lora-qlora.mp3",
           "durationSec": 1907.808,
           "byteSize": 11446848,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/fine-tuning-gemma4-lora-qlora.mp3",
+          "url": "/blog/audio-es/field-notes/fine-tuning-gemma4-lora-qlora.mp3",
           "durationSec": 2364.168,
           "byteSize": 14185008,
           "voice": "es-CO-GonzaloNeural"
@@ -5357,13 +5423,13 @@
       "readingTime": 21,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/lakehouse-architecture.mp3",
+          "url": "/blog/audio/field-notes/lakehouse-architecture.mp3",
           "durationSec": 1227.408,
           "byteSize": 7364448,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/lakehouse-architecture.mp3",
+          "url": "/blog/audio-es/field-notes/lakehouse-architecture.mp3",
           "durationSec": 1237.512,
           "byteSize": 7425072,
           "voice": "es-CO-GonzaloNeural"
@@ -5394,13 +5460,13 @@
       "readingTime": 19,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/dbt-analytics-engineering.mp3",
+          "url": "/blog/audio/field-notes/dbt-analytics-engineering.mp3",
           "durationSec": 846.504,
           "byteSize": 5079024,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/dbt-analytics-engineering.mp3",
+          "url": "/blog/audio-es/field-notes/dbt-analytics-engineering.mp3",
           "durationSec": 849.792,
           "byteSize": 5098752,
           "voice": "es-CO-GonzaloNeural"
@@ -5431,13 +5497,13 @@
       "readingTime": 24,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/dimensional-modeling-kimball.mp3",
+          "url": "/blog/audio/field-notes/dimensional-modeling-kimball.mp3",
           "durationSec": 1333.824,
           "byteSize": 8002944,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/dimensional-modeling-kimball.mp3",
+          "url": "/blog/audio-es/field-notes/dimensional-modeling-kimball.mp3",
           "durationSec": 1388.208,
           "byteSize": 8329248,
           "voice": "es-CO-GonzaloNeural"
@@ -5468,13 +5534,13 @@
       "readingTime": 38,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/sql-pandas-pyspark-duckdb.mp3",
+          "url": "/blog/audio/field-notes/sql-pandas-pyspark-duckdb.mp3",
           "durationSec": 1394.016,
           "byteSize": 8364096,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/sql-pandas-pyspark-duckdb.mp3",
+          "url": "/blog/audio-es/field-notes/sql-pandas-pyspark-duckdb.mp3",
           "durationSec": 1405.296,
           "byteSize": 8431776,
           "voice": "es-CO-GonzaloNeural"
@@ -5505,13 +5571,13 @@
       "readingTime": 34,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/data-engineering-fundamentals.mp3",
+          "url": "/blog/audio/field-notes/data-engineering-fundamentals.mp3",
           "durationSec": 2030.448,
           "byteSize": 12182688,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/data-engineering-fundamentals.mp3",
+          "url": "/blog/audio-es/field-notes/data-engineering-fundamentals.mp3",
           "durationSec": 2065.464,
           "byteSize": 12392784,
           "voice": "es-CO-GonzaloNeural"
@@ -5544,13 +5610,13 @@
       "readingTime": 42,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/gcp-ai-stack-vertex-alloydb-knowledge-pipeline.mp3",
+          "url": "/blog/audio/field-notes/gcp-ai-stack-vertex-alloydb-knowledge-pipeline.mp3",
           "durationSec": 2580.192,
           "byteSize": 15481152,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/gcp-ai-stack-vertex-alloydb-knowledge-pipeline.mp3",
+          "url": "/blog/audio-es/field-notes/gcp-ai-stack-vertex-alloydb-knowledge-pipeline.mp3",
           "durationSec": 2711.688,
           "byteSize": 16270128,
           "voice": "es-CO-GonzaloNeural"
@@ -5582,13 +5648,13 @@
       "readingTime": 47,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/enterprise-knowledge-bases.mp3",
+          "url": "/blog/audio/field-notes/enterprise-knowledge-bases.mp3",
           "durationSec": 3069.24,
           "byteSize": 18415440,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/enterprise-knowledge-bases.mp3",
+          "url": "/blog/audio-es/field-notes/enterprise-knowledge-bases.mp3",
           "durationSec": 3021.696,
           "byteSize": 18130176,
           "voice": "es-CO-GonzaloNeural"
@@ -5619,13 +5685,13 @@
       "readingTime": 42,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/ragas-evaluating-rag.mp3",
+          "url": "/blog/audio/field-notes/ragas-evaluating-rag.mp3",
           "durationSec": 2572.704,
           "byteSize": 15436224,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/ragas-evaluating-rag.mp3",
+          "url": "/blog/audio-es/field-notes/ragas-evaluating-rag.mp3",
           "durationSec": 2524.176,
           "byteSize": 15145056,
           "voice": "es-CO-GonzaloNeural"
@@ -5656,13 +5722,13 @@
       "readingTime": 16,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/langgraph-multi-agent-workflows.mp3",
+          "url": "/blog/audio/field-notes/langgraph-multi-agent-workflows.mp3",
           "durationSec": 840.72,
           "byteSize": 5044320,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/langgraph-multi-agent-workflows.mp3",
+          "url": "/blog/audio-es/field-notes/langgraph-multi-agent-workflows.mp3",
           "durationSec": 866.544,
           "byteSize": 5199264,
           "voice": "es-CO-GonzaloNeural"
@@ -5693,13 +5759,13 @@
       "readingTime": 18,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/text-to-sql.mp3",
+          "url": "/blog/audio/field-notes/text-to-sql.mp3",
           "durationSec": 1139.472,
           "byteSize": 6836832,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/text-to-sql.mp3",
+          "url": "/blog/audio-es/field-notes/text-to-sql.mp3",
           "durationSec": 1127.28,
           "byteSize": 6763680,
           "voice": "es-CO-GonzaloNeural"
@@ -5730,13 +5796,13 @@
       "readingTime": 24,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/mteb-embedding-benchmarks.mp3",
+          "url": "/blog/audio/field-notes/mteb-embedding-benchmarks.mp3",
           "durationSec": 1437.048,
           "byteSize": 8622288,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/mteb-embedding-benchmarks.mp3",
+          "url": "/blog/audio-es/field-notes/mteb-embedding-benchmarks.mp3",
           "durationSec": 1432.056,
           "byteSize": 8592336,
           "voice": "es-CO-GonzaloNeural"
@@ -5766,13 +5832,13 @@
       "readingTime": 44,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/llm-benchmarks.mp3",
+          "url": "/blog/audio/field-notes/llm-benchmarks.mp3",
           "durationSec": 3692.976,
           "byteSize": 22157856,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/llm-benchmarks.mp3",
+          "url": "/blog/audio-es/field-notes/llm-benchmarks.mp3",
           "durationSec": 3720.024,
           "byteSize": 22320144,
           "voice": "es-CO-GonzaloNeural"
@@ -5804,13 +5870,13 @@
       "readingTime": 42,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/rag-advanced-patterns.mp3",
+          "url": "/blog/audio/field-notes/rag-advanced-patterns.mp3",
           "durationSec": 1965.504,
           "byteSize": 11793024,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/rag-advanced-patterns.mp3",
+          "url": "/blog/audio-es/field-notes/rag-advanced-patterns.mp3",
           "durationSec": 1977.12,
           "byteSize": 11862720,
           "voice": "es-CO-GonzaloNeural"
@@ -5842,13 +5908,13 @@
       "readingTime": 40,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/rag-building-production-systems.mp3",
+          "url": "/blog/audio/field-notes/rag-building-production-systems.mp3",
           "durationSec": 2068.728,
           "byteSize": 12412368,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/rag-building-production-systems.mp3",
+          "url": "/blog/audio-es/field-notes/rag-building-production-systems.mp3",
           "durationSec": 2115.024,
           "byteSize": 12690144,
           "voice": "es-CO-GonzaloNeural"
@@ -5879,13 +5945,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/rag-retrieval-augmented-generation.mp3",
+          "url": "/blog/audio/research/rag-retrieval-augmented-generation.mp3",
           "durationSec": 2123.664,
           "byteSize": 12741984,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/rag-retrieval-augmented-generation.mp3",
+          "url": "/blog/audio-es/research/rag-retrieval-augmented-generation.mp3",
           "durationSec": 2052.48,
           "byteSize": 12314880,
           "voice": "es-CO-GonzaloNeural"
@@ -5916,13 +5982,13 @@
       "readingTime": 32,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/vector-db-benchmarks.mp3",
+          "url": "/blog/audio/field-notes/vector-db-benchmarks.mp3",
           "durationSec": 2468.52,
           "byteSize": 14811120,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/vector-db-benchmarks.mp3",
+          "url": "/blog/audio-es/field-notes/vector-db-benchmarks.mp3",
           "durationSec": 2448,
           "byteSize": 14688000,
           "voice": "es-CO-GonzaloNeural"
@@ -5953,13 +6019,13 @@
       "readingTime": 22,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/scaling-laws-neural-language-models.mp3",
+          "url": "/blog/audio/research/scaling-laws-neural-language-models.mp3",
           "durationSec": 1317.384,
           "byteSize": 7904304,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/scaling-laws-neural-language-models.mp3",
+          "url": "/blog/audio-es/research/scaling-laws-neural-language-models.mp3",
           "durationSec": 1344.144,
           "byteSize": 8064864,
           "voice": "es-CO-GonzaloNeural"
@@ -5990,13 +6056,13 @@
       "readingTime": 25,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/t5-text-to-text-transfer-transformer.mp3",
+          "url": "/blog/audio/research/t5-text-to-text-transfer-transformer.mp3",
           "durationSec": 1627.8,
           "byteSize": 9766800,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/t5-text-to-text-transfer-transformer.mp3",
+          "url": "/blog/audio-es/research/t5-text-to-text-transfer-transformer.mp3",
           "durationSec": 1599.24,
           "byteSize": 9595440,
           "voice": "es-CO-GonzaloNeural"
@@ -6026,13 +6092,13 @@
       "readingTime": 22,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/experiment-tracking-mlops.mp3",
+          "url": "/blog/audio/field-notes/experiment-tracking-mlops.mp3",
           "durationSec": 1234.32,
           "byteSize": 7405920,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/experiment-tracking-mlops.mp3",
+          "url": "/blog/audio-es/field-notes/experiment-tracking-mlops.mp3",
           "durationSec": 1268.976,
           "byteSize": 7613856,
           "voice": "es-CO-GonzaloNeural"
@@ -6063,13 +6129,13 @@
       "readingTime": 29,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/bert-pre-training-bidirectional-transformers.mp3",
+          "url": "/blog/audio/research/bert-pre-training-bidirectional-transformers.mp3",
           "durationSec": 2080.248,
           "byteSize": 12481488,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/bert-pre-training-bidirectional-transformers.mp3",
+          "url": "/blog/audio-es/research/bert-pre-training-bidirectional-transformers.mp3",
           "durationSec": 2067.264,
           "byteSize": 12403584,
           "voice": "es-CO-GonzaloNeural"
@@ -6098,13 +6164,13 @@
       "readingTime": 17,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/curiosities/collatz-conjecture.mp3",
+          "url": "/blog/audio/curiosities/collatz-conjecture.mp3",
           "durationSec": 1030.056,
           "byteSize": 6180336,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/curiosities/collatz-conjecture.mp3",
+          "url": "/blog/audio-es/curiosities/collatz-conjecture.mp3",
           "durationSec": 1014.696,
           "byteSize": 6088176,
           "voice": "es-CO-GonzaloNeural"
@@ -6133,13 +6199,13 @@
       "readingTime": 22,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/curiosities/godels-incompleteness-theorems.mp3",
+          "url": "/blog/audio/curiosities/godels-incompleteness-theorems.mp3",
           "durationSec": 1454.208,
           "byteSize": 8725248,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/curiosities/godels-incompleteness-theorems.mp3",
+          "url": "/blog/audio-es/curiosities/godels-incompleteness-theorems.mp3",
           "durationSec": 1429.296,
           "byteSize": 8575776,
           "voice": "es-CO-GonzaloNeural"
@@ -6168,13 +6234,13 @@
       "readingTime": 17,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/files-under-the-hood.mp3",
+          "url": "/blog/audio/field-notes/files-under-the-hood.mp3",
           "durationSec": 1107.192,
           "byteSize": 6643152,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/files-under-the-hood.mp3",
+          "url": "/blog/audio-es/field-notes/files-under-the-hood.mp3",
           "durationSec": 1078.008,
           "byteSize": 6468048,
           "voice": "es-CO-GonzaloNeural"
@@ -6204,13 +6270,13 @@
       "readingTime": 15,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/curiosities/benfords-law.mp3",
+          "url": "/blog/audio/curiosities/benfords-law.mp3",
           "durationSec": 973.968,
           "byteSize": 5843808,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/curiosities/benfords-law.mp3",
+          "url": "/blog/audio-es/curiosities/benfords-law.mp3",
           "durationSec": 991.992,
           "byteSize": 5951952,
           "voice": "es-CO-GonzaloNeural"
@@ -6241,13 +6307,13 @@
       "readingTime": 22,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/docker-for-ml-engineers.mp3",
+          "url": "/blog/audio/field-notes/docker-for-ml-engineers.mp3",
           "durationSec": 1224.912,
           "byteSize": 7349472,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/docker-for-ml-engineers.mp3",
+          "url": "/blog/audio-es/field-notes/docker-for-ml-engineers.mp3",
           "durationSec": 1244.304,
           "byteSize": 7465824,
           "voice": "es-CO-GonzaloNeural"
@@ -6276,13 +6342,13 @@
       "readingTime": 23,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/model-context-protocol.mp3",
+          "url": "/blog/audio/field-notes/model-context-protocol.mp3",
           "durationSec": 1291.824,
           "byteSize": 7750944,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/model-context-protocol.mp3",
+          "url": "/blog/audio-es/field-notes/model-context-protocol.mp3",
           "durationSec": 1306.776,
           "byteSize": 7840656,
           "voice": "es-CO-GonzaloNeural"
@@ -6312,13 +6378,13 @@
       "readingTime": 51,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/reinforcement-learning-in-practice.mp3",
+          "url": "/blog/audio/field-notes/reinforcement-learning-in-practice.mp3",
           "durationSec": 2734.608,
           "byteSize": 16407648,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/reinforcement-learning-in-practice.mp3",
+          "url": "/blog/audio-es/field-notes/reinforcement-learning-in-practice.mp3",
           "durationSec": 2772.336,
           "byteSize": 16634016,
           "voice": "es-CO-GonzaloNeural"
@@ -6349,13 +6415,13 @@
       "readingTime": 58,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/reinforcement-learning-first-principles.mp3",
+          "url": "/blog/audio/field-notes/reinforcement-learning-first-principles.mp3",
           "durationSec": 3998.832,
           "byteSize": 23992992,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/reinforcement-learning-first-principles.mp3",
+          "url": "/blog/audio-es/field-notes/reinforcement-learning-first-principles.mp3",
           "durationSec": 4033.752,
           "byteSize": 24202512,
           "voice": "es-CO-GonzaloNeural"
@@ -6386,13 +6452,13 @@
       "readingTime": 33,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/ml-libraries-under-the-hood.mp3",
+          "url": "/blog/audio/field-notes/ml-libraries-under-the-hood.mp3",
           "durationSec": 1560.456,
           "byteSize": 9362736,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/ml-libraries-under-the-hood.mp3",
+          "url": "/blog/audio-es/field-notes/ml-libraries-under-the-hood.mp3",
           "durationSec": 1611.36,
           "byteSize": 9668160,
           "voice": "es-CO-GonzaloNeural"
@@ -6423,13 +6489,13 @@
       "readingTime": 22,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/cloud-ml-infrastructure.mp3",
+          "url": "/blog/audio/field-notes/cloud-ml-infrastructure.mp3",
           "durationSec": 631.848,
           "byteSize": 3791088,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/cloud-ml-infrastructure.mp3",
+          "url": "/blog/audio-es/field-notes/cloud-ml-infrastructure.mp3",
           "durationSec": 695.904,
           "byteSize": 4175424,
           "voice": "es-CO-GonzaloNeural"
@@ -6460,13 +6526,13 @@
       "readingTime": 28,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/ml-metrics-evaluation-monitoring.mp3",
+          "url": "/blog/audio/field-notes/ml-metrics-evaluation-monitoring.mp3",
           "durationSec": 455.064,
           "byteSize": 2730384,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/ml-metrics-evaluation-monitoring.mp3",
+          "url": "/blog/audio-es/field-notes/ml-metrics-evaluation-monitoring.mp3",
           "durationSec": 671.952,
           "byteSize": 4031712,
           "voice": "es-CO-GonzaloNeural"
@@ -6496,13 +6562,13 @@
       "readingTime": 22,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/working-with-ml-models.mp3",
+          "url": "/blog/audio/field-notes/working-with-ml-models.mp3",
           "durationSec": 959.16,
           "byteSize": 5754960,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/working-with-ml-models.mp3",
+          "url": "/blog/audio-es/field-notes/working-with-ml-models.mp3",
           "durationSec": 1045.752,
           "byteSize": 6274512,
           "voice": "es-CO-GonzaloNeural"
@@ -6533,13 +6599,13 @@
       "readingTime": 28,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/computational-resources-ml.mp3",
+          "url": "/blog/audio/field-notes/computational-resources-ml.mp3",
           "durationSec": 1204.296,
           "byteSize": 7225776,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/computational-resources-ml.mp3",
+          "url": "/blog/audio-es/field-notes/computational-resources-ml.mp3",
           "durationSec": 1256.016,
           "byteSize": 7536096,
           "voice": "es-CO-GonzaloNeural"
@@ -6570,13 +6636,13 @@
       "readingTime": 24,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/the-manifold-hypothesis.mp3",
+          "url": "/blog/audio/research/the-manifold-hypothesis.mp3",
           "durationSec": 1562.328,
           "byteSize": 9373968,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/the-manifold-hypothesis.mp3",
+          "url": "/blog/audio-es/research/the-manifold-hypothesis.mp3",
           "durationSec": 1593.264,
           "byteSize": 9559584,
           "voice": "es-CO-GonzaloNeural"
@@ -6605,13 +6671,13 @@
       "readingTime": 33,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/python-beyond-the-basics.mp3",
+          "url": "/blog/audio/field-notes/python-beyond-the-basics.mp3",
           "durationSec": 1724.472,
           "byteSize": 10346832,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/python-beyond-the-basics.mp3",
+          "url": "/blog/audio-es/field-notes/python-beyond-the-basics.mp3",
           "durationSec": 1790.304,
           "byteSize": 10741824,
           "voice": "es-CO-GonzaloNeural"
@@ -6642,13 +6708,13 @@
       "readingTime": 23,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/field-notes/structuring-ml-projects.mp3",
+          "url": "/blog/audio/field-notes/structuring-ml-projects.mp3",
           "durationSec": 1296.936,
           "byteSize": 7781616,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/field-notes/structuring-ml-projects.mp3",
+          "url": "/blog/audio-es/field-notes/structuring-ml-projects.mp3",
           "durationSec": 1394.616,
           "byteSize": 8367696,
           "voice": "es-CO-GonzaloNeural"
@@ -6675,13 +6741,13 @@
       "readingTime": 15,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/curiosities/sum-of-naturals-minus-one-twelfth.mp3",
+          "url": "/blog/audio/curiosities/sum-of-naturals-minus-one-twelfth.mp3",
           "durationSec": 876.24,
           "byteSize": 5257440,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/curiosities/sum-of-naturals-minus-one-twelfth.mp3",
+          "url": "/blog/audio-es/curiosities/sum-of-naturals-minus-one-twelfth.mp3",
           "durationSec": 876.576,
           "byteSize": 5259456,
           "voice": "es-CO-GonzaloNeural"
@@ -6712,13 +6778,13 @@
       "readingTime": 22,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/embeddings-geometry-of-meaning.mp3",
+          "url": "/blog/audio/research/embeddings-geometry-of-meaning.mp3",
           "durationSec": 1353.936,
           "byteSize": 8123616,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/embeddings-geometry-of-meaning.mp3",
+          "url": "/blog/audio-es/research/embeddings-geometry-of-meaning.mp3",
           "durationSec": 1342.824,
           "byteSize": 8056944,
           "voice": "es-CO-GonzaloNeural"
@@ -6746,13 +6812,13 @@
       "readingTime": 18,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/curiosities/tetris-np-complete.mp3",
+          "url": "/blog/audio/curiosities/tetris-np-complete.mp3",
           "durationSec": 1125.816,
           "byteSize": 6754896,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/curiosities/tetris-np-complete.mp3",
+          "url": "/blog/audio-es/curiosities/tetris-np-complete.mp3",
           "durationSec": 1165.296,
           "byteSize": 6991776,
           "voice": "es-CO-GonzaloNeural"
@@ -6782,13 +6848,13 @@
       "readingTime": 25,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/research/attention-is-all-you-need.mp3",
+          "url": "/blog/audio/research/attention-is-all-you-need.mp3",
           "durationSec": 1617.144,
           "byteSize": 9702864,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/research/attention-is-all-you-need.mp3",
+          "url": "/blog/audio-es/research/attention-is-all-you-need.mp3",
           "durationSec": 1646.16,
           "byteSize": 9876960,
           "voice": "es-CO-GonzaloNeural"
@@ -6815,13 +6881,13 @@
       "readingTime": 20,
       "audio": {
         "en": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio/curiosities/rubiks-cube-group-theory.mp3",
+          "url": "/blog/audio/curiosities/rubiks-cube-group-theory.mp3",
           "durationSec": 1286.4,
           "byteSize": 7718400,
           "voice": "en-US-AndrewMultilingualNeural"
         },
         "es": {
-          "url": "https://pub-00d57ee081654fe389ef2660b8f38f69.r2.dev/audio-es/curiosities/rubiks-cube-group-theory.mp3",
+          "url": "/blog/audio-es/curiosities/rubiks-cube-group-theory.mp3",
           "durationSec": 1329.864,
           "byteSize": 7979184,
           "voice": "es-CO-GonzaloNeural"
@@ -6829,6 +6895,6 @@
       }
     }
   ],
-  "lastUpdated": "2026-11-16T00:09:07.419Z",
-  "totalPosts": 185
+  "lastUpdated": "2026-11-29T18:33:58.482Z",
+  "totalPosts": 188
 }

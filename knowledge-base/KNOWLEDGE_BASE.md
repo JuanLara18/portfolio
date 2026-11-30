@@ -161,6 +161,12 @@ Computing over a graph rather than modelling it: the execution model, the algori
 4. organizational-network-analysis-company-graph
 5. graph-fraud-detection-rings-synthetic-identity
 
+### Neo4j in the Enterprise (ten-part course)
+Neo4j as a shared enterprise platform on GCP, from graph thinking to GraphRAG, on one fictional bank (Kestrel Bank) whose Cypher runs end to end.
+1. neo4j-thinking-in-graphs
+2. neo4j-modeling-for-production
+3. neo4j-ingestion-and-curation-gcp
+
 ### The Agent Platform (five-part series)
 The platform engineer's view rather than the agent builder's: operating the substrate that other teams' agents run on.
 1. agent-platform-control-plane-data-plane
@@ -584,6 +590,29 @@ graph-layer-in-production-mcp-build-vs-buy:
   tech: [mcp]
   depth: deep
 
+# --- Series: Neo4j in the Enterprise (10 parts) ---
+
+neo4j-thinking-in-graphs:
+  concepts: [property graph, index free adjacency, traversal vs join, derived store, virtual graph, cypher 25]
+  prereqs: []
+  teaches: [decide whether a problem is a graph problem, choose between materializing, syncing or querying in place, read and write day one cypher]
+  tech: [neo4j, bigquery]
+  depth: working
+
+neo4j-modeling-for-production:
+  concepts: [graph data modeling, intermediate nodes, temporal versioning, supernodes, constraints, graph types]
+  prereqs: [neo4j-thinking-in-graphs]
+  teaches: [decide node vs relationship vs property vs label, model time and n-ary facts, declare the model as an enforced contract, refactor a live graph]
+  tech: [neo4j]
+  depth: working
+
+neo4j-ingestion-and-curation-gcp:
+  concepts: [idempotent loading, batched transactions, change data capture, entity resolution, provenance, data quality]
+  prereqs: [neo4j-modeling-for-production]
+  teaches: [choose a load path from GCP, make loads re-runnable, curate a graph with entity resolution and provenance]
+  tech: [neo4j, bigquery, dataflow, kafka]
+  depth: working
+
 # --- Series: Senior Engineering Judgment in the AI Era (5 parts) ---
 
 senior-infrastructure-distributed-systems-failure-networking:
@@ -901,8 +930,11 @@ the-representation-has-a-shape:
 
 Auto-generated index of every post by category, sorted most recent first. Use this when you need a complete inventory of what the blog covers — for example, when loaded as Claude Project knowledge and you cannot query `posts.json`.
 
-### field-notes (138 posts)
+### field-notes (141 posts)
 
+- **`neo4j-ingestion-and-curation-gcp`** *(working)* — Getting Data into Neo4j and Keeping It True. A graph in a bank is a derived store, and it is only as good as the pipeline that feeds it. This post covers the load paths from GCP into Neo4j, how to make every load safe to run twice, and the curation that keeps the graph honest: provenance, deletes and entity resolution. Concepts: idempotent loading, batched transactions, change data capture, entity resolution, provenance, data quality. Tech: neo4j, bigquery, dataflow, kafka.
+- **`neo4j-modeling-for-production`** *(working)* — Modeling a Graph That Survives Production. Graph models rarely fail in production for exotic reasons. They fail because a category became a node, a MERGE had no constraint behind it, or history was bolted on after the first audit. This post builds Kestrel Bank's model from its questions and turns it into a contract the database enforces. Concepts: graph data modeling, intermediate nodes, temporal versioning, supernodes, constraints, graph types. Tech: neo4j.
+- **`neo4j-thinking-in-graphs`** *(working)* — Thinking in Graphs with Neo4j. Part 1 of Neo4j in the Enterprise. What a property graph is, why a traversal is not a join, when a graph pays and when it does not, the Cypher you need on day one, and the three ideas that decide how Neo4j fits next to BigQuery in a bank. Concepts: property graph, index free adjacency, traversal vs join, derived store, virtual graph, cypher 25. Tech: neo4j, bigquery.
 - **`apache-ossie-open-semantic-stack`** *(deep)* — Apache Ossie: Ontologies, Semantic Models, and Data Contracts as One Open Stack. Every company defines 'customer' and 'revenue' five times, in five tools, in five formats. Apache Ossie, the former Open Semantic Interchange, is the first serious attempt to write those definitions once in an open format, from the business concept down to the SQL. This is the complete guide: the vocabulary, the theory behind it, the three layers, a banking example that validates against the real schemas, and an honest account of what the standard still leaves out. Concepts: Apache Ossie, Open Semantic Interchange, semantic model, semantic layer, ontology, entity type versus value type. Tech: apache-ossie, odcs, odps, dbt, bigquery, json-schema.
 - **`debugging-adk-agent-flows`** *(deep)* — Nothing Threw: Debugging Agent Flows in ADK 2.x. The hardest agent bugs raise nothing. The stack trace is empty, the run completed, the answer was fluent and wrong. Or the right answer was produced by a sub-agent and never reached the user at all. This is a field guide to debugging flow errors in ADK 2.x: what the framework hides by default, why the event stream is the only ground truth, who actually owns the user-facing turn, and the flow recorder plugin you should write once and never write again. Concepts: flow errors versus code errors, silent failure, event stream as ground truth, response ownership, final response semantics, partial event accumulation. Tech: google-adk, gemini, opentelemetry, cloud-trace, gemini-enterprise.
 - **`migrating-adk-1x-to-2x`** *(deep)* — Migrating from ADK 1.x to 2.0: The Breaking Changes That Actually Break You. ADK 2.0 replaced the execution model, not just the feature set. Three of its breaking changes do not raise an exception: your orchestration override gets bypassed, your event appends stop routing, and your exception handler eats the framework's retries. This is the migration guide, including the database work everyone underestimates and the honest case for staying on 1.x. Concepts: breaking changes, silent failure modes, bypassed orchestration override, event schema migration, session compatibility window, BaseNode hierarchy. Tech: google-adk, gemini, postgres, gemini-enterprise.
