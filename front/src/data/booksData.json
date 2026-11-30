@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T18:34:01.944Z",
+  "generatedAt": "2026-11-29T19:15:05.815Z",
   "stats": {
     "books": 335,
     "papers": 370,
-    "bookMentions": 664,
+    "bookMentions": 668,
     "paperMentions": 464
   },
   "books": [
@@ -14,8 +14,18 @@
       "year": "2017",
       "url": "",
       "arxivId": "",
-      "count": 63,
+      "count": 65,
       "posts": [
+        {
+          "slug": "neo4j-scaling-and-limits",
+          "title": "How Neo4j Scales, and Where It Stops",
+          "category": "field-notes"
+        },
+        {
+          "slug": "neo4j-deployment-on-gcp",
+          "title": "Deploying Neo4j on GCP: Aura, GKE, and the Choices in Between",
+          "category": "field-notes"
+        },
         {
           "slug": "neo4j-ingestion-and-curation-gcp",
           "title": "Getting Data into Neo4j and Keeping It True",
@@ -546,6 +556,87 @@
       ]
     },
     {
+      "key": "graph databases",
+      "title": "Graph Databases: New Opportunities for Connected Data",
+      "authors": "Robinson, I., Webber, J., & Eifrem, E.",
+      "year": "2015",
+      "url": "",
+      "arxivId": "",
+      "count": 14,
+      "posts": [
+        {
+          "slug": "neo4j-scaling-and-limits",
+          "title": "How Neo4j Scales, and Where It Stops",
+          "category": "field-notes"
+        },
+        {
+          "slug": "neo4j-modeling-for-production",
+          "title": "Modeling a Graph That Survives Production",
+          "category": "field-notes"
+        },
+        {
+          "slug": "neo4j-thinking-in-graphs",
+          "title": "Thinking in Graphs with Neo4j",
+          "category": "field-notes"
+        },
+        {
+          "slug": "graph-analytics-gds-execution-model",
+          "title": "Graph Analytics at Scale: The GDS Execution Model",
+          "category": "field-notes"
+        },
+        {
+          "slug": "choosing-a-graph-engine-2026",
+          "title": "Choosing a Graph Engine in 2026",
+          "category": "field-notes"
+        },
+        {
+          "slug": "gql-standard-cypher-sqlpgq",
+          "title": "GQL: The First New ISO Query Language Standard Since SQL",
+          "category": "field-notes"
+        },
+        {
+          "slug": "graph-engine-internals-index-free-adjacency",
+          "title": "Inside a Graph Engine: Index-Free Adjacency and Why a Traversal Is Not a Join",
+          "category": "field-notes"
+        },
+        {
+          "slug": "enterprise-graph-mcp-architecture-gcp",
+          "title": "Enterprise Knowledge Graphs on GCP: Cloud Spanner Graph, Dataplex, and Transversal MCP Servers on Cloud Run",
+          "category": "field-notes"
+        },
+        {
+          "slug": "production-graph-stack-agents-mcp-ontologies",
+          "title": "The Production Graph Stack for Agents: Pragmatic Ontologies, LightRAG, and MCP Context Engines",
+          "category": "field-notes"
+        },
+        {
+          "slug": "graph-layer-in-production-mcp-build-vs-buy",
+          "title": "The Graph Layer in Production: MCP, Local-First, and Build vs Buy",
+          "category": "field-notes"
+        },
+        {
+          "slug": "graph-memory-temporal-agents-graphiti-cognee",
+          "title": "Graph Memory: Giving Agents a Temporal Knowledge Graph",
+          "category": "field-notes"
+        },
+        {
+          "slug": "repo-to-graph-ast-vs-llm-extraction",
+          "title": "Repo to Graph: AST-Derived vs LLM-Extracted Knowledge Graphs",
+          "category": "field-notes"
+        },
+        {
+          "slug": "agent-graph-layer-why-grep-embeddings-fell-short",
+          "title": "The Graph Layer for Agents: Why Grep and Embeddings Stopped Being Enough",
+          "category": "field-notes"
+        },
+        {
+          "slug": "knowledge-graphs-practice",
+          "title": "Knowledge Graphs in Practice: From Documents to Queryable Intelligence",
+          "category": "field-notes"
+        }
+      ]
+    },
+    {
       "key": "semantic web for the working ontologist",
       "title": "Semantic Web for the Working Ontologist: Effective Modeling for Linked Data, RDFS, and OWL",
       "authors": "Allemang, D., Hendler, J., & Gandon, F.",
@@ -622,82 +713,6 @@
         {
           "slug": "ontologies-building-knowledge-bases",
           "title": "Ontologies: The Blueprint Behind Every Knowledge Base That Actually Works",
-          "category": "field-notes"
-        }
-      ]
-    },
-    {
-      "key": "graph databases",
-      "title": "Graph Databases: New Opportunities for Connected Data",
-      "authors": "Robinson, I., Webber, J., & Eifrem, E.",
-      "year": "2015",
-      "url": "",
-      "arxivId": "",
-      "count": 13,
-      "posts": [
-        {
-          "slug": "neo4j-modeling-for-production",
-          "title": "Modeling a Graph That Survives Production",
-          "category": "field-notes"
-        },
-        {
-          "slug": "neo4j-thinking-in-graphs",
-          "title": "Thinking in Graphs with Neo4j",
-          "category": "field-notes"
-        },
-        {
-          "slug": "graph-analytics-gds-execution-model",
-          "title": "Graph Analytics at Scale: The GDS Execution Model",
-          "category": "field-notes"
-        },
-        {
-          "slug": "choosing-a-graph-engine-2026",
-          "title": "Choosing a Graph Engine in 2026",
-          "category": "field-notes"
-        },
-        {
-          "slug": "gql-standard-cypher-sqlpgq",
-          "title": "GQL: The First New ISO Query Language Standard Since SQL",
-          "category": "field-notes"
-        },
-        {
-          "slug": "graph-engine-internals-index-free-adjacency",
-          "title": "Inside a Graph Engine: Index-Free Adjacency and Why a Traversal Is Not a Join",
-          "category": "field-notes"
-        },
-        {
-          "slug": "enterprise-graph-mcp-architecture-gcp",
-          "title": "Enterprise Knowledge Graphs on GCP: Cloud Spanner Graph, Dataplex, and Transversal MCP Servers on Cloud Run",
-          "category": "field-notes"
-        },
-        {
-          "slug": "production-graph-stack-agents-mcp-ontologies",
-          "title": "The Production Graph Stack for Agents: Pragmatic Ontologies, LightRAG, and MCP Context Engines",
-          "category": "field-notes"
-        },
-        {
-          "slug": "graph-layer-in-production-mcp-build-vs-buy",
-          "title": "The Graph Layer in Production: MCP, Local-First, and Build vs Buy",
-          "category": "field-notes"
-        },
-        {
-          "slug": "graph-memory-temporal-agents-graphiti-cognee",
-          "title": "Graph Memory: Giving Agents a Temporal Knowledge Graph",
-          "category": "field-notes"
-        },
-        {
-          "slug": "repo-to-graph-ast-vs-llm-extraction",
-          "title": "Repo to Graph: AST-Derived vs LLM-Extracted Knowledge Graphs",
-          "category": "field-notes"
-        },
-        {
-          "slug": "agent-graph-layer-why-grep-embeddings-fell-short",
-          "title": "The Graph Layer for Agents: Why Grep and Embeddings Stopped Being Enough",
-          "category": "field-notes"
-        },
-        {
-          "slug": "knowledge-graphs-practice",
-          "title": "Knowledge Graphs in Practice: From Documents to Queryable Intelligence",
           "category": "field-notes"
         }
       ]
@@ -1268,6 +1283,47 @@
       ]
     },
     {
+      "key": "dama dmbok data management body of knowledge",
+      "title": "DAMA-DMBOK: Data Management Body of Knowledge, 2nd Edition",
+      "authors": "DAMA International.",
+      "year": "2017",
+      "url": "",
+      "arxivId": "",
+      "count": 6,
+      "posts": [
+        {
+          "slug": "neo4j-graph-governance",
+          "title": "Governing the Graph: Access, Audit, and Schema as Contract",
+          "category": "field-notes"
+        },
+        {
+          "slug": "enterprise-agents-governance-security-business",
+          "title": "The Enterprise Shield: Governance, Security, and Business Value of Agents",
+          "category": "field-notes"
+        },
+        {
+          "slug": "enterprise-agent-governance-lifecycle",
+          "title": "Curating and Governing an Enterprise Agent: A Lifecycle Operating Model",
+          "category": "field-notes"
+        },
+        {
+          "slug": "knowledge-as-a-product",
+          "title": "Knowledge as a Product: What a Knowledge Base Really Is, and How Large Organizations Should Build One",
+          "category": "field-notes"
+        },
+        {
+          "slug": "data-silos-breaking-information-barriers",
+          "title": "Data Silos: The Silent Tax on Every Decision Your Company Makes",
+          "category": "field-notes"
+        },
+        {
+          "slug": "dama-dmbok-data-governance",
+          "title": "DAMA DMBOK: The Data Governance Framework Every Data Engineer Should Know",
+          "category": "field-notes"
+        }
+      ]
+    },
+    {
       "key": "reinforcement learning an introduction",
       "title": "Reinforcement Learning: An Introduction",
       "authors": "Sutton, R. S., & Barto, A. G.",
@@ -1458,42 +1514,6 @@
         {
           "slug": "tbox-abox-schema-facts-distinction",
           "title": "TBox and ABox: Why the Schema/Facts Split Matters in Production Knowledge Graphs",
-          "category": "field-notes"
-        }
-      ]
-    },
-    {
-      "key": "dama dmbok data management body of knowledge",
-      "title": "DAMA-DMBOK: Data Management Body of Knowledge, 2nd Edition",
-      "authors": "DAMA International",
-      "year": "2017",
-      "url": "",
-      "arxivId": "",
-      "count": 5,
-      "posts": [
-        {
-          "slug": "enterprise-agents-governance-security-business",
-          "title": "The Enterprise Shield: Governance, Security, and Business Value of Agents",
-          "category": "field-notes"
-        },
-        {
-          "slug": "enterprise-agent-governance-lifecycle",
-          "title": "Curating and Governing an Enterprise Agent: A Lifecycle Operating Model",
-          "category": "field-notes"
-        },
-        {
-          "slug": "knowledge-as-a-product",
-          "title": "Knowledge as a Product: What a Knowledge Base Really Is, and How Large Organizations Should Build One",
-          "category": "field-notes"
-        },
-        {
-          "slug": "data-silos-breaking-information-barriers",
-          "title": "Data Silos: The Silent Tax on Every Decision Your Company Makes",
-          "category": "field-notes"
-        },
-        {
-          "slug": "dama-dmbok-data-governance",
-          "title": "DAMA DMBOK: The Data Governance Framework Every Data Engineer Should Know",
           "category": "field-notes"
         }
       ]

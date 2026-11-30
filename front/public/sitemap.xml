@@ -61,6 +61,24 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-scaling-and-limits/</loc>
+    <lastmod>2029-05-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-graph-governance/</loc>
+    <lastmod>2029-05-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-deployment-on-gcp/</loc>
+    <lastmod>2029-04-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-ingestion-and-curation-gcp/</loc>
     <lastmod>2029-04-19</lastmod>
     <changefreq>monthly</changefreq>
