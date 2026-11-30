@@ -1,6 +1,6 @@
 {
   "$schema_version": "1.0",
-  "generated_at": "2026-11-29T23:48:21.014Z",
+  "generated_at": "2026-11-30T00:15:27.344Z",
   "manifest": {
     "purpose": "Machine-readable index of the blog. Pair with knowledge-base/KNOWLEDGE_BASE.md for narrative context, reading paths, and cross-cutting views.",
     "authoring_flow": "Edit knowledge-base/KNOWLEDGE_BASE.md (the curated source). Run `npm run build-knowledge-base` (or any `npm run build`) to regenerate this file.",
@@ -40,7 +40,7 @@
       "url": "https://juanlara18.github.io/portfolio/blog/field-notes/neo4j-ten-traps/",
       "source_path": "front/public/blog/posts/field-notes/neo4j-ten-traps.md",
       "reading_minutes": 14,
-      "word_count": 2690,
+      "word_count": 2725,
       "concepts": [
         "anti patterns",
         "merge constraints",

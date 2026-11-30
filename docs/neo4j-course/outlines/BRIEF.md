@@ -89,7 +89,7 @@ outline lo pida; si necesitas un dato que el caso no tiene, dilo en tu reporte.
 
 ## Antes de entregar
 
-Desde `front/` del worktree (`C:\Users\LaraJ\OneDrive\Documentos\Repositorios\Portfolio\.claude\worktrees\neo4j-course\front`):
+Desde `front/` del worktree (`front/`):
 
 ```bash
 npm run diagrams:lint -- <slug>       # sin errores; cada warning arreglado o justificado

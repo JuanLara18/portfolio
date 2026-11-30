@@ -17,7 +17,7 @@
         "Enterprise Data"
       ],
       "headerImage": "/blog/headers/pitcher-plant-header.jpg",
-      "estimatedWordCount": 2690,
+      "estimatedWordCount": 2725,
       "slug": "neo4j-ten-traps",
       "category": "field-notes",
       "readingTime": 14
@@ -7049,6 +7049,6 @@
       }
     }
   ],
-  "lastUpdated": "2026-11-29T23:48:19.197Z",
+  "lastUpdated": "2026-11-30T00:15:24.156Z",
   "totalPosts": 195
 }

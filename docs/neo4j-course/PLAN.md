@@ -245,6 +245,6 @@ su siguiente fusión con `main`. Esta rama no toca `feat/blog-restructure`.
 
 - **N1.** Diez posts: el 10 es el de trampas.
 - **N2.** El Cypher se verifica en local con un JDK 21 portable y Neo4j sin instalar nada en el
-  sistema (`C:\Users\LaraJ\envs\neo4j\`).
+  sistema (`~/envs/neo4j/`).
 - **N3.** Banco ficticio como caso conductor.
 - **N4.** Tres PR: posts 1 a 3; 4 a 6; 7 a 10.

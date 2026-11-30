@@ -53,7 +53,7 @@ WITH label, keyed WHERE NOT label IN keyed
 RETURN label;
 ```
 
-It returns `Person`, `Company` and `RiskState`. The first two are secondary labels on `Customer`; risk states are versions created with `CREATE`, never merged. Any other label in that list stops the deploy.
+It returns `Person`, `Company` and `RiskState`. The first two are secondary labels on `Customer`, whose key covers them. `RiskState` is a real finding: the case's own loader merges it, from a customer already matched, with no constraint behind it. One sequential load gets away with that; two concurrent ones may not. The fix is a uniqueness constraint on `customerId` plus `validFrom`.
 
 **Where.** [Modeling for Production](/blog/neo4j-modeling-for-production), idea 7, and [Getting Data into Neo4j](/blog/neo4j-ingestion-and-curation-gcp), idea 1.
 
@@ -91,7 +91,7 @@ Country is worse: all 2,015 customers are `CO`, one node holding the whole bank.
 
 **Looks right.** The load finished, the exit code is zero, the dashboard is green.
 
-**Why it is not.** `CALL () { } IN TRANSACTIONS` commits each batch on its own, and with `ON ERROR CONTINUE` a failed batch is skipped while the outer query succeeds. This demonstration writes nothing; the second "batch" divides by zero:
+**Why it is not.** `CALL () { } IN TRANSACTIONS` commits each batch on its own, and with `ON ERROR CONTINUE` a failed batch is skipped while the outer query succeeds. This sketch writes nothing; the second "batch" divides by zero (not run on the course server):
 
 ```cypher
 UNWIND [1, 0, 2] AS x
@@ -104,7 +104,7 @@ CALL (x) {
 RETURN x, s.committed AS committed, s.errorMessage AS error;
 ```
 
-The query succeeds and returns three rows; the middle one says `committed` is false and the error is `/ by zero`. In Kestrel's transfer load, with batches of 5,000 rows, that row is 5,000 transfers that vanish until month end. And because committed batches stay, the load is not atomic either.
+By the manual's rules the query succeeds, and the status of the middle batch reports `committed` as false with an `errorMessage`. In Kestrel's transfer load, with batches of 5,000 rows, that row is 5,000 transfers that vanish until month end. And because committed batches stay, the load is not atomic either.
 
 **Do this instead.** Always add `REPORT STATUS AS s`, and turn any row with an `errorMessage` into an alert and a failed run. Recovery is "fix the data and run it again", which is safe only because of trap 1.
 
