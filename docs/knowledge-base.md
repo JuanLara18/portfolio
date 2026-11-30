@@ -1,6 +1,6 @@
 # Knowledge base
 
-The blog has a second reader: AI assistants. `knowledge-base/` gives them a map of 180+ posts so they can answer "what has Juan written about X", "what should I read before Y", or "where does he use Neo4j" without opening every file.
+The blog has a second reader: AI assistants. `knowledge-base/` gives them a map of every post so they can answer "what has Juan written about X", "what should I read before Y", or "where does he use Neo4j" without opening every file.
 
 ## Two files, two jobs
 

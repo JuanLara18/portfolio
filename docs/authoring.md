@@ -33,8 +33,8 @@ headerImage: "/blog/headers/mountain-pass-road-header.jpg"
 | `title` | yes | Also used for the page title and social previews. |
 | `date` | yes | `YYYY-MM-DD`. Orders the feed and is shown to readers. It is a publication slot, not a writing date: never write "as of 2027" in the body. Anchor claims to versions instead ("as of ADK 2.6"). |
 | `excerpt` | yes | Without it, the first 160 characters of the body are used. |
-| `tags` | yes | 8 to 12. Tags build the topic graph, so reuse existing names exactly. Check `src/data/blogData.json` before inventing one; a tag used by a single post adds a node with no connections. |
-| `headerImage` | yes | A JPEG under `/blog/headers/`. `npm run optimize-images` (part of `sync`) creates its WebP twin. Credit the source in `front/public/blog/headers/ATTRIBUTIONS.md`. |
+| `tags` | yes | 8 to 12. Tags become subjects of the knowledge graph, so reuse existing names exactly. Check `src/data/blogData.json` before inventing one; a tag used by a single post connects nothing. |
+| `headerImage` | yes | A JPEG under `/blog/headers/`, at least 1200 px wide. It is shown in its own colours, so pick one that differs from its neighbours in the feed. `npm run optimize-images` (part of `sync`) creates its WebP twin. Credit the source in `front/public/blog/headers/ATTRIBUTIONS.md`. |
 | `estimatedWordCount` | no | Computed when absent. Feeds the depth estimate in the knowledge base. |
 
 Reading time is computed from the body (words / 200, code included). A `readingTimeMinutes` field is ignored. A `slug` field is ignored too; the file name wins.

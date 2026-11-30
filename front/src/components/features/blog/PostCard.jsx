@@ -9,8 +9,9 @@ const fadeInUp = motionVariants.fadeInUp();
  * Editorial Post Card (Brand v3)
  * Magazine-style entry: no card chrome, hairline only at the bottom.
  * Typography and whitespace structure the listing.
+ * `lead` opens the index: full width, photo beside the text on wide screens.
  */
-export const PostCard = ({ post }) => {
+export const PostCard = ({ post, lead = false }) => {
   const categoryConfig = BLOG_CONFIG.categories[post.category];
 
   // Get the header image path with PUBLIC_URL
@@ -30,10 +31,14 @@ export const PostCard = ({ post }) => {
   return (
     <motion.article
       variants={fadeInUp}
-      className="relative group flex flex-col h-full pb-8 border-b border-gray-200/60 dark:border-white/[0.08]"
+      className={`relative group pb-8 border-b border-gray-200/60 dark:border-white/[0.08] ${
+        lead
+          ? 'flex flex-col md:col-span-2 lg:col-span-3 lg:grid lg:grid-cols-3 lg:gap-x-10 lg:items-end lg:pb-12'
+          : 'flex flex-col h-full'
+      }`}
     >
-      {/* Header Image — flush, no rounding, brand duotone */}
-      <div className="relative overflow-hidden aspect-[16/9] mb-5">
+      {/* Header Image — flush, no rounding, natural colour */}
+      <div className={`relative overflow-hidden aspect-[16/9] mb-5 ${lead ? 'lg:col-span-2 lg:mb-0' : ''}`}>
         <picture>
           <source
             srcSet={getImageUrl(getWebPPath(headerImagePath))}
@@ -42,22 +47,26 @@ export const PostCard = ({ post }) => {
           <img
             src={getImageUrl(headerImagePath)}
             alt={post.title}
-            loading="lazy"
+            loading={lead ? 'eager' : 'lazy'}
             onError={(e) => {
               e.target.src = getImageUrl(fallbackPath);
             }}
-            className="w-full h-full object-cover brand-duotone"
+            className="w-full h-full object-cover"
           />
         </picture>
       </div>
 
+      {/* `contents` keeps the plain card a single column of siblings */}
+      <div className={lead ? 'flex flex-col' : 'contents'}>
       {/* Kicker — category */}
       <div className={`font-mono text-[10px] tracking-[0.18em] uppercase mb-3 ${categoryToneClass(post.category)}`}>
         {categoryConfig?.name || post.category}
       </div>
 
       {/* Title — serif; stretched link covers the whole card */}
-      <h2 className="type-section text-2xl md:text-[1.7rem] leading-tight text-gray-900 dark:text-brand-fg mb-3 line-clamp-2 group-hover:text-cyan-700 dark:group-hover:text-brand-accent transition-colors">
+      <h2 className={`type-section leading-tight text-gray-900 dark:text-brand-fg mb-3 group-hover:text-cyan-700 dark:group-hover:text-brand-accent transition-colors ${
+        lead ? 'text-2xl md:text-4xl line-clamp-4' : 'text-2xl md:text-[1.7rem] line-clamp-2'
+      }`}>
         <Link to={postUrl} className="after:absolute after:inset-0 after:content-['']">
           {post.title.split(':')[0]}
         </Link>
@@ -73,7 +82,7 @@ export const PostCard = ({ post }) => {
         className="text-gray-600 dark:text-brand-fg-muted mb-4 leading-relaxed text-sm overflow-hidden"
         style={{
           display: '-webkit-box',
-          WebkitLineClamp: 3,
+          WebkitLineClamp: lead ? 5 : 3,
           WebkitBoxOrient: 'vertical',
         }}
       >
@@ -96,6 +105,7 @@ export const PostCard = ({ post }) => {
           ))}
         </div>
       )}
+      </div>
     </motion.article>
   );
 };

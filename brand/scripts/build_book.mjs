@@ -29,8 +29,6 @@ const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
 const lum = (h) => { const c = rgb(h).map((v) => v / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
 const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
 const hue = (h) => { const [r, g, b] = rgb(h).map((v) => v / 255); const mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn; if (!d) return 0; const x = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; return Math.round((x * 60 + 360) % 360); };
-const mix = (a, b, t) => rgb(a).map((v, i) => +((v + (rgb(b)[i] - v) * t) / 255).toFixed(3));
-const duo = [rgb(N.bg).map((v) => +(v / 255).toFixed(3)), mix(N.bg, N.harmonic, T.duotone.midMix), mix(N.primary, '#FFFFFF', T.duotone.highlightMix)];
 
 // Symbol drawn from tokens, for construction and misuse plates.
 const sym = (g, ink, node, extra = '') => `<svg viewBox="0 0 48 48" ${extra}><path d="${g.path}" fill="none" stroke="${ink}" stroke-width="${g.stroke}"/><circle cx="${g.top[0]}" cy="${g.top[1]}" r="${g.inkRadius}" fill="${ink}"/><circle cx="${g.end[0]}" cy="${g.end[1]}" r="${g.inkRadius}" fill="${ink}"/><circle cx="${g.node[0]}" cy="${g.node[1]}" r="${g.nodeRadius}" fill="${node}"/></svg>`;
@@ -108,8 +106,8 @@ const plates = [
   // 11 type scale
   plate(11, 'Type scale', 'Eight roles, no others', `<div class="scale">${T.type.map(typeRow).join('')}</div>`),
   // 12 imagery
-  plate(12, 'Imagery', 'Photos join the palette', `<div class="img2"><figure><img src="${photo}" alt=""><figcaption>Source photo</figcaption></figure><figure><img src="${photo}" alt="" style="filter:url(#duo)"><figcaption>Brand duotone: shadows to night, mid-tones to cobalt, highlights to light cyan</figcaption></figure></div>
-    <p class="note">The filter is applied in code to every blog photo; source files are never modified. Share cards are typographic, never a photo.</p>`),
+  plate(12, 'Imagery', 'Photos keep their colour', `<div class="img2"><figure><img src="${photo}" alt=""><figcaption>In listings: natural colour, no filter, no text on top</figcaption></figure><figure><div class="veil"><img src="${photo}" alt=""><span>Title over photo<i>.</i></span></div><figcaption>Under a title: a night veil rises only as far as the text</figcaption></figure></div>
+    <p class="note">A photo is content: its colours do not count against the palette, and the interface around it keeps the fixed roles. Source files are never modified. Share cards are typographic, never a photo.</p>`),
   // 13 motif
   plate(13, 'The motif', `${MOTIF_STORIES[ACTIVE].name}<span class="dot">.</span>`, `<div class="motif"><div class="mstage"><svg viewBox="0 0 200 200" class="live" data-motif="${ACTIVE}">${motifSVG(ACTIVE, PAL)}</svg></div>
     <div class="mstory"><span class="mfield">${MOTIF_STORIES[ACTIVE].field}</span><p>${MOTIF_STORIES[ACTIVE].story}</p><p class="msays">${MOTIF_STORIES[ACTIVE].says}</p><p><b>Motion.</b> ${MOTIF_STORIES[ACTIVE].motion}</p>
@@ -165,7 +163,7 @@ p{margin:0;color:var(--muted);font-size:15px}code{font:400 .88em var(--mono);col
 .roles{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 40px}.role{display:grid;grid-template-columns:40px 1fr;gap:16px;align-items:start}.role i{width:40px;height:40px;border-radius:50%}.role b{font:600 16px var(--serif)}.hue{font:400 12px var(--mono);color:var(--muted)}
 .fams{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}.fams .big{display:block;font-size:110px;line-height:1;margin-bottom:12px;color:var(--text)}.fams b{display:block;font:600 17px var(--sans);margin-bottom:6px}
 .scale{display:grid;gap:0;border-top:1px solid var(--border)}.tr{display:grid;grid-template-columns:260px 1fr;gap:24px;align-items:baseline;padding:3px 0;border-bottom:1px solid var(--border)}.tm{display:grid;gap:1px;font:400 11px/1.3 var(--mono);color:var(--muted)}.tm b{font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--primary)}.ts{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.img2{display:grid;grid-template-columns:1fr 1fr;gap:28px}.img2 figure{margin:0;display:grid;gap:8px}.img2 img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.img2 figcaption{font:400 12px/1.4 var(--mono);color:var(--muted)}.gm svg{width:100%;aspect-ratio:16/10;background:var(--bg);border:1px solid var(--border)}
+.img2{display:grid;grid-template-columns:1fr 1fr;gap:28px}.img2 figure{margin:0;display:grid;gap:8px}.img2 img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.img2 .veil{position:relative}.img2 .veil:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#05070A,rgb(5 7 10/.66) 34%,transparent 64%)}.img2 .veil span{position:absolute;z-index:1;left:20px;bottom:16px;color:#E9E9E4;font:italic 600 26px/1.1 var(--serif)}.img2 .veil i{color:#F5B544}.img2 figcaption{font:400 12px/1.4 var(--mono);color:var(--muted)}.gm svg{width:100%;aspect-ratio:16/10;background:var(--bg);border:1px solid var(--border)}
 .web{display:grid;grid-template-columns:420px 1fr;gap:56px;align-items:center}.tabs{display:grid;gap:10px}.tabbar{padding:8px 8px 0}.tabbar.lt{background:#DFE1E5}.tabbar.dk{background:#202124}.tab{display:flex;align-items:center;gap:9px;padding:10px 13px;border-radius:8px 8px 0 0;font:400 13px var(--sans)}.tabbar.lt .tab{background:#fff;color:#1F2937}.tabbar.dk .tab{background:#35363A;color:#E8EAED}.tab .x{margin-left:auto;opacity:.5}
 .apps{display:flex;gap:36px;flex-wrap:wrap}.apps figure{margin:0;display:grid;gap:10px;justify-items:center}.apps img{box-shadow:0 0 0 1px var(--border)}.apps figcaption{font:400 12px var(--mono);color:var(--muted);text-align:center;max-width:150px}
 .og2{display:grid;grid-template-columns:1fr 1fr;gap:28px}.og2 figure{margin:0;display:grid;gap:10px}.og2 img{width:100%;display:block;border:1px solid var(--border)}.og2 figcaption{font:400 12px var(--mono);color:var(--muted)}
@@ -183,7 +181,6 @@ const html = `<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?${T.font.googleFontsQuery}">
 <style>${css}</style></head><body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="duo" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".3 .59 .11 0 0 .3 .59 .11 0 0 .3 .59 .11 0 0 0 0 0 1 0"/><feComponentTransfer><feFuncR type="table" tableValues="${duo.map((s) => s[0]).join(' ')}"/><feFuncG type="table" tableValues="${duo.map((s) => s[1]).join(' ')}"/><feFuncB type="table" tableValues="${duo.map((s) => s[2]).join(' ')}"/></feComponentTransfer></filter></svg>
 <main class="deck">${plates.map((p) => `<div class="frame">${p}</div>`).join('\n')}</main>
 <script>${motifBrowserScript()}</script>
 <script>

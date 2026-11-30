@@ -25,7 +25,7 @@ The source of my personal site and technical blog. I build production AI at ente
 
 ## The blog
 
-180+ long-form posts in three lanes, with narration in English and Spanish.
+190+ long-form posts in three lanes, with narration in English and Spanish.
 
 | Lane | What it covers |
 |---|---|
@@ -75,7 +75,7 @@ A few decisions worth reading the code for:
 - **Small bundles.** The app carries post metadata only. A post's body is fetched as Markdown when it opens, and Mermaid loads when the first diagram scrolls into view. The home page ships about 180 KB of gzipped JavaScript.
 - **Links that cannot rot.** Posts link to each other by slug. The build fails on a link to a post that does not exist, so broken references never deploy.
 - **Narration cached by content.** Audio regenerates only when a post's prose changes. Edits to code, diagrams, or math keep the existing audio.
-- **Readable by agents.** [`knowledge-base/`](knowledge-base/) indexes every post by concept, prerequisite, and technology, so an AI assistant can answer questions about the blog without reading 180 posts.
+- **Readable by agents.** [`knowledge-base/`](knowledge-base/) indexes every post by concept, prerequisite, and technology, so an AI assistant can answer questions about the blog without reading all of them.
 
 | Layer | Tools |
 |---|---|

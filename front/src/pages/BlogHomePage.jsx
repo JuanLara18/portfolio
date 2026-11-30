@@ -122,16 +122,23 @@ export default function BlogHomePage() {
     setCurrentPage(1);
   }, [posts, searchTerm, selectedCategory, selectedTag]);
 
+  // In the grid the newest post leads the first page at full width. It comes on
+  // top of the page size, so the rows below stay complete. Search results have
+  // no lead: their first match is not the newest post.
+  const leadCount = viewMode === 'grid' && !searchTerm && !selectedTag ? 1 : 0;
+
   useEffect(() => {
-    const pages = Math.ceil(filteredPosts.length / postsPerPage);
-    if (pages === 0) return;
+    const pages = Math.ceil((filteredPosts.length - leadCount) / postsPerPage);
+    if (pages <= 0) return;
     setCurrentPage((p) => Math.min(p, pages));
-  }, [postsPerPage, filteredPosts.length]);
+  }, [postsPerPage, filteredPosts.length, leadCount]);
 
   // Pagination calculations
   const totalPosts = filteredPosts.length;
-  const totalPages = Math.ceil(totalPosts / postsPerPage);
-  const paginatedPosts = filteredPosts.slice((currentPage - 1) * postsPerPage, currentPage * postsPerPage);
+  const totalPages = Math.max(1, Math.ceil((totalPosts - leadCount) / postsPerPage));
+  const pageStart = currentPage === 1 ? 0 : (currentPage - 1) * postsPerPage + leadCount;
+  const pageEnd = Math.min(currentPage * postsPerPage + leadCount, totalPosts);
+  const paginatedPosts = filteredPosts.slice(pageStart, pageEnd);
 
   if (loading) {
     return (
@@ -350,9 +357,9 @@ export default function BlogHomePage() {
                 <div className="font-mono text-[11px] tracking-[0.08em] uppercase text-gray-500 dark:text-brand-fg-muted whitespace-nowrap">
                   {totalPosts > 0 && (
                     <>
-                      {Math.min((currentPage - 1) * postsPerPage + 1, totalPosts)}
+                      {Math.min(pageStart + 1, totalPosts)}
                       {'–'}
-                      {Math.min(currentPage * postsPerPage, totalPosts)}
+                      {pageEnd}
                       {' / '}
                       {totalPosts}
                     </>
@@ -390,8 +397,12 @@ export default function BlogHomePage() {
                     variants={staggerContainer}
                     className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-12 mobile-grid-single"
                   >
-                    {paginatedPosts.map(post => (
-                      <PostCard key={`${post.category}-${post.slug}`} post={post} />
+                    {paginatedPosts.map((post, i) => (
+                      <PostCard
+                        key={`${post.category}-${post.slug}`}
+                        post={post}
+                        lead={leadCount === 1 && currentPage === 1 && i === 0}
+                      />
                     ))}
                   </motion.div>
                 ) : (
@@ -430,7 +441,7 @@ export default function BlogHomePage() {
                                   src={buildUrl(headerImagePath)}
                                   alt={post.title}
                                   loading="lazy"
-                                  className="w-full h-full object-cover brand-duotone transition-transform duration-500 group-hover:scale-[1.03]"
+                                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                                   onError={(e) => { e.target.src = buildUrl(fallbackPath); }}
                                 />
                               </picture>
@@ -480,9 +491,9 @@ export default function BlogHomePage() {
                     className="flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-0 mt-10 pt-6 border-t border-gray-200/60 dark:border-white/[0.08]"
                   >
                     <div className="font-mono text-[11px] tracking-[0.12em] uppercase text-gray-500 dark:text-brand-fg-muted">
-                      {Math.min((currentPage - 1) * postsPerPage + 1, totalPosts)}
+                      {Math.min(pageStart + 1, totalPosts)}
                       {'–'}
-                      {Math.min(currentPage * postsPerPage, totalPosts)}
+                      {pageEnd}
                       {' / '}
                       {totalPosts}
                     </div>

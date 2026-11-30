@@ -332,7 +332,7 @@ Three hues with fixed jobs, plus neutrals. Cyan and cobalt are neighbours on the
 |---|---|---|
 | Base (`bg`, `surface`, `border`, `text`, `muted`) | 60% | Everything else. |
 | Primary, cyan | 25% | Links, active state, labels, the first line of the hero, Field Notes. |
-| Harmonic, cobalt | 10% | Graph edges, chips, Research Notes, names in code, duotone mid-tones. |
+| Harmonic, cobalt | 10% | Graph edges, chips, Research Notes, names in code. |
 | Contrast, amber | ≤ 5% | The logo node and the period that closes a title. Nothing else. |
 
 Night mode is near-black so long reads stay comfortable in low light. Text is a dimmed white rather than pure white to avoid halation on black (still 16.6:1). Day mode is pure white. Layers are separated by small lightness steps and hairline borders, not shadows. Semantic colours (error, warning, success) exist only for states and never decorate. No per-company, per-pillar or per-stack colours.
@@ -347,7 +347,7 @@ Blog categories map to roles: Field Notes → primary, Research Notes → harmon
 | `text` | Body and headings. | `#E9E9E4` | 16.6:1 | `#0B1120` | 18.8:1 |
 | `muted` | Secondary text, metadata, Curiosities category. | `#9AA2B1` | 7.9:1 | `#4B5568` | 7.5:1 |
 | `primary` | Links, active state, labels, first line of the hero, Field Notes (25%). | `#22D3EE` | 11.2:1 | `#0E7490` | 5.4:1 |
-| `harmonic` | Graph edges, chips, Research Notes, names in code, duotone mid-tone (10%). | `#7C9CFF` | 7.7:1 | `#3557D0` | 6.1:1 |
+| `harmonic` | Graph edges, chips, Research Notes, names in code (10%). | `#7C9CFF` | 7.7:1 | `#3557D0` | 6.1:1 |
 | `contrast` | Logo node and the period that closes a headline. Nothing else (5% max). | `#F5B544` | 11.1:1 | `#B45309` | 5.0:1 |
 
 ### 10.3. Typography: IBM Plex
@@ -369,7 +369,9 @@ Every style the site renders is declared in `index.html` (browsers only download
 
 ### 10.4. Imagery
 
-- **Post headers** keep their photos, rendered through the brand duotone (`.brand-duotone`): shadows to the night background, mid-tones to cobalt, highlights to light cyan. The source files are not modified.
+- **Post photos** keep their natural colour everywhere (index, series, keep reading, post header): no filter, and the source files are not modified. A photo is content, so its colours do not count against the palette; the interface around it keeps the fixed roles.
+- **Text over a photo** needs a veil. `.post-hero-veil` belongs to the text block: it starts above the first line and reaches down with the text, black by day and the night background at night, so the rest of the photo stays clear. Contrast holds on a pure white photo (4.5:1 for the cyan kicker).
+- **The index opens with the newest post** at full width, photo beside the text on wide screens. Search results have no lead.
 - **Share cards** are typographic: `og-default.png` for every page that is not a post. Per-post cards (category, title in serif italic with the amber period, lockup) are the next step; until then posts keep their header photo as share image.
 - **The motif** is a graph with a story, drawn and animated by `brand/motifs/motifs.mjs`. Active: **Hamilton's Icosian game**, a depth-first search for a Hamiltonian cycle on the dodecahedron (finding is a search, checking is one lap: P vs NP). The family also holds the Heawood graph, the Fano plane and the Paley graph of order 13; `motif.active` in `brand/tokens.json` switches between them everywhere. In every frame: harmonic edges, primary nodes, exactly one amber node. The story is told in the brand book only; on the site the motif is decorative (`aria-hidden`), pauses off screen, and shows its still frame (the solved tour) under reduced motion.
 

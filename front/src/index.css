@@ -1154,3 +1154,21 @@ article .mermaid-diagram p,
 .dark .toc-highlight {
   background-color: rgba(59, 130, 246, 0.12);
 }
+
+/* Post header veil: transparent at the top, dark enough behind the first line
+   of text (the stops are fixed lengths, so a one-line and a four-line title get the
+   same contrast). .78 keeps the cyan kicker above 4.5:1 on a white photo. */
+.post-hero-veil {
+  --veil: 0 0 0;
+  --veil-end: .92;
+  padding-top: 9rem;
+  background: linear-gradient(to bottom,
+    rgb(var(--veil) / 0) 0,
+    rgb(var(--veil) / .03) 1.5rem,
+    rgb(var(--veil) / .14) 3.5rem,
+    rgb(var(--veil) / .38) 6rem,
+    rgb(var(--veil) / .66) 8.5rem,
+    rgb(var(--veil) / .78) 11.5rem,
+    rgb(var(--veil) / var(--veil-end)) 100%);
+}
+.dark .post-hero-veil { --veil: var(--brand-bg); --veil-end: 1; }

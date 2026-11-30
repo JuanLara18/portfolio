@@ -4,7 +4,7 @@
 //
 // Writes:
 //   front/src/styles/brand-tokens.css   CSS variables for both modes + type role classes (imported by the app)
-//   front/src/data/brandTokens.json     colours, duotone and category roles for React code
+//   front/src/data/brandTokens.json     colours and category roles for React code
 //   brand/exports/tokens/brand.css      the same variables as plain hex, for anything outside the site
 //   brand/exports/tokens/contrast.md    WCAG contrast of every text role in both modes
 //   front/src/brand/motifs.js           copy of brand/motifs/motifs.mjs (CRA cannot import outside src/)
@@ -27,7 +27,6 @@ export const ratio = (a, b) => {
   const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p);
   return (x + 0.05) / (y + 0.05);
 };
-const mix = (a, b, t) => rgb(a).map((v, i) => +((v + (rgb(b)[i] - v) * t) / 255).toFixed(3));
 const write = (rel, text) => {
   const file = path.join(ROOT, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
@@ -39,9 +38,6 @@ const ROLES = ['bg', 'surface', 'border', 'text', 'muted', 'primary', 'primaryHo
 const kebab = (s) => s.replace(/[A-Z]/g, (m) => '-' + m.toLowerCase());
 const block = (mode) => ROLES.map((k) => `  --brand-${kebab(k)}: ${channels(mode[k])}; /* ${mode[k]} */`).join('\n');
 const fontStack = (f) => `"${T.font[f].family}", ${T.font[f].fallback}`;
-
-const duotone = [rgb(night.bg).map((v) => +(v / 255).toFixed(3)), mix(night.bg, night.harmonic, T.duotone.midMix), mix(night.primary, '#FFFFFF', T.duotone.highlightMix)];
-const duotoneTables = [0, 1, 2].map((i) => duotone.map((s) => s[i]).join(' '));
 
 const typeCss = T.type
   .map((t) => `.type-${t.name}{font-family:var(--font-${t.font});font-style:${t.style};font-weight:${t.weight};letter-spacing:${t.tracking};${t.uppercase ? 'text-transform:uppercase;' : ''}}`)
@@ -64,7 +60,6 @@ ${block(night)}
 /* Type roles. Size and leading stay with the layout; these fix family, style, weight and tracking.
    Loaded before Tailwind's utilities, so a utility on the same element wins. */
 ${typeCss}
-.brand-duotone{filter:url(#brand-duotone)}
 `);
 
 write('front/src/data/brandTokens.json', JSON.stringify({
@@ -74,7 +69,6 @@ write('front/src/data/brandTokens.json', JSON.stringify({
   font: Object.fromEntries(Object.entries(T.font).filter(([k]) => k !== 'googleFontsQuery').map(([k, v]) => [k, v.family])),
   categories: T.categories,
   motif: T.motif,
-  duotone: { r: duotoneTables[0], g: duotoneTables[1], b: duotoneTables[2] },
 }, null, 2) + '\n');
 
 const hexBlock = (mode) => ROLES.map((k) => `  --brand-${kebab(k)}: ${mode[k]};`).join('\n');

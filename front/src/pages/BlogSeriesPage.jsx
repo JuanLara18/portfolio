@@ -316,7 +316,7 @@ function SeriesStep({ post, isLast, playingSlug, setPlayingSlug, isCurrent = fal
                 onError={(e) => {
                   e.target.src = getImageUrl(fallbackPath);
                 }}
-                className="w-full h-full object-cover brand-duotone"
+                className="w-full h-full object-cover"
               />
             </picture>
           </div>
