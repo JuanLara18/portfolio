@@ -6,6 +6,7 @@ import { ArrowUpRight, Server, Cpu, BrainCircuit, ArrowRight, Download } from 'l
 import { Link } from 'react-router-dom';
 import { ScrollIndicator, HeroVisual } from '../components/ui';
 import { HERO_BODY, HERO_CHIPS, PILLARS, ROLE } from '../data/brand';
+import { HOME_DESCRIPTION } from '../data/identity';
 import { loadAllPosts, BLOG_CONFIG, categoryToneClass } from '../utils/blogUtils';
 
 // Animation variants
@@ -42,7 +43,7 @@ export default function LandingPage() {
     <>
       <SEO
         title="Juan Lara · Applied AI Engineer"
-        description="Applied AI Engineer. I build governed agentic systems, connected to the platforms, knowledge and data a business runs on."
+        description={HOME_DESCRIPTION}
         keywords={[
           'Juan Lara',
           'Applied AI Engineer',

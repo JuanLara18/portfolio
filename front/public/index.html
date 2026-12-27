@@ -29,19 +29,25 @@
       }(window.location));
     </script>
 
+    <!-- The build writes each page's text inside #root (scripts/inject-blog-meta.js)
+         for crawlers that do not run JavaScript. React replaces it on load; with
+         JavaScript on it stays hidden so nothing flashes before the app paints. -->
+    <script>document.documentElement.classList.add('js');</script>
+    <style>html:not(.js) body{background:#fff;color:#111}.js #static-page{display:none}#static-page{max-width:44rem;margin:2rem auto;padding:0 1rem;font-family:sans-serif;line-height:1.6}</style>
+
     <!-- Google Site Verification -->
     <meta name="google-site-verification" content="ObmsJHmff6hApcBGM_Qjief8ysmK4jesIwILpXXMScU" />
 
     <!-- Primary Meta Tags -->
     <title>Juan Lara · Applied AI Engineer</title>
     <meta name="title" content="Juan Lara · Applied AI Engineer">
-    <meta name="description" content="Applied AI Engineer. I build governed agentic systems, connected to the platforms, knowledge and data a business runs on.">
+    <meta name="description" content="Juan Lara, Applied AI Engineer in Bogotá, Colombia. I build governed agentic systems, connected to the platforms, knowledge and data a business runs on.">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://juanlara18.github.io/portfolio/">
     <meta property="og:title" content="Juan Lara · Applied AI Engineer">
-    <meta property="og:description" content="Applied AI Engineer. I build governed agentic systems, connected to the platforms, knowledge and data a business runs on.">
+    <meta property="og:description" content="Juan Lara, Applied AI Engineer in Bogotá, Colombia. I build governed agentic systems, connected to the platforms, knowledge and data a business runs on.">
     <meta property="og:image" content="https://juanlara18.github.io/portfolio/og-default.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -52,7 +58,7 @@
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://juanlara18.github.io/portfolio/">
     <meta property="twitter:title" content="Juan Lara · Applied AI Engineer">
-    <meta property="twitter:description" content="Applied AI Engineer. I build governed agentic systems, connected to the platforms, knowledge and data a business runs on.">
+    <meta property="twitter:description" content="Juan Lara, Applied AI Engineer in Bogotá, Colombia. I build governed agentic systems, connected to the platforms, knowledge and data a business runs on.">
     <meta property="twitter:image" content="https://juanlara18.github.io/portfolio/og-default.png">
     
     <!-- Favicons -->
@@ -70,7 +76,6 @@
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this application.</noscript>
     <div id="root"></div>
     <!--
       This HTML file is a template.
