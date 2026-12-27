@@ -320,13 +320,14 @@ const experiences = [
     period: "April 2026 - Present",
     location: "Bogotá, Colombia",
     description:
-      "Leading the knowledge-base cell of Davivienda's AI-First strategy: the semantic layer that grounds the bank's AI agents in verifiable, traceable, and governed business context.",
+      "Leading the knowledge engineering cell in the team that builds AI platforms for the whole bank.",
     responsibilities: [
-      "Designing the bank's knowledge architecture: an enterprise ontology built as a shared core plus domain modules, and the pipeline that turns it into a knowledge graph agents can query.",
-      "Building a self-service knowledge platform: teams publish governed sources by configuration and expose them to agents as MCP tools, versioned and auditable from ingestion to agent consumption.",
-      "Coordinating engineering, governance, and security teams as internal AI products move from architecture review to production on the Gemini Enterprise Agent Platform, and training them on graph and agent practices."
+      "Took a fraud-claims agent to production, the first on the bank's shared agent framework. Resolved security, networking and identity constraints across several teams' systems, and documented the path that later agents now follow.",
+      "Built the knowledge platform that gives the bank's agents tested, traceable information. Improved retrieval so that the right source appears in the top five results for 95% of evaluation questions, up from 86%.",
+      "Designed the access layer that lets agents use the bank's data only within the permissions of the person they act for. In pre-production.",
+      "Led evaluation in a joint research project with Google Cloud on retrieval for agents, and made the technical case for the bank's graph database standard."
     ],
-    skills: ["Knowledge Architecture", "Ontologies & Knowledge Graphs", "Semantic Layer", "Agent Platforms", "AI Governance", "Solution Architecture"],
+    skills: ["AI Agents", "Retrieval & Evaluation", "Knowledge Graphs", "Semantic Layer", "AI Governance", "Google Cloud"],
     logo: "davivienda-logo.png"
   },
   {
@@ -495,10 +496,11 @@ const courses = [
     <>
       <SEO
         title="About · Juan Lara"
-        description="AI Engineer building production AI systems at enterprise scale. Knowledge systems for AI agents in banking, RAG and GraphRAG platforms, agentic architectures. Currently leading the knowledge-base cell of Davivienda's AI-First strategy."
+        description="Applied AI Engineer. I take AI agents from prototype to production in a regulated bank, and build the platform that lets other teams do the same."
         canonical="https://juanlara18.github.io/portfolio/about/"
         keywords={[
           'Juan Lara',
+          'Applied AI Engineer',
           'AI Engineer',
           'Production AI',
           'RAG',
@@ -566,9 +568,12 @@ const courses = [
               </h2>
 
               <div className="space-y-4 text-gray-700 dark:text-gray-300 text-base sm:text-lg leading-relaxed">
-                {/* Pitch. Bold opener, italic industries, colored company names. */}
+                {/* Pitch: first paragraphs of BIO_200 (data/brand.js). Keep in sync. */}
                 <p>
-                  <span className="font-semibold text-gray-900 dark:text-brand-fg">AI Engineer</span> building production AI since 2022 across <span className="italic">banking</span>, <span className="italic">retail logistics</span>, <span className="italic">healthcare AI</span>, and <span className="italic">academic research</span>. Currently at <span className="font-semibold text-gray-900 dark:text-brand-fg">Davivienda</span>. Previously at <span className="font-semibold text-gray-900 dark:text-brand-fg">Falabella</span>, <span className="font-semibold text-gray-900 dark:text-brand-fg">GenomAI</span>, and <span className="font-semibold text-gray-900 dark:text-brand-fg">Harvard University</span>.
+                  I take AI agents from prototype to production in a regulated bank, and I build the platform that lets other teams do the same.
+                </p>
+                <p>
+                  Currently at <span className="font-semibold text-gray-900 dark:text-brand-fg">Davivienda</span>. Previously at <span className="font-semibold text-gray-900 dark:text-brand-fg">Falabella</span>, <span className="font-semibold text-gray-900 dark:text-brand-fg">GenomAI</span>, and <span className="font-semibold text-gray-900 dark:text-brand-fg">Harvard University</span>.
                 </p>
 
                 <AnimatePresence>
@@ -580,15 +585,17 @@ const courses = [
                       transition={{ duration: 0.3, ease: 'easeInOut' }}
                       className="overflow-hidden space-y-4"
                     >
-                      {/* Focus \u2014 moved into Read more so the visible bio stays compact */}
                       <p className="pt-2">
-                        My focus is the knowledge layer that enterprise AI runs on. Ontologies and knowledge graphs. Semantic layers. Retrieval, from RAG to GraphRAG. The agent architectures built on top, and the governance that lets a regulated company run them.
+                        At Davivienda I lead the knowledge engineering cell. I took the first agent on the bank's shared framework to production, where it handles fraud claims, and documented the path that later agents now follow. I also build what those agents depend on: knowledge they can trace to a source, and access to data that respects the permissions of the person they act for.
                       </p>
                       <p>
-                        At Davivienda I lead the knowledge-base cell of the AI-First strategy, building the semantic layer that grounds the bank's AI agents in verifiable, traceable business context: the bank's ontology, the pipeline that turns it into a knowledge graph, and a self-service platform for publishing governed knowledge to agents. Before that: ML for logistics at Falabella (a distribution center moving ~4.6M SKUs), compliance-grade generative AI in healthcare at GenomAI, and three years of research engineering at Harvard.
+                        Before that I built forecasting and staffing models for a Falabella distribution center with about 4.6 million products, clinical decision support at GenomAI, and research pipelines at Harvard for almost three years.
                       </p>
                       <p>
-                        <span className="font-medium text-gray-900 dark:text-gray-100">Computer Science + Mathematics</span> dual degree, 4.7/5.0. M.Sc. in Artificial Intelligence in progress at <span className="font-medium text-gray-900 dark:text-gray-100">Universidad de los Andes</span>.
+                        My focus is what production demands that papers omit. Evaluation. Governance. Scale.
+                      </p>
+                      <p>
+                        <span className="font-medium text-gray-900 dark:text-gray-100">Computer Science and Mathematics</span> degrees, 4.7/5.0. M.Sc. in Artificial Intelligence in progress at <span className="font-medium text-gray-900 dark:text-gray-100">Universidad de los Andes</span>.
                       </p>
                     </motion.div>
                   )}

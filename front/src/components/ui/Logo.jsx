@@ -67,7 +67,7 @@ const Logo = ({ variant = 'full', size = 'md', to = '/', className = '', onClick
       <Link
         to={to}
         onClick={onClick}
-        aria-label="Juan Lara · AI Engineer, home"
+        aria-label="Juan Lara · Applied AI Engineer, home"
         className="inline-flex items-center hover:opacity-80 transition-opacity"
       >
         {content}

@@ -1,0 +1,96 @@
+% CV for Applied AI roles. One page, one column, plain text for parsers.
+% Status words are deliberate: "production", "pre-production" and "prototype"
+% describe where each system is today. Update them only when that changes.
+\documentclass[a4paper,10pt]{article}
+\usepackage[left=1.9cm,right=1.9cm,top=1.1cm,bottom=1cm]{geometry}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\setmainfont{IBMPlexSans}[Extension=.otf,UprightFont=*-Regular,BoldFont=*-SemiBold,ItalicFont=*-Italic,BoldItalicFont=*-SemiBoldItalic]
+\newfontfamily\namefont{IBMPlexSerif-Medium.otf}
+
+% Day palette of brand/tokens.json
+\definecolor{ink}{HTML}{0B1120}
+\definecolor{muted}{HTML}{4B5568}
+\definecolor{primary}{HTML}{0E7490}
+\definecolor{rule}{HTML}{E1E5EC}
+
+\hypersetup{pdftitle={Juan Lara - Applied AI Engineer},pdfauthor={Juan Lara}}
+\color{ink}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.1em,itemsep=1pt,topsep=1pt,parsep=0pt,label=\textcolor{primary}{\textbullet}}
+\titleformat{\section}{\color{primary}\bfseries\large}{}{0pt}{}[{\color{rule}\titlerule}]
+\titlespacing*{\section}{0pt}{6pt}{2pt}
+\raggedright
+\hyphenpenalty=10000
+
+\newcommand{\role}[4]{\par\vspace{3pt}\textbf{#1}, #2\hfill\textcolor{muted}{#4}\par{\small\textcolor{muted}{#3}}\par}
+\newcommand{\entry}[3]{\par\vspace{2pt}\textbf{#1}, #2\hfill\textcolor{muted}{#3}\par}
+\newcommand{\skill}[2]{\par\vspace{1.5pt}\textbf{#1:} #2\par}
+\newcommand{\link}[2]{\href{#1}{\textcolor{primary}{#2}}}
+
+\begin{document}
+
+{\namefont\fontsize{24}{28}\selectfont Juan Lara}\par
+\vspace{2pt}
+{\large\textcolor{primary}{Applied AI Engineer}}\par
+\vspace{3pt}
+{\small Bogotá, Colombia \enspace|\enspace \link{mailto:larajuand@outlook.com}{larajuand@outlook.com} \enspace|\enspace +57 315 512 8464\par
+\link{https://www.linkedin.com/in/julara/}{linkedin.com/in/julara} \enspace|\enspace \link{https://github.com/JuanLara18}{github.com/JuanLara18} \enspace|\enspace \link{https://juanlara18.github.io/portfolio}{juanlara18.github.io/portfolio}}\par
+
+\section{Summary}
+I take AI agents from prototype to production in a regulated bank, and I build the platform that lets other teams do the same. Four years in machine learning and AI across banking, logistics, healthcare and academic research at Harvard. Trained in mathematics and computer science.
+
+\section{Experience}
+
+\role{Knowledge Data Engineer (Specialist)}{Davivienda}{One of Colombia's largest banks. Lead the knowledge engineering cell in its bank-wide AI platform team.}{Apr 2026 -- Present}
+\begin{itemize}
+  \item Took a fraud-claims agent to production, the first on the bank's shared agent framework. Resolved security, networking and identity constraints across several teams' systems, and documented the path that later agents now follow.
+  \item Built the knowledge platform that gives the bank's agents tested, traceable information. Improved retrieval so that the right source appears in the top five results for 95\% of evaluation questions, up from 86\%.
+  \item Designed the access layer that lets agents use the bank's data only within the permissions of the person they act for. In pre-production.
+  \item Led evaluation in a joint research project with Google Cloud on retrieval for agents. Repeating the study with a newer model overturned one of our conclusions, and I proposed a minimum model standard as a result.
+  \item Made the technical case for the bank's graph database standard, adopted in October 2026.
+\end{itemize}
+
+\role{AI Engineer}{Falabella}{Retail logistics, for a distribution center with about 4.6 million products.}{Nov 2025 -- Mar 2026}
+\begin{itemize}
+  \item Built demand forecasting and stock allocation models for fulfillment planning, and a staffing model that recommends how many people each area needs and when.
+  \item Automated data capture from custody-transfer documents and deployed real-time anomaly alerts for logistics teams.
+\end{itemize}
+
+\role{LLM/ML Specialist}{GenomAI}{Healthcare startup, USA (remote).}{Jun 2025 -- Dec 2025}
+\begin{itemize}
+  \item Built a clinical decision support system that grounds treatment recommendations in medical evidence, designed to meet HIPAA privacy requirements.
+\end{itemize}
+
+\role{Data Scientist}{Ipsos}{Market research.}{Feb 2024 -- Jan 2025}
+\begin{itemize}
+  \item Created TextInsight, a Python library that uses language models to analyze survey text. It cut processing time from hours to minutes and earned the Total Ops Star Employee award for Latin America.
+\end{itemize}
+
+\role{Research Associate, Machine Learning}{Harvard University}{Remote, alongside other roles.}{Sep 2022 -- Jul 2025}
+\begin{itemize}
+  \item Built machine learning and simulation pipelines for research on how companies retrain workers and adopt technology.
+\end{itemize}
+
+\section{Writing and open source}
+\link{https://juanlara18.github.io/portfolio/blog/}{Technical blog}: 190+ in-depth articles on production AI, from retrieval and agents to evaluation.\par
+\link{https://github.com/JuanLara18/classifai}{classifai}: text classification with language models from a single configuration file.\par
+
+\section{Skills}
+\skill{AI systems}{AI agents, RAG, LLM evaluation, context engineering, MCP, Google ADK, Vertex AI, PyTorch}
+\skill{Data}{Python, SQL, BigQuery, PostgreSQL, pgvector, Neo4j, knowledge graphs, semantic layers}
+\skill{Platform}{Google Cloud, Kubernetes, Docker, CI/CD, OpenTelemetry, OAuth2, FastAPI, TypeScript}
+
+\section{Education}
+\entry{M.Sc. in Artificial Intelligence}{Universidad de los Andes. In progress, GPA 4.96/5.0}{2026 -- 2027}
+\entry{B.Sc. in Computer Science}{Universidad Nacional de Colombia. GPA 4.7/5.0}{2019 -- 2023}
+\entry{B.Sc. in Mathematics}{Universidad Nacional de Colombia. GPA 4.7/5.0, merit scholarship}{2018 -- 2022}
+\vspace{3pt}
+Spanish (native), English (advanced).
+
+\end{document}

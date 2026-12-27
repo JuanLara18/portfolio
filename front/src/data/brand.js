@@ -15,48 +15,47 @@ export const TAGLINE = "Frontier AI. Engineered for production.";
 // Sub-tagline. Different vocabulary so it adds claim instead of repeating.
 export const SUB_TAGLINE = "From research to enterprise scale.";
 
-export const ROLE = "AI Engineer";
+export const ROLE = "Applied AI Engineer";
 
-export const STRAP_LINE = "AI Engineer · Production AI · Knowledge Systems";
+export const STRAP_LINE = "Applied AI Engineer · Production AI · Knowledge Systems";
 
 // Short bio. For Twitter/X, GitHub header, talk speaker tagline. ~30 words.
 // "Frontier" lives in the tagline only — bios show facts, not adjectives.
 export const BIO_50 =
-  "AI Engineer building production AI since 2022. " +
-  "Banking, retail logistics, healthcare AI, academic research. " +
+  "Applied AI Engineer. I take AI agents from prototype to production in a regulated bank. " +
   "Currently at Davivienda. Previously: Falabella, GenomAI, Harvard.";
 
 // Medium bio. For LinkedIn short form, conference speaker bio.
 export const BIO_100 =
-  "AI Engineer building production AI at enterprise scale since 2022.\n\n" +
-  "Currently leading the knowledge-base cell of Davivienda's AI-First strategy, " +
-  "building the semantic layer that grounds the bank's AI agents in verifiable, " +
-  "traceable business context. Previously: ML for logistics at Falabella, compliance-grade " +
-  "generative AI at GenomAI, research engineering at Harvard.\n\n" +
-  "My focus is what production demands that papers omit. Scale. Governance. " +
-  "Evaluation. The engineering decisions between a working prototype and a system " +
-  "you can run.";
+  "I take AI agents from prototype to production in a regulated bank, and I build the " +
+  "platform that lets other teams do the same.\n\n" +
+  "At Davivienda I lead the knowledge engineering cell. I took the first agent on the " +
+  "bank's shared framework to production, and I build the knowledge platform its agents " +
+  "rely on. Previously: logistics at Falabella, clinical decision support at GenomAI, " +
+  "research at Harvard.\n\n" +
+  "My focus is what production demands that papers omit. Evaluation. Governance. Scale.";
 
 // Long bio. For /about, full LinkedIn About, full conference bio.
 export const BIO_200 =
-  "AI Engineer building production AI at enterprise scale since 2022.\n\n" +
-  "Currently I lead the knowledge-base cell of Davivienda's AI-First strategy, " +
-  "building the semantic layer that grounds the bank's AI agents in verifiable, " +
-  "traceable, and governed business context. Before that: ML for logistics at Falabella " +
-  "(a distribution center moving ~4.6M SKUs), compliance-grade generative AI in " +
-  "healthcare at GenomAI, and three years of research engineering at Harvard " +
-  "University.\n\n" +
-  "My focus is the knowledge layer that enterprise AI runs on. Ontologies and knowledge " +
-  "graphs. Semantic layers. Retrieval, from RAG to GraphRAG. The agent architectures built " +
-  "on top, and the governance that lets a regulated company run them.\n\n" +
-  "Computer Science + Mathematics dual degree, 4.7/5.0. M.Sc. in Artificial " +
-  "Intelligence in progress at Universidad de los Andes. Open to talks, technical " +
-  "engagements, and collaborations on production AI systems.";
+  "I take AI agents from prototype to production in a regulated bank, and I build the " +
+  "platform that lets other teams do the same.\n\n" +
+  "At Davivienda I lead the knowledge engineering cell. I took the first agent on the " +
+  "bank's shared framework to production, where it handles fraud claims, and documented " +
+  "the path that later agents now follow. I also build what those agents depend on: " +
+  "knowledge they can trace to a source, and access to data that respects the permissions " +
+  "of the person they act for.\n\n" +
+  "Before that I built forecasting and staffing models for a Falabella distribution center " +
+  "with about 4.6 million products, clinical decision support at GenomAI, and research " +
+  "pipelines at Harvard for almost three years.\n\n" +
+  "My focus is what production demands that papers omit. Evaluation. Governance. Scale.\n\n" +
+  "Degrees in Computer Science and Mathematics, 4.7/5.0. M.Sc. in Artificial Intelligence " +
+  "in progress at Universidad de los Andes. Open to talks, technical engagements, and " +
+  "collaborations on production AI systems.";
 
-// Hero body. List-of-three then context. Apple period cadence, no em-dashes.
+// Hero body. What I do and for whom. Topics live in the chips below it.
 export const HERO_BODY =
-  "RAG & GraphRAG. Agentic architectures. Knowledge systems. " +
-  "Built for regulated industries. Currently at Davivienda.";
+  "I take AI agents from prototype to production in a regulated bank, and build the " +
+  "platform that lets other teams do the same. Currently at Davivienda.";
 
 // Three content pillars. Order enforces the 70/25/5 hierarchy.
 // `color` is the brand colour role. All pillars share the primary (cyan): one accent, no per-pillar colours.
@@ -189,13 +188,12 @@ export const FOOTER_CONNECT_BLURB =
 
 // Default SEO description. No em-dashes; periods for cadence.
 export const SEO_DEFAULT_DESCRIPTION =
-  "AI Engineer building production AI systems at enterprise scale. Knowledge systems " +
-  "for AI agents in banking, RAG and GraphRAG platforms, agentic architectures. " +
-  "Currently leading the knowledge-base cell of Davivienda's AI-First strategy.";
+  "Applied AI Engineer. I take AI agents from prototype to production in a regulated bank, " +
+  "and build the platform that lets other teams do the same.";
 
 // Default SEO title. Single separator (middle dot). Tab-truncation safe.
-// Stays readable when truncated to "Juan Lara · AI Engineer".
-export const SEO_DEFAULT_TITLE = "Juan Lara · AI Engineer";
+// Stays readable when truncated to "Juan Lara · Applied AI Engineer".
+export const SEO_DEFAULT_TITLE = "Juan Lara · Applied AI Engineer";
 
 // Visual identity: generated from brand/tokens.json (the single source). Spec: docs/brand.md §10.
 

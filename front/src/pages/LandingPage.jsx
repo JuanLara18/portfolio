@@ -41,10 +41,11 @@ export default function LandingPage() {
   return (
     <>
       <SEO
-        title="Juan Lara · AI Engineer"
-        description="AI Engineer building production AI systems at enterprise scale. Knowledge systems for AI agents in banking, RAG and GraphRAG platforms, agentic architectures. Currently leading the knowledge-base cell of Davivienda's AI-First strategy."
+        title="Juan Lara · Applied AI Engineer"
+        description="Applied AI Engineer. I take AI agents from prototype to production in a regulated bank, and build the platform that lets other teams do the same."
         keywords={[
           'Juan Lara',
+          'Applied AI Engineer',
           'AI Engineer',
           'Production AI',
           'RAG',
