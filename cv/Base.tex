@@ -1,0 +1,265 @@
+% =============================================================================
+% TEMPLATE CV - Plantilla Profesional
+% =============================================================================
+
+\documentclass[a4paper,11pt]{article}
+
+\input{Util/header}
+
+\input{Util/fuctions}
+
+% =============================================================================
+% DOCUMENTO PRINCIPAL
+% =============================================================================
+
+\begin{document}
+
+% Disable page numbering for page 1
+\thispagestyle{empty}
+
+%---------------------------------------------------------------------------------
+%	HEADER
+%---------------------------------------------------------------------------------
+
+\vspace{0.5cm}
+% TODO: Reemplazar con tu información personal
+\cvname{Tu Nombre Completo}
+\cvtitle{Tu Título Profesional | Tu Especialización}
+\cvcontact{tuemail@ejemplo.com}{+57 XXX XXX XXXX}{Tu Ciudad, País}{https://www.linkedin.com/in/tu-usuario/}{TuUsuarioGitHub}{https://tu-portafolio.com}
+
+
+%---------------------------------------------------------------------------------
+%	SUMMARY
+%---------------------------------------------------------------------------------
+
+\cvsection{Professional Summary}
+
+\begin{adjustwidth}{2.5em}{1em}
+
+% TODO: Escribe tu resumen profesional aquí (3-5 líneas)
+% Enfócate en: años de experiencia, áreas de especialización, logros clave, y qué te diferencia
+% Ejemplo de estructura:
+% [Rol] con [X]+ años [acción principal] en [industrias/dominios]. [Habilidades clave] con expertise en [tecnologías/metodologías]. [Logros destacados]. [Fortalezas únicas].
+
+Escribe aquí tu resumen profesional...
+
+\end{adjustwidth}
+
+
+%---------------------------------------------------------------------------------
+%	EXPERIENCE
+%---------------------------------------------------------------------------------
+
+\cvsection{Professional Experience}
+
+% TODO: Agrega tus experiencias profesionales aquí
+% Puedes duplicar este bloque para cada posición
+% Formato: \cvexperience{Título}{Fechas}{Empresa}{Ubicación}{Descripción}{Email supervisor}{Nombre supervisor}
+
+\cvexperience{Título del Puesto}{Mes Año - Presente o Mes Año}{Nombre de la Empresa}{Ciudad, País (Modalidad)}{
+
+\begin{itemize}
+    \item \textbf{Primer logro o responsabilidad clave} con descripción de impacto y tecnologías usadas.
+
+    \item \textbf{Segundo logro o responsabilidad} enfocándote en resultados medibles y valor agregado.
+    
+    \item \textbf{Tercer logro o proyecto importante} destacando habilidades técnicas y contribución al negocio.
+\end{itemize}
+
+}{supervisor@empresa.com}{Nombre del Supervisor}
+
+% Duplica el bloque anterior para cada experiencia laboral adicional
+% \cvexperience{Segundo Puesto}{Fechas}{Empresa}{Ubicación}{
+% \begin{itemize}
+%     \item Logro 1
+%     \item Logro 2
+%     \item Logro 3
+% \end{itemize}
+% }{email}{Supervisor}
+
+
+%---------------------------------------------------------------------------------
+%	EDUCATION
+%---------------------------------------------------------------------------------
+
+\cvsection{Education}
+
+% TODO: Agrega tu educación formal aquí
+% Formato: \cveducation{Título}{Fechas}{Institución}{Ubicación}{Especialización}{GPA}{URL Diploma}{Email Contacto}{Nombre Contacto}
+
+\cveducation{Título del Programa (ej. B.S. in Computer Science)}{Mes Año - Mes Año}{Nombre de la Universidad}{Ciudad}{Área de Énfasis o Concentración}{X.X/5.0}{URL del diploma si está disponible}{contacto@universidad.edu}{Nombre del Contacto}
+
+% Duplica para cada grado académico adicional
+% \cveducation{Segundo Título}{Fechas}{Universidad}{Ciudad}{Especialización}{GPA}{URL}{Email}{Contacto}
+
+
+%---------------------------------------------------------------------------------
+%	TECHNICAL SKILLS
+%---------------------------------------------------------------------------------
+\newpage
+
+\cvsection{Technical Skills}
+
+% Core Competencies
+\cvtechcategory{Core Competencies}{Áreas técnicas clave combinando experiencia práctica con sistemas en producción}
+\begin{adjustwidth}{0.8em}{2.5em}
+  \begin{tabularx}{0.9\textwidth}{X X}
+    % TODO: Ajusta estas competencias según tu perfil
+    % Formato: \cvkeytechskill{Icono}{Título}{Descripción detallada}
+    
+    \cvkeytechskill{\faBrain}{Competencia Técnica 1}{
+      Describe tu primera área de expertise con tecnologías específicas y aplicaciones prácticas. Enfócate en herramientas y frameworks que dominas.
+    }
+    \cvkeytechskill{\faCloud}{Competencia Técnica 2}{
+      Segunda área de competencia con descripción de tecnologías, plataformas y metodologías que manejas en producción.
+    }
+    \vspace{0.6cm}
+    
+    \cvkeytechskill{\faRocket}{Competencia Técnica 3}{
+      Tercera competencia clave describiendo tus capacidades y experiencia práctica con herramientas específicas.
+    }
+    \cvkeytechskill{\faLightbulb}{Competencia Técnica 4}{
+      Cuarta área de expertise enfocándote en habilidades que te diferencian y aportan valor.
+    }
+  \end{tabularx}
+\end{adjustwidth}
+
+\vspace{0.2em}
+
+% Technical Proficiency
+\cvtechcategory{Technical Proficiency}{Tecnologías y herramientas con experiencia comprobada en producción}
+\begin{adjustwidth}{2.5em}{0em}
+  \begin{tabular}{p{4.5cm} p{5cm} p{7cm}}
+
+    % TODO: Personaliza estas categorías y tecnologías según tu stack técnico
+    \multicolumn{3}{l}{\textbf{Categoría 1 (ej. AI \& ML Stack)}} \\[0.15cm]
+
+    Subcategoría 1 & 
+    \begin{tikzpicture}[baseline]
+      \fill[lightgray, rounded corners=2pt] (0,0) rectangle (5,0.25);
+      \fill[primary, rounded corners=2pt] (0,0) rectangle (0.85*5,0.25);
+    \end{tikzpicture} & 
+    \textit{\small Tecnología 1, Tecnología 2, Tecnología 3} \\[0.3cm]
+
+    Subcategoría 2 & 
+    \begin{tikzpicture}[baseline]
+      \fill[lightgray, rounded corners=2pt] (0,0) rectangle (5,0.25);
+      \fill[primary, rounded corners=2pt] (0,0) rectangle (0.80*5,0.25);
+    \end{tikzpicture} & 
+    \textit{\small Herramienta 1, Herramienta 2} \\[0.7cm]
+
+    \multicolumn{3}{l}{\textbf{Categoría 2}} \\[0.15cm]
+
+    Subcategoría 3 & 
+    \begin{tikzpicture}[baseline]
+      \fill[lightgray, rounded corners=2pt] (0,0) rectangle (5,0.25);
+      \fill[primary, rounded corners=2pt] (0,0) rectangle (0.75*5,0.25);
+    \end{tikzpicture} & 
+    \textit{\small Más tecnologías} \\[0.3cm]
+
+    Subcategoría 4 & 
+    \begin{tikzpicture}[baseline]
+      \fill[lightgray, rounded corners=2pt] (0,0) rectangle (5,0.25);
+      \fill[primary, rounded corners=2pt] (0,0) rectangle (0.90*5,0.25);
+    \end{tikzpicture} & 
+    \textit{\small Herramientas adicionales}
+
+  \end{tabular}
+\end{adjustwidth}
+
+
+%---------------------------------------------------------------------------------
+%	KEY PROJECTS (OPCIONAL)
+%---------------------------------------------------------------------------------
+
+% \cvsection{Key Projects}
+
+% TODO: Si quieres incluir proyectos destacados, descomenta esta sección
+% \cvproject{Nombre del Proyecto}{Año}{Tu Rol}
+% {\cvtag{Tech1} \cvtag{Tech2} \cvtag{Tech3}}
+% {
+%   Descripción del proyecto, su impacto y los resultados obtenidos. Enfócate en el problema resuelto y las tecnologías aplicadas.
+% }
+
+
+%---------------------------------------------------------------------------------
+%	ADDITIONAL TRAINING
+%---------------------------------------------------------------------------------
+
+\vspace{-1em}
+
+\cvsection{Additional Training}
+
+% TODO: Agrega tus certificaciones y cursos relevantes
+% Formato: \cvtraining{Nombre}{Fecha}{Institución}{Tipo}{Descripción}{URL}{ID}
+% Puedes comentar la descripción si prefieres mantenerlo más compacto
+
+\cvtraining{Nombre de la Certificación o Curso}{Mes Año}
+{Institución o Plataforma}{Tipo (Certificate/Course/Program)}
+{%Breve descripción del contenido o enfoque del curso (opcional).
+\vspace{-0.8em}
+}
+{URL del certificado}
+{ID del certificado}
+
+% Duplica para cada certificación adicional
+% Ordena de más reciente a más antiguo
+% Incluye solo las más relevantes para tu perfil profesional
+
+
+%---------------------------------------------------------------------------------
+%	DISTINCTIONS & AWARDS
+%---------------------------------------------------------------------------------
+
+\cvsection{Distinctions \& Awards}
+
+% TODO: Agrega reconocimientos profesionales o académicos relevantes
+% Formato: \cvaward{Nombre del Premio}{Organización}{Fecha}{Descripción}
+
+\cvaward{Nombre del Reconocimiento}{Organización que lo otorga}{Mes Año}{
+  Breve descripción del logro y por qué fue otorgado este reconocimiento.
+}
+
+% Duplica para premios adicionales
+
+
+%---------------------------------------------------------------------------------
+%	AREAS OF INTEREST (OPCIONAL)
+%---------------------------------------------------------------------------------
+
+\cvsection{Areas of Interest}
+
+\begin{adjustwidth}{2.5em}{2.5em}
+  % TODO: Describe tus áreas de interés profesional o de investigación
+  % Formato: \cvresearchinterest{Título del Área}{Descripción}
+  
+  \cvresearchinterest{Área de Interés 1}{
+    Descripción de tu interés en esta área y por qué es relevante para tu desarrollo profesional.
+  }
+  
+  \cvresearchinterest{Área de Interés 2}{
+    Segunda área de interés con explicación de tu enfoque o perspectiva.
+  }
+
+  \cvresearchinterest{Área de Interés 3}{
+    Tercera área de interés y cómo se relaciona con tus objetivos profesionales.
+  }
+  
+\end{adjustwidth}
+
+%---------------------------------------------------------------------------------
+%	LANGUAGES
+%---------------------------------------------------------------------------------
+
+\cvsection{Languages}
+
+\begin{adjustwidth}{2.5em}{0em}
+\begin{tabularx}{\textwidth}{X X X}
+  % TODO: Lista tus idiomas y nivel de competencia
+  \textbf{Idioma 1} & Nivel (Native/Advanced/Intermediate/Basic) & \\
+  \textbf{Idioma 2} & Nivel & \\
+  % Agrega más idiomas según sea necesario
+\end{tabularx}
+\end{adjustwidth}
+
+\end{document}
