@@ -19,7 +19,7 @@ const PERSON_SCHEMA = {
   '@type': 'Person',
   name: 'Juan Lara',
   url: SITE_URL,
-  jobTitle: 'AI Engineer',
+  jobTitle: 'Applied AI Engineer',
   affiliation: {
     '@type': 'Organization',
     name: 'Davivienda',
@@ -243,11 +243,12 @@ export const SEO = ({
  * Default SEO configuration for the entire site.
  */
 export const defaultSEO = {
-  title: 'Juan Lara · AI Engineer',
+  title: 'Juan Lara · Applied AI Engineer',
   description:
-    "AI Engineer building production AI systems at enterprise scale. Knowledge systems for AI agents in banking, RAG and GraphRAG platforms, agentic architectures. Currently leading the knowledge-base cell of Davivienda's AI-First strategy.",
+    "Applied AI Engineer. I build governed agentic systems, connected to the platforms, knowledge and data a business runs on.",
   keywords: [
     'Juan Lara',
+    'Applied AI Engineer',
     'AI Engineer',
     'Production AI',
     'RAG',

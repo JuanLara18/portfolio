@@ -19,7 +19,7 @@ const { spawn } = require('child_process');
 
 const ROOT = __dirname;
 const OUT = path.join(ROOT, 'build');
-const DEFAULT_DOCS = ['cv', 'juan-lara-cv-ESP'];
+const DEFAULT_DOCS = ['cv-applied-ai', 'juan-lara-cv-ESP'];
 const MAX_PASSES = 4;
 
 const MIKTEX = path.join(os.homedir(), 'AppData/Local/Programs/MiKTeX/miktex/bin/x64/xelatex.exe');
@@ -40,6 +40,9 @@ function xelatex(tex) {
 async function build(doc) {
   const tex = `${doc.replace(/\.tex$/, '')}.tex`;
   if (!fs.existsSync(path.join(ROOT, tex))) throw new Error(`${tex}: no such document`);
+  if (read(path.join(ROOT, tex)).includes('Util/header') && !fs.existsSync(path.join(ROOT, 'Util/Fonts/Fontin-Regular.otf'))) {
+    throw new Error(`${tex}: Fontin is missing from cv/Util/Fonts/. See "On a new machine" in cv/README.md.`);
+  }
   const base = path.join(OUT, path.basename(tex, '.tex'));
 
   for (let pass = 1; pass <= MAX_PASSES; pass++) {
@@ -56,11 +59,6 @@ async function build(doc) {
 
 async function main() {
   const docs = process.argv.slice(2);
-  if (!fs.existsSync(path.join(ROOT, 'Util/Fonts/Fontin-Regular.otf'))) {
-    console.error('Fontin is missing from cv/Util/Fonts/. See "On a new machine" in cv/README.md.');
-    process.exitCode = 1;
-    return;
-  }
   fs.mkdirSync(OUT, { recursive: true });
   const results = await Promise.allSettled((docs.length ? docs : DEFAULT_DOCS).map(build));
   for (const r of results.filter((x) => x.status === 'rejected')) {

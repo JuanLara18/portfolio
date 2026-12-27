@@ -8,7 +8,7 @@ Canonical source of truth for the verbal layer of the personal brand. Every exte
 
 ## 1. Positioning
 
-**Identity.** AI Engineer who takes state-of-the-art AI from research to production at enterprise scale. The title is deliberately unmodified: seniority is shown through scope (leading the knowledge-base cell of a bank's AI-First strategy), not claimed through adjectives.
+**Identity.** Applied AI Engineer who builds governed agentic systems: agents connected to enterprise platforms, with controlled access to knowledge, data and tools. Say "agentic systems" for the work as a whole; "taking an agent to production" is one milestone, not the specialty. The title is the one the market hires for (reviewed December 2026). Seniority is shown through scope, not claimed through adjectives.
 
 **Hierarchy of what the brand projects.** A 70 / 25 / 5 split, in this order:
 
@@ -40,7 +40,7 @@ Canonical source of truth for the verbal layer of the personal brand. Every exte
 
 **Strap-line** — three-slot identity line, replaces all `Computer Scientist · Mathematician · AI Researcher` style strings:
 
-> AI Engineer · Production AI · Knowledge Systems
+> Applied AI Engineer · Agentic Systems · Knowledge Platforms
 
 **Usage rules.**
 
@@ -48,10 +48,28 @@ Canonical source of truth for the verbal layer of the personal brand. Every exte
 |---|---|
 | Home hero (large) | Primary tagline |
 | About hero | Strap-line above name, primary tagline below |
-| LinkedIn headline | `AI Engineer · Production AI at Davivienda · I take SOTA to production` (or current employer) |
+| LinkedIn headline | `Applied AI Engineer at Davivienda · Governed agentic systems for the enterprise` (or current employer) |
 | Email signature, slide footer | `Juan Lara — State-of-the-art AI, engineered for production.` |
 | Speaker tagline (1 line on a slide) | Primary tagline |
 | Talk-submission speaker bio | Sub-tagline + 100-word bio |
+
+---
+
+## 2b. One story, one job per surface
+
+**Fixed everywhere:** the role (Applied AI Engineer), employers, job titles, dates, figures, and what is in production. If one changes, change it in all of them.
+
+**Different on purpose:** the angle. A reader who goes from one to the next should learn something new, not read the same paragraph again.
+
+| Surface | Reader | What it says |
+|---|---|---|
+| Home | Anyone, five seconds | One line: what I do and where |
+| About | Someone curious about the person | Where I come from and the question I work on. Achievements stay in the job cards |
+| CV | Recruiter or hiring manager | The case: what I do, what sets me apart, results per job |
+| LinkedIn | Recruiter, peer | The problem I solve, what I am building, when to write to me |
+| GitHub | Engineer | What I build and what they can use or read |
+
+No time words such as "this year", "now" or "today": say what was done. No tool names in headlines or bios. Only figures a stranger understands, and none that expose how an employer operates.
 
 ---
 
@@ -64,53 +82,51 @@ Three lengths. Pick the one whose word budget matches the surface.
 For: Twitter/X bio, GitHub profile header line, talk speaker tagline, podcast intro.
 
 ```
-AI Engineer building production AI since 2022. Banking, retail logistics,
-healthcare AI, academic research. Currently at Davivienda. Previously:
-Falabella, GenomAI, Harvard.
+Applied AI Engineer. I build governed agentic systems at Davivienda, one of
+Colombia's largest banks. Previously: Falabella, GenomAI, Harvard.
 ```
 
 ### 3.2. Bio — medium (~75 words)
 
-For: LinkedIn About short form, conference speaker bio, podcast intro, guest-post author block.
+For: conference speaker bio, podcast intro, guest-post author block.
 
 ```
-AI Engineer building production AI at enterprise scale since 2022.
+I build governed agentic systems at Davivienda, one of Colombia's largest
+banks: agents connected to the platforms the business runs on, with controlled
+access to its knowledge, data and tools. My work covers what surrounds the
+model, from context and retrieval to identity, evaluation and observability.
 
-Currently leading the knowledge-base cell of Davivienda's AI-First strategy,
-building the semantic layer that grounds the bank's AI agents in verifiable,
-traceable business context. Previously: ML for logistics at Falabella, compliance-grade
-generative AI at GenomAI, research engineering at Harvard.
-
-My focus is what production demands that papers omit. Scale. Governance.
-Evaluation. The engineering decisions between a working prototype and a system
-you can run.
+I lead the knowledge engineering cell. Previously: logistics at Falabella,
+clinical decision support at GenomAI, business research at Harvard.
 ```
 
 ### 3.3. Bio — long (~165 words)
 
-For: Portfolio `/about` page, full LinkedIn About, full conference / panel bio.
+For: full conference / panel bio.
 
 ```
-AI Engineer building production AI at enterprise scale since 2022.
+I build governed agentic systems at Davivienda, one of Colombia's largest
+banks: agents connected to the platforms the business runs on, with controlled
+access to its knowledge, data and tools. My work covers what surrounds the
+model, from context and retrieval to identity, evaluation and observability.
 
-Currently I lead the knowledge-base cell of Davivienda's AI-First strategy,
-building the semantic layer that grounds the bank's AI agents in verifiable,
-traceable, and governed business context. Before that: ML for logistics at Falabella
-(a distribution center moving ~4.6M SKUs), compliance-grade generative AI in
-healthcare at GenomAI, and three years of research engineering at Harvard
-University.
+At Davivienda I lead the knowledge engineering cell. I built the governed
+platform that connects agents to the bank's knowledge and data, and a
+conversational BI platform that lets people query that data in plain language.
+I also took an agentic system for fraud claims to production, the first on the
+bank's shared agent framework.
 
-My focus is the knowledge layer that enterprise AI runs on. Ontologies and
-knowledge graphs. Semantic layers. Retrieval, from RAG to GraphRAG. The agent
-architectures built on top, and the governance that lets a regulated company
-run them.
+Before that I built forecasting and workforce planning models for a Falabella
+distribution center with about 4.6 million products, a clinical decision
+support system at GenomAI, and machine learning pipelines for business
+research at Harvard.
 
-Computer Science + Mathematics dual degree, 4.7/5.0. M.Sc. in Artificial
+Degrees in Mathematics and Computer Science, 4.7/5.0 each. M.Sc. in Artificial
 Intelligence in progress at Universidad de los Andes. Open to talks, technical
 engagements, and collaborations on production AI systems.
 ```
 
-> **Rendering note.** On the portfolio `/about` page, the bio is rendered with rich formatting: bold opener (`AI Engineer`), italic industries (`banking`, `retail logistics`, `healthcare AI`, `academic research`), and color-coded company names (Davivienda red, Falabella blue, GenomAI emerald, Harvard indigo). The plain-text version above is canonical for LinkedIn / Twitter / speaker submissions.
+> **Where it is used.** Conference and panel bios. `/about` and LinkedIn tell the same facts in their own words (section 2b).
 
 ---
 
@@ -198,7 +214,7 @@ Browser tab titles get truncated to ~30 characters at typical widths. Two compet
 
 - **One separator only.** Prefer `·` (middle dot) for editorial tone. Apple uses it across apple.com nav.
 - **Front-load the identity.** Brand name first, role second. The truncated form should still identify the page.
-- **Keep under 32 characters when possible.** SEO weight lives in the meta description, not the title. *"Juan Lara · AI Engineer"* (23 chars) beats *"Juan Lara | AI Engineer — Production AI at Enterprise Scale"* (60 chars, truncates to nonsense).
+- **Keep under 32 characters when possible.** SEO weight lives in the meta description, not the title. *"Juan Lara · Applied AI Engineer"* (31 chars) beats *"Juan Lara | AI Engineer — Production AI at Enterprise Scale"* (60 chars, truncates to nonsense).
 
 ### 6.6. Before / after table
 
@@ -207,8 +223,8 @@ Real strings from the current repo, with their replacement:
 | Surface | Before | After |
 |---|---|---|
 | Home hero strap (two-line) | "Bridging the gap from research to scalable production" | "Frontier AI." / "Engineered for production." |
-| Home hero body | "I transform complex mathematical models and AI research into robust, enterprise-grade applications. Specializing in autonomous agents, distributed systems, and driving measurable business impact through scalable ML engineering." | "RAG & GraphRAG. Agentic architectures. Knowledge systems. Built for regulated industries. Currently at Davivienda." |
-| Tab title | "Juan Lara \| AI Engineer — Research to Production" (66 chars, truncates ambiguously) | "Juan Lara · AI Engineer" (23 chars, single separator) |
+| Home hero body | "I transform complex mathematical models and AI research into robust, enterprise-grade applications. Specializing in autonomous agents, distributed systems, and driving measurable business impact through scalable ML engineering." | "I build governed agentic systems at Davivienda, one of Colombia's largest banks: agents connected to its platforms, knowledge and data." |
+| Tab title | "Juan Lara \| AI Engineer — Research to Production" (66 chars, truncates ambiguously) | "Juan Lara · Applied AI Engineer" (31 chars, single separator) |
 | Home hero chips | Autonomous Agents · Distributed Systems · Enterprise MLOps · Scalable Architecture | RAG & GraphRAG · Agentic Architectures · Knowledge Systems · LLM Ops |
 | Home pillar — Production AI Systems | (was "Applied Research" copy) "Translating SOTA mathematical models and papers into practical algorithms that solve complex problems." | "Production AI, shipped. RAG, agents, and knowledge applications in users' hands." |
 | Home pillar — Engineering Practice | (was "Scalable Engineering" copy) "Building robust data pipelines, optimizing inference latency, and deploying ML systems on the cloud." | "From notebook to running system. Architecture, evaluation, and ops at scale." |
@@ -217,13 +233,13 @@ Real strings from the current repo, with their replacement:
 | Home value-card item 1 ("Intelligent Systems") | "Automating complex enterprise workflows." | "Production RAG and agentic architectures inside regulated industries." |
 | Home value-card item 2 ("Scalable Architecture") | "Low-latency models deployed at scale." | "Platforms that survive production: evaluation, governance, scale." |
 | Home value-card item 3 ("Applied Research") | "Bridging theory and business solutions." | "Translating frontier ML research into systems that ship." |
-| About hero strap | "Computer Scientist · Mathematician · AI Researcher" | "AI Engineer · Production AI · Knowledge Systems" |
+| About hero strap | "Computer Scientist · Mathematician · AI Researcher" | "Applied AI Engineer · Agentic Systems · Knowledge Platforms" |
 | About bio (collapsed) | "AI Engineer with 3+ years building production AI systems across research, healthcare, banking, and enterprise domains. Focused on LLM systems, NLP, and taking ML from concept to deployment — with experience spanning Davivienda, Harvard University, GenomAI, and Falabella." | Use Bio 100. |
 | About bio (expanded) | "Specializing in LLM fine-tuning, RAG architectures, NLP pipelines, and production ML systems on cloud infrastructure. Currently pursuing an M.S. in Artificial Intelligence at Universidad de los Andes, combining a dual foundation in Computer Science and Mathematics (4.7/5.0) with a drive to push AI research into real-world applications." | Use Bio 200 (last 2 paragraphs as the expanded section). |
 | Footer connect blurb | "Open to research collaborations, technical challenges, and building enterprise-grade AI systems." | "Open to talks, technical engagements, and collaborations on production AI systems." |
-| Mobile menu bio line | "Computer Scientist & Mathematician" | "AI Engineer · Production AI" |
+| Mobile menu bio line | "Computer Scientist & Mathematician" | "Applied AI Engineer · Production AI" |
 | Projects page subtitle | "Production systems, research tools, and open-source contributions." | (keep — already on-brand) |
-| SEO description | "Research-minded AI Engineer specializing in LLM systems, NLP, and taking ML from concept to production. CS + Mathematics foundation, experience spanning Harvard research to enterprise-scale AI." | "AI Engineer building production AI systems at enterprise scale. Knowledge systems for AI agents in banking, RAG and GraphRAG platforms, agentic architectures. Currently leading the knowledge-base cell of Davivienda's AI-First strategy." |
+| SEO description | "Research-minded AI Engineer specializing in LLM systems, NLP, and taking ML from concept to production. CS + Mathematics foundation, experience spanning Harvard research to enterprise-scale AI." | "Applied AI Engineer. I build governed agentic systems, connected to the platforms, knowledge and data a business runs on." |
 | RSS description | "Technical writing on machine learning, AI agents, NLP, and data engineering — research notes, field notes, and curiosities." | "Engineering notes on production AI — RAG systems, agentic architectures, LLM ops, and the patterns that survive contact with production." |
 
 ---

@@ -104,7 +104,7 @@ function staticPages(categories) {
     {
       path: 'about',
       title: 'About · Juan Lara',
-      description: "AI Engineer building production AI systems at enterprise scale. Knowledge systems for AI agents in banking, RAG and GraphRAG platforms, agentic architectures. Currently leading the knowledge-base cell of Davivienda's AI-First strategy.",
+      description: "Applied AI Engineer. I build governed agentic systems, connected to the platforms, knowledge and data a business runs on.",
     },
     {
       path: 'projects',
