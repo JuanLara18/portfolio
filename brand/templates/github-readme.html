@@ -20,12 +20,6 @@
 <div class="card" id="card"></div>
 <script src="_brand.js"></script>
 <script>
-  // Day mode swaps the colour variables and the lockup; night is the _brand.js default.
-  if (Q.get('mode') === 'day') {
-    const root = document.documentElement.style;
-    Object.entries(BRAND.color.day).forEach(([k, v]) => root.setProperty('--' + k, v));
-    window.LOCKUP = window.LOCKUP_DAY;
-  }
   document.getElementById('card').innerHTML =
     `${lockupImg('lock')}<h1>${tagline()}</h1><div class="label">${esc(BRAND.verbal.strap)}</div>`;
 </script>

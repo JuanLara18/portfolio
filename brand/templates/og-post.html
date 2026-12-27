@@ -20,7 +20,7 @@
 <script src="_brand.js"></script>
 <script>
   const title = Q.get('title') || '';
-  const tone = { primary: BRAND.color.night.primary, harmonic: BRAND.color.night.harmonic, muted: BRAND.color.night.muted }[Q.get('tone') || 'primary'];
+  const tone = { primary: 'var(--primary)', harmonic: 'var(--harmonic)', muted: 'var(--muted)' }[Q.get('tone') || 'primary'];
   document.documentElement.style.setProperty('--tone', tone);
   const end = /[.!?]$/.test(title) ? '' : '<span class="dot">.</span>';
   document.getElementById('card').innerHTML =

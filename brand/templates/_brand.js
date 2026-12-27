@@ -7,7 +7,10 @@
     document.body.innerHTML = '<p style="font:16px sans-serif;padding:24px">Render this template with <code>npm run brand:render</code>.</p>';
     return;
   }
-  const n = T.color.night;
+  // Night is the default; ?mode=day switches palette and lockup.
+  const day = new URLSearchParams(location.search).get('mode') === 'day';
+  const n = day ? T.color.day : T.color.night;
+  if (day) window.LOCKUP = window.LOCKUP_DAY;
   const root = document.documentElement.style;
   Object.entries(n).forEach(([k, v]) => root.setProperty('--' + k, v));
   ['serif', 'sans', 'mono'].forEach((f) => root.setProperty('--' + f, `"${T.font[f].family}", ${T.font[f].fallback}`));
