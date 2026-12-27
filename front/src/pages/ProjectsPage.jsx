@@ -92,6 +92,7 @@ const projects = [
     github: "https://github.com/JuanLara18/TextInsight",
     demo: "https://textinsight-ipsos.streamlit.app/",
     category: "ml",
+    paused: true
   },
   {
     id: 4,
@@ -100,7 +101,8 @@ const projects = [
     image: "bank-agent-llm.png",
     tags: ["personal-finance", "ollama", "pdf", "streamlit", "local-first", "python"],
     github: "https://github.com/JuanLara18/bank-agent-llm",
-    category: "ml"
+    category: "ml",
+    paused: true
   },
   {
     id: 5,
@@ -219,7 +221,7 @@ const projects = [
     image: "pixel-valentine.png",
     tags: ["game", "phaser3", "pixel-art", "typescript", "platformer"],
     github: "https://github.com/JuanLara18/pixel-valentine",
-    demo: "https://juanlara18.github.io/San-Valentine/",
+    demo: "https://juanlara18.github.io/pixel-valentine/",
     category: "games"
   },
   {
@@ -267,9 +269,14 @@ const projects = [
   }
 ];
 
+// Shown in gray and without links: `paused` marks a project whose repository is
+// private while it is being reworked; "upcoming" ones have nothing to open yet.
+const isInactive = (project) => Boolean(project.paused) || project.category === 'upcoming';
+
 // Editorial project entry — magazine flow, no card chrome, hairline divider only.
 const ProjectCard = ({ project }) => {
   const categoryObj = categories.find(c => c.id === project.category);
+  const inactive = isInactive(project);
   const CategoryIcon = categoryObj && typeof categoryObj.icon === 'function' ? categoryObj.icon : Layers;
 
   return (
@@ -283,7 +290,7 @@ const ProjectCard = ({ project }) => {
           <OptimizedImage
             src={`/images/project-previews/${project.image}`}
             alt={project.name}
-            className="w-full h-full object-cover"
+            className={`w-full h-full object-cover ${inactive ? 'grayscale opacity-50' : ''}`}
           />
         ) : (
           <div className="w-full h-full flex items-center justify-center">
@@ -302,15 +309,16 @@ const ProjectCard = ({ project }) => {
             <span className="text-cyan-700 dark:text-brand-accent">· Featured</span>
           )}
           {project.category === 'upcoming' && (
-            <span className="text-cyan-700 dark:text-brand-accent">· Coming soon</span>
+            <span>· Coming soon</span>
           )}
+          {project.paused && <span>· In progress</span>}
         </p>
 
-        <h3 className="type-section text-2xl md:text-[1.7rem] leading-tight mb-3 text-gray-900 dark:text-brand-fg group-hover:text-cyan-700 dark:group-hover:text-brand-accent transition-colors">
+        <h3 className={`type-section text-2xl md:text-[1.7rem] leading-tight mb-3 transition-colors ${inactive ? 'text-gray-500 dark:text-brand-fg-muted' : 'text-gray-900 dark:text-brand-fg group-hover:text-cyan-700 dark:group-hover:text-brand-accent'}`}>
           {project.name.split(':')[0]}
         </h3>
 
-        <p className="font-sans text-sm text-gray-600 dark:text-brand-fg-muted leading-relaxed mb-5">
+        <p className={`font-sans text-sm leading-relaxed mb-5 dark:text-brand-fg-muted ${inactive ? 'text-gray-500' : 'text-gray-600'}`}>
           {project.description}
         </p>
 
@@ -334,7 +342,7 @@ const ProjectCard = ({ project }) => {
 
         {/* Actions — inline cyan text links */}
         <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-[11px] tracking-[0.12em] uppercase">
-          {project.github ? (
+          {project.github && !inactive ? (
             <a
               href={project.github}
               target="_blank"
@@ -347,7 +355,7 @@ const ProjectCard = ({ project }) => {
             </a>
           ) : null}
 
-          {project.demo ? (
+          {project.demo && !inactive ? (
             <a
               href={project.demo}
               target="_blank"
@@ -686,6 +694,7 @@ export default function ProjectsPage() {
                     >
                       {paginatedProjects.map(project => {
                         const categoryName = categories.find(c => c.id === project.category)?.name || project.category;
+                        const inactive = isInactive(project);
                         return (
                           <article key={project.id} className="group flex gap-5 sm:gap-8 py-6 sm:py-8">
                             {/* Thumbnail */}
@@ -694,14 +703,14 @@ export default function ProjectsPage() {
                                 <OptimizedImage
                                   src={`/images/project-previews/${project.image}`}
                                   alt={project.name}
-                                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                                  className={`w-full h-full object-cover ${inactive ? 'grayscale opacity-50' : 'transition-transform duration-500 group-hover:scale-[1.03]'}`}
                                 />
                               </div>
                             )}
 
                             {/* Content */}
                             <div className="flex-1 min-w-0">
-                              <p className="font-mono text-[10px] tracking-[0.18em] uppercase text-cyan-700 dark:text-brand-accent mb-2">
+                              <p className={`font-mono text-[10px] tracking-[0.18em] uppercase mb-2 ${inactive ? 'text-gray-500 dark:text-brand-fg-muted' : 'text-cyan-700 dark:text-brand-accent'}`}>
                                 {categoryName}
                                 {project.featured && (
                                   <>
@@ -709,8 +718,14 @@ export default function ProjectsPage() {
                                     Featured
                                   </>
                                 )}
+                                {project.paused && (
+                                  <>
+                                    <span className="opacity-50 mx-1.5">·</span>
+                                    In progress
+                                  </>
+                                )}
                               </p>
-                              <h3 className="type-section text-xl sm:text-2xl leading-snug text-gray-900 dark:text-brand-fg group-hover:text-cyan-700 dark:group-hover:text-brand-accent transition-colors mb-2">
+                              <h3 className={`type-section text-xl sm:text-2xl leading-snug transition-colors mb-2 ${inactive ? 'text-gray-500 dark:text-brand-fg-muted' : 'text-gray-900 dark:text-brand-fg group-hover:text-cyan-700 dark:group-hover:text-brand-accent'}`}>
                                 {project.name}
                               </h3>
                               {project.description && (
@@ -723,7 +738,7 @@ export default function ProjectsPage() {
                                   {project.tags.slice(0, 5).join(' · ')}
                                 </p>
                               )}
-                              {(project.github || project.demo) && (
+                              {!inactive && (project.github || project.demo) && (
                                 <div className="flex gap-5 mt-2">
                                   {project.github && (
                                     <a
@@ -752,7 +767,7 @@ export default function ProjectsPage() {
                             </div>
 
                             {/* Arrow on the right */}
-                            <div className="hidden md:flex items-center text-cyan-700/40 dark:text-brand-accent/40 group-hover:text-cyan-700 dark:group-hover:text-brand-accent flex-shrink-0 transition-colors">
+                            <div className={`hidden md:flex items-center flex-shrink-0 transition-colors ${inactive ? 'invisible' : 'text-cyan-700/40 dark:text-brand-accent/40 group-hover:text-cyan-700 dark:group-hover:text-brand-accent'}`}>
                               <ArrowRight size={16} />
                             </div>
                           </article>
