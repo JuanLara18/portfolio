@@ -143,6 +143,7 @@ async function main() {
     ['og-default', 'og-default.png', T.formats.og, {}],
     ['og-post', 'og-post-example.png', T.formats.og, { cat: 'Field notes', min: 53, tone: 'primary', title: 'Apache Ossie: Ontologies, Semantic Models, and Data Contracts as One Open Stack' }],
     ['linkedin-banner', 'linkedin-banner.png', T.formats.linkedinBanner, {}],
+    ['linkedin-banner', 'linkedin-banner-day.png', T.formats.linkedinBanner, { mode: 'day' }],
     ['github-social', 'github-social.png', T.formats.githubSocial, {}],
   ];
   for (const [tpl, name, size, q] of social) { const f = out('social', name); await r.template(tpl, f, size, q); log(f); }
