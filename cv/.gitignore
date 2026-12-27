@@ -1,0 +1,8 @@
+build/
+
+# Not ours to redistribute, see README
+Util/Fonts/
+
+# Superseded versions, kept in private storage
+Old Versions/
+Util/Old/

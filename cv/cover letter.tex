@@ -1,0 +1,120 @@
+% =============================================================================
+% COVER LETTER - JUAN LARA (REVISED)
+% =============================================================================
+\documentclass[a4paper,10pt]{article}
+
+\input{Util/header}
+\input{Util/fuctions}
+
+% Additional packages (only what's necessary for the letter's layout)
+\usepackage{tikz}
+\usepackage{mdframed}
+\usepackage{soul}
+
+\begin{document}
+
+%---------------------------------------------------------------------------------
+%	HEADER
+%---------------------------------------------------------------------------------
+\thispagestyle{empty}
+
+% Top color bar
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[primary] (current page.north west) rectangle ([yshift=-1cm]current page.north east);
+\end{tikzpicture}
+
+\vspace{0.1cm}
+
+% Name and title
+\begin{minipage}{0.7\textwidth}
+  \begin{flushleft}
+    {\fontsize{24}{28}\selectfont\textcolor{primary}{\textbf{Juan Lara}}}\\[0.2cm]
+    {\fontsize{14}{16}\selectfont\textcolor{secondary}{Computer Scientist \& Applied Mathematician}}
+  \end{flushleft}
+\end{minipage}
+\begin{minipage}{0.3\textwidth}
+  \begin{flushright}
+    \begin{tikzpicture}
+      \fill[accent, opacity=0.8] (0,0) circle (1cm);
+      \node at (0,0) {\textcolor{white}{\Large\textbf{JL}}};
+    \end{tikzpicture}
+  \end{flushright}
+\end{minipage}
+
+% Contact information with icons
+\vspace{0.1cm}
+\begin{center}
+\begin{tabular}{cccccc}
+  \textcolor{secondary}{\faEnvelope} & \textcolor{secondary}{\faPhone} & \textcolor{secondary}{\faMapMarker} & \textcolor{secondary}{\faLinkedin} & \textcolor{secondary}{\faGithub} & \textcolor{secondary}{\faGlobe} \\
+  \href{mailto:larajuand@outlook.com}{larajuand@outlook.com} & +57 315 512 8464 & Bogotá, Colombia & \href{https://linkedin.com/in/julara/?locale=en_US}{julara} & \href{https://github.com/JuanLara18}{JuanLara18} & \href{https://juanlara18.github.io/Portafolio}{Portfolio} \\
+\end{tabular}
+\end{center}
+
+\vspace{0.2cm}
+
+%---------------------------------------------------------------------------------
+%	RECIPIENT INFORMATION
+%---------------------------------------------------------------------------------
+\begin{flushleft}
+\textbf{(Hiring Manager's Name)} \\
+\textbf{(Company Name)} \\
+(Street Address) \\
+(City, State ZIP)
+
+\vspace{0.3cm}
+
+\textbf{Dear (Mr./Ms./Dr. Last Name or Hiring Manager),}
+\end{flushleft}
+
+%---------------------------------------------------------------------------------
+%	INTRODUCTION
+%---------------------------------------------------------------------------------
+\coversection{INTRODUCTION}
+
+I am writing to apply for the \highlighttext{(Position Title)} position at \highlighttext{(Company Name)}. 
+As a Computer Scientist and Mathematician with a strong focus on Machine Learning and AI, I bring hands-on experience designing end-to-end ML solutions and data pipelines. 
+Currently collaborating at Harvard Business School on applied ML research, I have developed rigorous computational strategies that bridge theoretical insights with real-world impact.
+
+%---------------------------------------------------------------------------------
+%	CORE QUALIFICATIONS
+%---------------------------------------------------------------------------------
+\coversection{CORE QUALIFICATIONS}
+
+\begin{mdframed}[linecolor=primary, linewidth=1pt, backgroundcolor=lightgray, innertopmargin=10pt, innerbottommargin=10pt, innerrightmargin=10pt, innerleftmargin=10pt, roundcorner=5pt]
+\begin{itemize}[leftmargin=*]
+    \item \textbf{\textcolor{primary}{ML Model Implementation:}} Led projects that reduced manual processes by \highlighttext{85\%} through custom classification and clustering solutions, optimizing large-scale field operations.
+    
+    \item \textbf{\textcolor{primary}{AI \& NLP Solutions:}} Built Python-based libraries leveraging transformer models for multilingual survey analysis, achieving a \highlighttext{60\%} gain in efficiency and deeper insight extraction.
+    
+    \item \textbf{\textcolor{primary}{Application Development:}} Deployed interactive platforms (R Shiny, Streamlit) integrating real-time analytics and secure authentication, enabling better data-driven decisions and user engagement.
+\end{itemize}
+\end{mdframed}
+
+%---------------------------------------------------------------------------------
+%	WHY (COMPANY NAME)
+%---------------------------------------------------------------------------------
+\coversection{WHY (COMPANY NAME)}
+
+\highlighttext{(Company Name)}’s commitment to \highlighttext{(specific focus)} resonates with my passion for advancing AI-driven solutions. 
+I thrive in environments that encourage innovation and cross-disciplinary collaboration, and I see a clear alignment between my research-driven mindset and your mission to build cutting-edge technologies. 
+From scaling ML models in production to refining NLP workflows, I am prepared to deliver immediate value to \highlighttext{(team/department)}.
+
+%---------------------------------------------------------------------------------
+%	CLOSING
+%---------------------------------------------------------------------------------
+\vspace{0.3cm}
+I look forward to discussing how my experiences can contribute to \highlighttext{(Company Name)}’s success. Thank you for your time and consideration.
+
+\vspace{0.5cm}
+\textcolor{primary}{Sincerely,}
+
+\vspace{1cm}
+\textbf{Juan Lara}
+
+\vspace{1cm}
+% Bottom decorative element
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[primary, opacity=0.8] (current page.south west) rectangle ([yshift=0.5cm]current page.south east);
+\end{tikzpicture}
+
+\end{document}

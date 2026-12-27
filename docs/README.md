@@ -13,5 +13,6 @@ Reference material that lives next to the code it describes:
 
 - [`brand/README.md`](../brand/README.md): the brand system. Tokens, logo masters, templates for every channel (site, LinkedIn, GitHub), exports, and the brand book.
 
+- [`cv/README.md`](../cv/README.md): the CV in LaTeX, and how to build it.
 - [`front/scripts/README.md`](../front/scripts/README.md): every script in the content pipeline, flags, and the R2 setup.
 - [`front/scripts/pdf/README.md`](../front/scripts/pdf/README.md): the print PDF builder, its layouts, and the LaTeX decisions behind them.
