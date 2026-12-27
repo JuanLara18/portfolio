@@ -41,10 +41,11 @@ export default function LandingPage() {
   return (
     <>
       <SEO
-        title="Juan Lara · AI Engineer"
-        description="AI Engineer building production AI systems at enterprise scale. Knowledge systems for AI agents in banking, RAG and GraphRAG platforms, agentic architectures. Currently leading the knowledge-base cell of Davivienda's AI-First strategy."
+        title="Juan Lara · Applied AI Engineer"
+        description="Applied AI Engineer. I build governed agentic systems, connected to the platforms, knowledge and data a business runs on."
         keywords={[
           'Juan Lara',
+          'Applied AI Engineer',
           'AI Engineer',
           'Production AI',
           'RAG',
@@ -83,7 +84,7 @@ export default function LandingPage() {
           >
             <motion.div variants={fadeInUp} className="mb-6 lg:mb-8">
               <p className="font-mono text-[11px] sm:text-xs tracking-[0.18em] uppercase text-gray-500 dark:text-brand-fg-muted">
-                <span className="text-cyan-700 dark:text-brand-accent">{ROLE}</span> · Production AI
+                <span className="text-cyan-700 dark:text-brand-accent">{ROLE}</span> · Agentic Systems
               </p>
             </motion.div>
 

@@ -4,28 +4,29 @@ import { Helmet } from 'react-helmet-async';
 import { SEO } from '../components/common/SEO';
 import { variants as motionVariants, defaultViewportSettings, earlyViewportSettings } from '../utils';
 import { Link } from 'react-router-dom';
-import { 
-  ExternalLink, 
-  GraduationCap, 
-  Briefcase, 
-  Award, 
-  Code, 
-  Database, 
-  BookOpen, 
-  Server, 
-  BrainCircuit, 
-  LineChart, 
-  Globe, 
-  Mail, 
-  Phone,
-  MapPin,
-  Github,
-  BarChart,
-  Terminal,
+import {
+  ExternalLink,
+  Award,
+  Database,
+  BrainCircuit,
   Cloud,
   Layers,
-  Box,
-  Cpu
+  Library,
+  Bot,
+  Blocks,
+  FlaskConical,
+  Waypoints,
+  TextSearch,
+  Puzzle,
+  Workflow,
+  KeyRound,
+  Activity,
+  SlidersHorizontal,
+  DraftingCompass,
+  ShieldCheck,
+  Repeat,
+  Sigma,
+  SquareFunction
 } from 'lucide-react';
 import { HoverMotion } from '../components/layout';
 import { OptimizedImage } from '../components/ui';
@@ -151,7 +152,7 @@ const ExperienceCard = ({
                 transition={{ duration: 0.3, ease: 'easeInOut' }}
                 className="overflow-hidden"
               >
-                <h4 className="font-mono text-[11px] uppercase tracking-[0.18em] text-cyan-700 dark:text-brand-accent font-semibold mb-2">Key Responsibilities</h4>
+                <h4 className="font-mono text-[11px] uppercase tracking-[0.18em] text-cyan-700 dark:text-brand-accent font-semibold mb-2">What I built</h4>
                 <ul className="list-disc list-outside ml-5 space-y-1.5 text-sm sm:text-[15px] text-gray-600 dark:text-brand-fg-muted mb-2 max-w-2xl">
                   {responsibilities.map((item, index) => (
                     <li key={index} className="leading-relaxed pl-1">{item}</li>
@@ -164,7 +165,7 @@ const ExperienceCard = ({
             onClick={toggle}
             className="text-sm text-cyan-700 dark:text-brand-accent hover:text-cyan-800 dark:hover:text-brand-accent-soft transition-colors duration-200 font-medium cursor-pointer"
           >
-            {expanded ? 'Show less \u2191' : 'Key responsibilities \u2193'}
+            {expanded ? 'Show less \u2191' : 'What I built \u2193'}
           </button>
         </div>
       )}
@@ -221,9 +222,9 @@ const EducationCard = ({
 
       {(focus || gpa) && (
         <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-gray-600 dark:text-brand-fg/70 mb-3">
-          {focus && <span>Focus <span className="opacity-60">·</span> {focus}</span>}
-          {focus && gpa && <span className="mx-3 opacity-40">|</span>}
-          {gpa && <span>GPA <span className="opacity-60">·</span> {gpa}</span>}
+          {focus && <span className="whitespace-nowrap">{focus}</span>}
+          {focus && gpa && <span className="mx-2 opacity-40">|</span>}
+          {gpa && <span className="whitespace-nowrap">GPA {gpa}</span>}
         </p>
       )}
 
@@ -315,18 +316,18 @@ export default function AboutPage() {
 // Experience data
 const experiences = [
   {
-    role: "Knowledge Data Engineer | AI First",
+    role: "Knowledge Data Engineer",
     company: "Davivienda",
     period: "April 2026 - Present",
-    location: "Bogotá, Colombia",
+    location: "Bogotá, Colombia (Hybrid)",
     description:
-      "Leading the knowledge-base cell of Davivienda's AI-First strategy: the semantic layer that grounds the bank's AI agents in verifiable, traceable, and governed business context.",
+      "Banking. I lead the knowledge engineering cell in the bank-wide AI platform team.",
     responsibilities: [
-      "Designing the bank's knowledge architecture: an enterprise ontology built as a shared core plus domain modules, and the pipeline that turns it into a knowledge graph agents can query.",
-      "Building a self-service knowledge platform: teams publish governed sources by configuration and expose them to agents as MCP tools, versioned and auditable from ingestion to agent consumption.",
-      "Coordinating engineering, governance, and security teams as internal AI products move from architecture review to production on the Gemini Enterprise Agent Platform, and training them on graph and agent practices."
+      "Built the governed platform that connects agents to the bank's knowledge and data, with traceable sources and access limited to what each user may see. Raised the share of evaluation questions with the right source in the top five results from 86% to 95%.",
+      "Built a conversational BI platform that lets people query the bank's data in plain language, and expanded the semantic layer behind it from 1 to 12 business domains.",
+      "Took an agentic system for fraud claims to production, the first on the bank's shared agent framework, integrated with its private network, AI gateway, identity and monitoring."
     ],
-    skills: ["Knowledge Architecture", "Ontologies & Knowledge Graphs", "Semantic Layer", "Agent Platforms", "AI Governance", "Solution Architecture"],
+    skills: ["Agentic Systems", "Context Engineering", "Evaluation", "Knowledge Graphs", "Semantic Layer", "GCP"],
     logo: "davivienda-logo.png"
   },
   {
@@ -335,14 +336,13 @@ const experiences = [
     period: "November 2025 - March 2026",
     location: "Bogotá, Colombia (Hybrid)",
     description:
-      "Designed and deployed end-to-end ML solutions for logistics optimization at a large-scale distribution center (~4.6M SKUs), improving on-time delivery, order lead time, and throughput.",
+      "Retail. Machine learning for the logistics of a distribution center with about 4.6 million products.",
     responsibilities: [
-      "Built predictive models for demand forecasting and pre-pack allocation, reducing lead times and supporting data-driven fulfillment decisions across the distribution network.",
-      "Developed a workforce planning optimization model integrated with a multi-agent reinforcement learning environment to automate optimal staffing levels, timing, and resource allocation across distribution-center areas.",
-      "Engineered an intelligent document-processing pipeline using OCR with automated ingestion into BigQuery, streamlining custody-transfer workflows and cutting manual handling overhead.",
-      "Deployed real-time anomaly detection systems on Google Cloud Platform that surface operational risks through automated monitoring and reporting for logistics stakeholders."
+      "Built demand forecasting and pre-pack allocation models that reduced lead times across the distribution network.",
+      "Developed a workforce planning model, integrated with a multi-agent reinforcement learning environment, that recommends how many people each area needs and when.",
+      "Automated the capture of custody-transfer documents with OCR, and deployed real-time anomaly detection that alerts logistics teams to operational risks."
     ],
-    skills: ["Python", "Google Cloud Platform", "BigQuery", "Demand Forecasting", "MARL", "Anomaly Detection", "Document Intelligence"],
+    skills: ["Demand Forecasting", "Reinforcement Learning", "Optimization", "Anomaly Detection", "Document AI", "GCP"],
     logo: "falabella-logo.png"
   },
   {
@@ -351,43 +351,43 @@ const experiences = [
     period: "June 2025 - December 2025",
     location: "Danville, USA (Remote)",
     description:
-      "Architected production AI systems integrating RAG pipelines with vector databases and LLM fine-tuning techniques, building end-to-end generative AI solutions with strict compliance requirements and real-time performance demands.",
+      "Healthcare startup in the United States. AI that supports clinical decisions.",
     responsibilities: [
-      "Developed compliance-grade generative AI solutions using prompt engineering and retrieval-augmented generation to process multimodal data, implementing strict data governance and privacy frameworks.",
-      "Built and optimized ML deployment pipelines with Docker containerization and CI/CD automation, implementing scalable cloud infrastructure that supports production healthcare applications with sub-second response requirements.",
-      "Led cross-functional collaboration to translate complex domain workflows into scalable AI architectures, bridging subject-matter expertise with production-grade ML systems."
+      "Built a clinical decision support system that combines retrieval of medical evidence with fine-tuned language models to give recommendations in real time.",
+      "Processed multimodal medical data under HIPAA privacy requirements, and automated the deployment of services with sub-second response requirements."
     ],
-    skills: ["LLM Fine-tuning", "RAG Systems", "Vector Databases", "Compliance & Governance", "Prompt Engineering", "Docker"],
+    skills: ["LLM Fine-Tuning", "Retrieval", "Multimodal Data", "Privacy & Compliance"],
     logo: "genomai-logo.png"
   },
   {
-    role: "Research Associate | ML Specialist",
+    role: "Research Associate, Machine Learning",
     company: "Harvard University",
-    period: "Sep 2022 - July 2025",
+    period: "September 2022 - July 2025",
     location: "Boston, USA (Remote)",
     description:
-      "Built end-to-end ML pipelines integrating clustering algorithms, XGBoost models, and NLP techniques to analyze large-scale organizational datasets, revealing key insights on firm learning strategies and technology adoption patterns.",
+      "Research at Harvard Business School, including the Digital Reskilling Lab, on how companies organize knowledge, retrain their people and adopt new technology.",
     responsibilities: [
-      "Designed scalable data processing frameworks for modeling complex organizational systems, implementing validation pipelines and automated testing that ensured reproducibility across large-scale simulations.",
-      "Automated research workflows that accelerated data-driven insight generation for firm behavior analysis, translating quantitative research into actionable recommendations for reskilling strategies.",
-      "Collaborated with interdisciplinary teams to transform economic theories into scalable ML applications, ensuring research objectives align with practical business applications."
+      "Built machine learning pipelines (clustering, XGBoost, NLP) over large organizational datasets. The findings on organizational learning informed reskilling recommendations.",
+      "Developed mathematical models, with formal proofs, of how automation changes the way a firm organizes its knowledge.",
+      "Modeled labor specialization, incentives and pricing between competing firms, and solved the resulting optimization problems with numerical simulations.",
+      "Developed the data processing for large-scale simulations of organizations, with validation and automated tests that kept the results reproducible.",
+      "Automated research workflows, from raw data to the analysis the team worked with."
     ],
-    skills: ["Python", "XGBoost", "NLP", "Clustering", "Mathematical Modeling", "Research Automation"],
+    skills: ["Machine Learning", "Mathematical Modeling", "Optimization", "Numerical Simulation", "Organizational Economics"],
     logo: "harvard-logo.png"
   },
   {
     role: "Data Scientist",
     company: "Ipsos",
-    period: "Feb 2024 - Jan 2025",
+    period: "February 2024 - January 2025",
     location: "Bogotá, Colombia (Hybrid)",
     description:
-      "Engineered production-ready applications for geospatial analysis and segmentation using ML models and robust data-processing pipelines on Google Cloud Platform, enhancing operational efficiency across multiple data sources.",
+      "Market research. Part-time, alongside Harvard.",
     responsibilities: [
-      "Led the design and implementation of TextInsight, a Python library for automated multilingual text analysis using LLMs and NetworkX visualizations, reducing text processing time from hours to minutes.",
-      "Streamlined analytical workflows through automated Python pipelines, significantly reducing manual processing while enabling dynamic real-time reporting and cross-functional analytics.",
-      "Integrated scalable cloud workflows with advanced data management systems, supporting large-scale batch processing and reproducible research methodologies."
+      "Created TextInsight, a Python library that analyzes text with language models. It cut the creative team's processing time from hours to minutes and earned the Total Ops Star Employee award for Latin America.",
+      "Built geospatial analysis and segmentation applications on Google Cloud, and automated manual reporting."
     ],
-    skills: ["Python", "Google Cloud Platform", "TextInsight", "Geospatial Analysis", "NLP", "Data Pipelines"],
+    skills: ["NLP", "Geospatial Analysis", "Segmentation", "GCP"],
     logo: "ipsos-logo.png"
   }
 ];
@@ -396,16 +396,17 @@ const experiences = [
   // Education data
   const education = [
     {
-      degree: "M.S. in Artificial Intelligence",
+      degree: "M.Sc. in Artificial Intelligence",
       status: "In progress",
       institution: "Universidad de los Andes",
       period: "Jan 2026 - Nov 2027",
       location: "Bogotá",
-      focus: "Reinforcement Learning",
+      focus: "NLP & Agentic AI",
+      gpa: "4.96/5.0",
       logo: "uniandes-logo.png"
     },
     {
-      degree: "B.S. in Computer Science",
+      degree: "B.Sc. in Computer Science",
       institution: "Universidad Nacional de Colombia",
       period: "Feb 2019 - Nov 2023",
       location: "Bogotá",
@@ -415,7 +416,7 @@ const experiences = [
       logo: "unal-logo.png"
     },
     {
-      degree: "B.S. in Mathematics",
+      degree: "B.Sc. in Mathematics",
       institution: "Universidad Nacional de Colombia",
       period: "Feb 2018 - Jun 2022",
       location: "Bogotá",
@@ -495,10 +496,11 @@ const courses = [
     <>
       <SEO
         title="About · Juan Lara"
-        description="AI Engineer building production AI systems at enterprise scale. Knowledge systems for AI agents in banking, RAG and GraphRAG platforms, agentic architectures. Currently leading the knowledge-base cell of Davivienda's AI-First strategy."
+        description="Applied AI Engineer. I build governed agentic systems, connected to the platforms, knowledge and data a business runs on."
         canonical="https://juanlara18.github.io/portfolio/about/"
         keywords={[
           'Juan Lara',
+          'Applied AI Engineer',
           'AI Engineer',
           'Production AI',
           'RAG',
@@ -566,9 +568,12 @@ const courses = [
               </h2>
 
               <div className="space-y-4 text-gray-700 dark:text-gray-300 text-base sm:text-lg leading-relaxed">
-                {/* Pitch. Bold opener, italic industries, colored company names. */}
+                {/* The person behind the CV. Achievements live in the cards below, not here. */}
                 <p>
-                  <span className="font-semibold text-gray-900 dark:text-brand-fg">AI Engineer</span> building production AI since 2022 across <span className="italic">banking</span>, <span className="italic">retail logistics</span>, <span className="italic">healthcare AI</span>, and <span className="italic">academic research</span>. Currently at <span className="font-semibold text-gray-900 dark:text-brand-fg">Davivienda</span>. Previously at <span className="font-semibold text-gray-900 dark:text-brand-fg">Falabella</span>, <span className="font-semibold text-gray-900 dark:text-brand-fg">GenomAI</span>, and <span className="font-semibold text-gray-900 dark:text-brand-fg">Harvard University</span>.
+                  I trained as a mathematician and a computer scientist, and started out building machine learning for research at <span className="font-semibold text-gray-900 dark:text-brand-fg">Harvard</span>. Since then I have worked in market research, healthcare, logistics and banking.
+                </p>
+                <p>
+                  I lead the knowledge engineering cell at <span className="font-semibold text-gray-900 dark:text-brand-fg">Davivienda</span>, where I build agentic systems that work inside the bank's own platforms, under its rules.
                 </p>
 
                 <AnimatePresence>
@@ -580,15 +585,11 @@ const courses = [
                       transition={{ duration: 0.3, ease: 'easeInOut' }}
                       className="overflow-hidden space-y-4"
                     >
-                      {/* Focus \u2014 moved into Read more so the visible bio stays compact */}
                       <p className="pt-2">
-                        My focus is the knowledge layer that enterprise AI runs on. Ontologies and knowledge graphs. Semantic layers. Retrieval, from RAG to GraphRAG. The agent architectures built on top, and the governance that lets a regulated company run them.
+                        I like problems where almost right is not enough. Mathematics taught me to ask why something works, and I ask the same of the systems I build: what they know, what they are allowed to do, and how I would find out if they were wrong.
                       </p>
                       <p>
-                        At Davivienda I lead the knowledge-base cell of the AI-First strategy, building the semantic layer that grounds the bank's AI agents in verifiable, traceable business context: the bank's ontology, the pipeline that turns it into a knowledge graph, and a self-service platform for publishing governed knowledge to agents. Before that: ML for logistics at Falabella (a distribution center moving ~4.6M SKUs), compliance-grade generative AI in healthcare at GenomAI, and three years of research engineering at Harvard.
-                      </p>
-                      <p>
-                        <span className="font-medium text-gray-900 dark:text-gray-100">Computer Science + Mathematics</span> dual degree, 4.7/5.0. M.Sc. in Artificial Intelligence in progress at <span className="font-medium text-gray-900 dark:text-gray-100">Universidad de los Andes</span>.
+                        I am curious, and I learn best by taking things apart. An idea that gets hold of me stays until I can explain it in simple words, and many of them end up in the <Link to="/blog" className="text-cyan-700 dark:text-brand-accent hover:underline">blog</Link>. That is why I went back to university for a master's in artificial intelligence, and why I don't expect to stop learning after it.
                       </p>
                     </motion.div>
                   )}
@@ -634,7 +635,7 @@ const courses = [
               variants={fadeInUp}
               className="text-center text-sm mb-12 text-gray-600 dark:text-brand-fg-muted"
             >
-              What I design, build, and run in production.
+              What I build, evaluate, and run.
             </motion.p>
 
             <motion.div
@@ -644,56 +645,56 @@ const courses = [
               {/* Generative AI & NLP */}
               <div>
                 <h3 className="font-mono text-[11px] uppercase tracking-[0.18em] text-cyan-700 dark:text-brand-accent flex items-center gap-2 mb-3 pb-2.5 border-b border-gray-200 dark:border-brand-border">
-                  <BrainCircuit className="flex-shrink-0" size={18} />
+                  <Library className="flex-shrink-0" size={18} />
                   Knowledge & Retrieval
                 </h3>
                 <div className="space-y-1">
-                  <SkillItem name="Ontologies & Knowledge Graphs" icon={Layers} />
-                  <SkillItem name="Semantic Layers" icon={Database} />
-                  <SkillItem name="RAG & GraphRAG" icon={BrainCircuit} />
-                  <SkillItem name="Context Engineering" icon={Code} />
+                  <SkillItem name="Ontologies & Knowledge Graphs" icon={Waypoints} />
+                  <SkillItem name="Semantic Layers" icon={Layers} />
+                  <SkillItem name="RAG & GraphRAG" icon={TextSearch} />
+                  <SkillItem name="Context Engineering" icon={Puzzle} />
                 </div>
               </div>
 
               {/* ML Engineering & MLOps */}
               <div>
                 <h3 className="font-mono text-[11px] uppercase tracking-[0.18em] text-cyan-700 dark:text-brand-accent flex items-center gap-2 mb-3 pb-2.5 border-b border-gray-200 dark:border-brand-border">
-                  <Server className="flex-shrink-0" size={18} />
+                  <Bot className="flex-shrink-0" size={18} />
                   Agentic Systems
                 </h3>
                 <div className="space-y-1">
-                  <SkillItem name="Agent Architectures" icon={Layers} />
-                  <SkillItem name="Agent Interoperability (MCP, A2A)" icon={Globe} />
-                  <SkillItem name="Evaluation & Observability" icon={LineChart} />
-                  <SkillItem name="LLM Fine-Tuning" icon={Code} />
+                  <SkillItem name="Agent Architectures" icon={Workflow} />
+                  <SkillItem name="Identity & Access for Agents" icon={KeyRound} />
+                  <SkillItem name="Evaluation & Observability" icon={Activity} />
+                  <SkillItem name="LLM Fine-Tuning" icon={SlidersHorizontal} />
                 </div>
               </div>
 
               {/* Cloud & Data Engineering */}
               <div>
                 <h3 className="font-mono text-[11px] uppercase tracking-[0.18em] text-cyan-700 dark:text-brand-accent flex items-center gap-2 mb-3 pb-2.5 border-b border-gray-200 dark:border-brand-border">
-                  <Cloud className="flex-shrink-0" size={18} />
+                  <Blocks className="flex-shrink-0" size={18} />
                   Architecture & Platform
                 </h3>
                 <div className="space-y-1">
-                  <SkillItem name="Solution Architecture" icon={Box} />
+                  <SkillItem name="Solution Architecture" icon={DraftingCompass} />
                   <SkillItem name="Cloud AI Platforms (GCP, AWS)" icon={Cloud} />
                   <SkillItem name="Data Foundations for AI" icon={Database} />
-                  <SkillItem name="AI Governance & Security" icon={Github} />
+                  <SkillItem name="AI Governance & Security" icon={ShieldCheck} />
                 </div>
               </div>
 
               {/* Core ML & Research */}
               <div>
                 <h3 className="font-mono text-[11px] uppercase tracking-[0.18em] text-cyan-700 dark:text-brand-accent flex items-center gap-2 mb-3 pb-2.5 border-b border-gray-200 dark:border-brand-border">
-                  <Code className="flex-shrink-0" size={18} />
+                  <FlaskConical className="flex-shrink-0" size={18} />
                   ML & Research
                 </h3>
                 <div className="space-y-1">
                   <SkillItem name="Deep Learning" icon={BrainCircuit} />
-                  <SkillItem name="Reinforcement Learning" icon={Cpu} />
-                  <SkillItem name="Statistical Learning Theory" icon={BarChart} />
-                  <SkillItem name="Mathematical Modeling" icon={LineChart} />
+                  <SkillItem name="Reinforcement Learning" icon={Repeat} />
+                  <SkillItem name="Statistical Learning Theory" icon={Sigma} />
+                  <SkillItem name="Mathematical Modeling" icon={SquareFunction} />
                 </div>
               </div>
             </motion.div>

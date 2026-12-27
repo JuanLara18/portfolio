@@ -5,7 +5,7 @@
   <img alt="Juan Lara" src="brand/logo/lockup-day.svg" width="340">
 </picture>
 
-**AI Engineer.** Frontier AI. Engineered for production.
+**Applied AI Engineer.** Frontier AI. Engineered for production.
 
 [![Live site](https://img.shields.io/badge/site-juanlara18.github.io%2Fportfolio-0891b2?style=flat-square)](https://juanlara18.github.io/portfolio/)
 [![Deploy](https://img.shields.io/github/actions/workflow/status/JuanLara18/portfolio/deploy.yml?style=flat-square&label=deploy)](https://github.com/JuanLara18/portfolio/actions/workflows/deploy.yml)
