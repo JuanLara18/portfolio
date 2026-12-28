@@ -1,6 +1,7 @@
 ---
 title: "One Eigendecomposition, Four Algorithms"
-date: "2029-01-25"
+date: "2026-09-02"
+dayOrder: 10
 excerpt: "PCA, latent semantic analysis, spectral clustering and kernel PCA are taught as four techniques in four chapters. They are one computation: the eigenvectors of a symmetric positive semidefinite matrix. Only the matrix changes. This post proves the theorems that make that computation optimal, in full, and then reads the four algorithms off them."
 tags: ["Statistical Learning Theory", "Mathematics", "Linear Algebra", "Machine Learning", "Statistics", "Research Papers", "Algorithms", "Information Retrieval", "Foundations of Mathematics"]
 headerImage: "/blog/headers/quartz-crystal-header.jpg"

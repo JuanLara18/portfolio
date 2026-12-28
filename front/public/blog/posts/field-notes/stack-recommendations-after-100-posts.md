@@ -1,6 +1,7 @@
 ---
 title: "The Stack I Would Adopt After 100 Posts: An Opinionated Manifesto"
-date: "2027-08-19"
+date: "2026-05-01"
+dayOrder: 7
 excerpt: "The hundredth post was the structural retrospective. This is the practical one. After a hundred posts of saying it depends, here is the stack I would actually pick today, the books and papers that earned their place on my shelf, the patterns that proved their weight, and the ones I would refuse to deploy a second time."
 tags: ["Production ML", "Best Practices", "MLOps", "LLMs", "RAG", "Agents", "Software Engineering", "Infrastructure", "Cloud Computing", "Evaluation", "AI Engineering", "Vector Databases"]
 headerImage: "/blog/headers/architecture-drafting-desks-header.jpg"

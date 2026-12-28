@@ -1,6 +1,7 @@
 ---
 title: "The Grid Doesn't Care About Your Retry Loop: Infrastructure Judgment in the Age of AI Coding"
-date: "2028-02-10"
+date: "2026-06-30"
+dayOrder: 1
 excerpt: "An AI can scaffold a Kubernetes manifest or a retry loop in seconds. It cannot decide your failure domains, your blast radius, or whether your retry will trigger a thundering herd at 3am. This is the first post in a series on the senior judgment that survives the code generator, starting with the hardest place to be wrong: infrastructure."
 tags: ["Software Engineering", "System Design", "Distributed Systems", "Infrastructure", "Cloud Computing", "Reliability", "Networking", "Observability", "Best Practices", "Agentic AI"]
 headerImage: "/blog/headers/power-lines-blue-hour-header.jpg"

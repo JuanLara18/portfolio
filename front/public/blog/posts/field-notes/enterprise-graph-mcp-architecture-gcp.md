@@ -1,6 +1,7 @@
 ---
 title: "Enterprise Knowledge Graphs on GCP: Cloud Spanner Graph, Dataplex, and Transversal MCP Servers on Cloud Run"
-date: "2028-07-13"
+date: "2026-08-01"
+dayOrder: 2
 excerpt: "A practical blueprint for building an enterprise-wide, transversal Graph Context Engine on Google Cloud Platform using Cloud Spanner Graph, Dataplex Knowledge Catalog, and serverless MCP endpoints on Cloud Run."
 tags: ["GCP", "Knowledge Graphs", "Model Context Protocol", "Graph Databases", "Agents", "Data Architecture", "Data Engineering", "Cloud Computing", "Data Governance", "Infrastructure"]
 headerImage: "/blog/headers/roman-aqueduct-header.jpg"

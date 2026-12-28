@@ -1,6 +1,7 @@
 ---
 title: "The Graph Layer in Production: MCP, Local-First, and Build vs Buy"
-date: "2028-04-13"
+date: "2026-06-30"
+dayOrder: 10
 excerpt: "The finale of the graph-layer series. Four posts argued that agents need a graph of your code. This one is about shipping it: why MCP became the universal transport, why the winning pattern is pre-computed and local-first with no code egress, how to keep the graph fresh, when it pays for itself, and the honest senior take on when not to graphify at all."
 tags: ["Model Context Protocol", "Agents", "Knowledge Graphs", "Software Engineering", "Best Practices", "Production ML", "Agentic AI", "MLOps", "Infrastructure", "RAG"]
 headerImage: "/blog/headers/truss-bridge-production-header.jpg"

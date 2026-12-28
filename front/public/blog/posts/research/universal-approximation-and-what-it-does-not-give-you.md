@@ -1,6 +1,7 @@
 ---
 title: "Universal Approximation, and What It Does Not Give You"
-date: "2029-02-15"
+date: "2026-09-04"
+dayOrder: 1
 excerpt: "A neural network can approximate any continuous function. The sentence is true, it is beautiful, and it settles almost nothing. This post states the theorem in the form its authors proved it, gives the architecture of the argument honestly, and then spends most of its length on the four things it does not say: no width bound, no algorithm, no generalization, and no depth."
 tags: ["Statistical Learning Theory", "Mathematics", "Machine Learning", "Deep Learning", "Neural Network Theory", "Research Papers", "Algorithms", "Foundations of Mathematics", "Optimization"]
 headerImage: "/blog/headers/piano-keyboard-header.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "Kubernetes for ML Engineers: The Minimum Subset You Actually Need"
-date: "2027-02-11"
+date: "2026-04-11"
+dayOrder: 7
 excerpt: "Most Kubernetes guides are written for platform engineers. This one is not. If you already know Docker and just want to train models, serve predictions, and stop asking DevOps for favors, here is the 20% of Kubernetes that delivers 80% of the value -- the objects, commands, and YAML patterns an ML engineer actually touches."
 tags: ["Kubernetes", "MLOps", "DevOps", "GPU", "Orchestration", "Cloud Computing", "Infrastructure", "Containers", "Production ML", "Docker"]
 headerImage: "/blog/headers/orchestra-header.jpg"

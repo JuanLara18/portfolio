@@ -1,6 +1,6 @@
 {
   "$schema_version": "1.0",
-  "generated_at": "2026-11-30T00:15:27.344Z",
+  "generated_at": "2026-12-28T01:55:37.290Z",
   "manifest": {
     "purpose": "Machine-readable index of the blog. Pair with knowledge-base/KNOWLEDGE_BASE.md for narrative context, reading paths, and cross-cutting views.",
     "authoring_flow": "Edit knowledge-base/KNOWLEDGE_BASE.md (the curated source). Run `npm run build-knowledge-base` (or any `npm run build`) to regenerate this file.",
@@ -22,7 +22,7 @@
   "posts": {
     "neo4j-ten-traps": {
       "title": "Ten Things That Look Right in Neo4j and Are Not",
-      "date": "2029-06-07",
+      "date": "2026-11-29",
       "category": "field-notes",
       "tags": [
         "Neo4j",
@@ -65,7 +65,7 @@
     },
     "neo4j-graphrag-and-agents": {
       "title": "GraphRAG and Agents on Neo4j: What Works, What Is Announced",
-      "date": "2029-05-31",
+      "date": "2026-11-29",
       "category": "field-notes",
       "tags": [
         "Neo4j",
@@ -113,7 +113,7 @@
     },
     "neo4j-semantic-layer-ontologies": {
       "title": "Meaning on Top of the Graph: Semantic Layers, Ontologies, and Where Each One Lives",
-      "date": "2029-05-24",
+      "date": "2026-11-29",
       "category": "field-notes",
       "tags": [
         "Neo4j",
@@ -159,7 +159,7 @@
     },
     "neo4j-graph-analytics-gds": {
       "title": "Graph Analytics That Pay Their Way",
-      "date": "2029-05-17",
+      "date": "2026-11-29",
       "category": "field-notes",
       "tags": [
         "Neo4j",
@@ -205,7 +205,7 @@
     },
     "neo4j-scaling-and-limits": {
       "title": "How Neo4j Scales, and Where It Stops",
-      "date": "2029-05-10",
+      "date": "2026-11-29",
       "category": "field-notes",
       "tags": [
         "Neo4j",
@@ -250,7 +250,7 @@
     },
     "neo4j-graph-governance": {
       "title": "Governing the Graph: Access, Audit, and Schema as Contract",
-      "date": "2029-05-03",
+      "date": "2026-11-29",
       "category": "field-notes",
       "tags": [
         "Neo4j",
@@ -298,7 +298,7 @@
     },
     "neo4j-deployment-on-gcp": {
       "title": "Deploying Neo4j on GCP: Aura, GKE, and the Choices in Between",
-      "date": "2029-04-26",
+      "date": "2026-11-29",
       "category": "field-notes",
       "tags": [
         "Neo4j",
@@ -346,7 +346,7 @@
     },
     "neo4j-ingestion-and-curation-gcp": {
       "title": "Getting Data into Neo4j and Keeping It True",
-      "date": "2029-04-19",
+      "date": "2026-11-29",
       "category": "field-notes",
       "tags": [
         "Neo4j",
@@ -394,7 +394,7 @@
     },
     "neo4j-modeling-for-production": {
       "title": "Modeling a Graph That Survives Production",
-      "date": "2029-04-12",
+      "date": "2026-11-29",
       "category": "field-notes",
       "tags": [
         "Neo4j",
@@ -438,7 +438,7 @@
     },
     "neo4j-thinking-in-graphs": {
       "title": "Thinking in Graphs with Neo4j",
-      "date": "2029-04-05",
+      "date": "2026-11-29",
       "category": "field-notes",
       "tags": [
         "Neo4j",
@@ -482,7 +482,7 @@
     },
     "apache-ossie-open-semantic-stack": {
       "title": "Apache Ossie: Ontologies, Semantic Models, and Data Contracts as One Open Stack",
-      "date": "2029-03-29",
+      "date": "2026-10-12",
       "category": "field-notes",
       "tags": [
         "Ontologies",
@@ -546,7 +546,7 @@
     },
     "the-representation-has-a-shape": {
       "title": "The Representation Has a Shape",
-      "date": "2029-03-22",
+      "date": "2026-09-08",
       "category": "research",
       "tags": [
         "Embeddings",
@@ -617,7 +617,7 @@
     },
     "the-distribution-has-a-shape": {
       "title": "The Distribution Has a Shape",
-      "date": "2029-03-15",
+      "date": "2026-09-08",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -684,7 +684,7 @@
     },
     "the-objective-has-a-shape": {
       "title": "The Objective Has a Shape",
-      "date": "2029-03-08",
+      "date": "2026-09-08",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -744,7 +744,7 @@
     },
     "double-descent": {
       "title": "Double Descent: Where the Classical Theory Runs Out",
-      "date": "2029-03-01",
+      "date": "2026-09-04",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -798,7 +798,7 @@
     },
     "backprop-is-reverse-mode-differentiation": {
       "title": "Backprop Is Reverse-Mode Differentiation",
-      "date": "2029-02-22",
+      "date": "2026-09-04",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -853,7 +853,7 @@
     },
     "universal-approximation-and-what-it-does-not-give-you": {
       "title": "Universal Approximation, and What It Does Not Give You",
-      "date": "2029-02-15",
+      "date": "2026-09-04",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -904,7 +904,7 @@
     },
     "bellman-operator-is-a-contraction": {
       "title": "The Bellman Operator Is a Contraction",
-      "date": "2029-02-08",
+      "date": "2026-09-02",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -959,7 +959,7 @@
     },
     "em-never-goes-down": {
       "title": "EM Never Goes Down: Jensen's Inequality as an Algorithm",
-      "date": "2029-02-01",
+      "date": "2026-09-02",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -1014,7 +1014,7 @@
     },
     "one-eigendecomposition-four-algorithms": {
       "title": "One Eigendecomposition, Four Algorithms",
-      "date": "2029-01-25",
+      "date": "2026-09-02",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -1067,7 +1067,7 @@
     },
     "weak-learnability-equals-strong": {
       "title": "Weak Learnability Equals Strong Learnability",
-      "date": "2029-01-18",
+      "date": "2026-09-02",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -1120,7 +1120,7 @@
     },
     "kernel-trick-representer-theorem": {
       "title": "The Kernel Trick Is a Theorem, Not a Trick",
-      "date": "2029-01-11",
+      "date": "2026-09-02",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -1174,7 +1174,7 @@
     },
     "penalizing-is-constraining": {
       "title": "Penalizing Is Constraining: What Regularization Actually Does",
-      "date": "2029-01-04",
+      "date": "2026-09-02",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -1230,7 +1230,7 @@
     },
     "no-free-lunch-theorem": {
       "title": "No Free Lunch: Every Model Is an Assumption You Already Made",
-      "date": "2028-12-28",
+      "date": "2026-09-02",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -1280,7 +1280,7 @@
     },
     "vc-dimension-sauer-shelah": {
       "title": "When the Hypothesis Class Is Infinite: VC Dimension and the Sauer-Shelah Lemma",
-      "date": "2028-12-21",
+      "date": "2026-09-02",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -1332,7 +1332,7 @@
     },
     "probably-approximately-correct": {
       "title": "Probably Approximately Correct: What It Means to Say a Machine Learned",
-      "date": "2028-12-14",
+      "date": "2026-09-02",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -1385,7 +1385,7 @@
     },
     "markov-to-hoeffding-concentration-inequalities": {
       "title": "From Markov to Hoeffding: The Inequalities Every Generalization Bound Is Made Of",
-      "date": "2028-12-07",
+      "date": "2026-09-02",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -1439,7 +1439,7 @@
     },
     "what-are-we-minimizing-erm-bias-variance": {
       "title": "What Are We Actually Minimizing? Empirical Risk, and the Two Decompositions Everyone Conflates",
-      "date": "2028-11-30",
+      "date": "2026-09-02",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -1491,7 +1491,7 @@
     },
     "loss-functions-are-probability-assumptions": {
       "title": "The Loss Function Is a Probability Assumption",
-      "date": "2028-11-23",
+      "date": "2026-09-02",
       "category": "research",
       "tags": [
         "Statistical Learning Theory",
@@ -1544,7 +1544,7 @@
     },
     "debugging-adk-agent-flows": {
       "title": "Nothing Threw: Debugging Agent Flows in ADK 2.x",
-      "date": "2028-11-16",
+      "date": "2026-09-01",
       "category": "field-notes",
       "tags": [
         "Google ADK",
@@ -1610,7 +1610,7 @@
     },
     "migrating-adk-1x-to-2x": {
       "title": "Migrating from ADK 1.x to 2.0: The Breaking Changes That Actually Break You",
-      "date": "2028-11-09",
+      "date": "2026-08-10",
       "category": "field-notes",
       "tags": [
         "Google ADK",
@@ -1668,7 +1668,7 @@
     },
     "adk-graph-workflows-deterministic-orchestration": {
       "title": "Graph Workflows in ADK 2.0: Putting Control Flow Back in Code",
-      "date": "2028-11-02",
+      "date": "2026-08-10",
       "category": "field-notes",
       "tags": [
         "Google ADK",
@@ -1733,7 +1733,7 @@
     },
     "agent-golden-paths-multi-tenancy": {
       "title": "Golden Paths for Agents: Multi-Tenancy, Self-Service, and the Platform as Product",
-      "date": "2028-10-26",
+      "date": "2026-08-07",
       "category": "field-notes",
       "tags": [
         "Platform Engineering",
@@ -1790,7 +1790,7 @@
     },
     "mcp-registry-gateway-tool-plane": {
       "title": "The Tool Plane: MCP Registry, Gateway, and Governing Ten Thousand Servers",
-      "date": "2028-10-19",
+      "date": "2026-08-07",
       "category": "field-notes",
       "tags": [
         "Model Context Protocol",
@@ -1845,7 +1845,7 @@
     },
     "sandboxing-agents-microvm-gvisor": {
       "title": "Sandboxing Agents: microVMs, gVisor, and the Isolation Boundary That Actually Holds",
-      "date": "2028-10-12",
+      "date": "2026-08-07",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -1902,7 +1902,7 @@
     },
     "agent-runtime-sessions-state-topology": {
       "title": "The Agent Runtime: Sessions, State, and Where the Turn Loop Actually Executes",
-      "date": "2028-10-05",
+      "date": "2026-08-07",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -1959,7 +1959,7 @@
     },
     "agent-platform-control-plane-data-plane": {
       "title": "The Agent Platform: Control Plane, Data Plane, and Everything You Have to Own",
-      "date": "2028-09-28",
+      "date": "2026-08-07",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -2014,7 +2014,7 @@
     },
     "graph-fraud-detection-rings-synthetic-identity": {
       "title": "Graph Fraud Detection: Rings, Synthetic Identity, and the Pipeline That Ships",
-      "date": "2028-09-21",
+      "date": "2026-08-07",
       "category": "field-notes",
       "tags": [
         "Knowledge Graphs",
@@ -2070,7 +2070,7 @@
     },
     "organizational-network-analysis-company-graph": {
       "title": "Organizational Network Analysis: The Company Graph Nobody Drew",
-      "date": "2028-09-14",
+      "date": "2026-08-07",
       "category": "field-notes",
       "tags": [
         "Graph Theory",
@@ -2123,7 +2123,7 @@
     },
     "node-embeddings-fastrp-node2vec-graphsage": {
       "title": "Node Embeddings: FastRP, Node2Vec, and GraphSAGE in Production",
-      "date": "2028-09-07",
+      "date": "2026-08-07",
       "category": "field-notes",
       "tags": [
         "Embeddings",
@@ -2176,7 +2176,7 @@
     },
     "centrality-communities-in-practice": {
       "title": "Centrality and Communities in Practice",
-      "date": "2028-08-31",
+      "date": "2026-08-07",
       "category": "field-notes",
       "tags": [
         "Graph Theory",
@@ -2230,7 +2230,7 @@
     },
     "graph-analytics-gds-execution-model": {
       "title": "Graph Analytics at Scale: The GDS Execution Model",
-      "date": "2028-08-24",
+      "date": "2026-08-07",
       "category": "field-notes",
       "tags": [
         "Neo4j",
@@ -2283,7 +2283,7 @@
     },
     "choosing-a-graph-engine-2026": {
       "title": "Choosing a Graph Engine in 2026",
-      "date": "2028-08-17",
+      "date": "2026-08-07",
       "category": "field-notes",
       "tags": [
         "Graph Databases",
@@ -2338,7 +2338,7 @@
     },
     "gql-standard-cypher-sqlpgq": {
       "title": "GQL: The First New ISO Query Language Standard Since SQL",
-      "date": "2028-08-10",
+      "date": "2026-08-07",
       "category": "field-notes",
       "tags": [
         "Graph Databases",
@@ -2389,7 +2389,7 @@
     },
     "graph-engine-internals-index-free-adjacency": {
       "title": "Inside a Graph Engine: Index-Free Adjacency and Why a Traversal Is Not a Join",
-      "date": "2028-08-03",
+      "date": "2026-08-07",
       "category": "field-notes",
       "tags": [
         "Graph Databases",
@@ -2438,7 +2438,7 @@
     },
     "agent-harness-build-fork-adopt-yc-qm": {
       "title": "Anatomy of an Agent Harness: Reading YC's QM and Deciding When to Build, Fork, or Adopt",
-      "date": "2028-07-27",
+      "date": "2026-08-01",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -2502,7 +2502,7 @@
     },
     "dont-reinvent-the-agent-open-source-composition": {
       "title": "Don't Reinvent the Agent: How to Compose, Adapt, and Fork Open-Source Repositories into Production AI Systems",
-      "date": "2028-07-20",
+      "date": "2026-08-01",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -2562,7 +2562,7 @@
     },
     "enterprise-graph-mcp-architecture-gcp": {
       "title": "Enterprise Knowledge Graphs on GCP: Cloud Spanner Graph, Dataplex, and Transversal MCP Servers on Cloud Run",
-      "date": "2028-07-13",
+      "date": "2026-08-01",
       "category": "field-notes",
       "tags": [
         "GCP",
@@ -2621,7 +2621,7 @@
     },
     "production-graph-stack-agents-mcp-ontologies": {
       "title": "The Production Graph Stack for Agents: Pragmatic Ontologies, LightRAG, and MCP Context Engines",
-      "date": "2028-07-06",
+      "date": "2026-08-01",
       "category": "field-notes",
       "tags": [
         "Knowledge Graphs",
@@ -2677,7 +2677,7 @@
     },
     "enterprise-agent-memory-continuity-adk-geap": {
       "title": "The Agent That Remembers You: Continuity Engineering on ADK 2.0 and Gemini Enterprise",
-      "date": "2028-06-29",
+      "date": "2026-07-13",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -2740,7 +2740,7 @@
     },
     "openclaw-vs-hermes-self-hosted-agent-comparison": {
       "title": "OpenClaw vs Hermes: Two Philosophies of the Self-Hosted Agent",
-      "date": "2028-06-22",
+      "date": "2026-07-12",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -2785,7 +2785,7 @@
     },
     "hermes-self-improving-agent-persistent-memory": {
       "title": "Hermes: The Self-Improving Agent That Remembers",
-      "date": "2028-06-15",
+      "date": "2026-07-12",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -2830,7 +2830,7 @@
     },
     "openclaw-anatomy-viral-agent-platform": {
       "title": "OpenClaw: Anatomy of the Agent Platform That Ate GitHub",
-      "date": "2028-06-08",
+      "date": "2026-07-12",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -2873,7 +2873,7 @@
     },
     "magnifica-humanitas-ai-encyclical-analysis": {
       "title": "Magnifica Humanitas: Reading the Pope's AI Encyclical as an Engineer",
-      "date": "2028-06-01",
+      "date": "2026-07-12",
       "category": "research",
       "tags": [
         "AI Governance",
@@ -2916,7 +2916,7 @@
     },
     "finops-llm-agents-token-economics": {
       "title": "FinOps for AI Agents: Token Economics, Cost Observability, and a Bill You Can Explain",
-      "date": "2028-05-25",
+      "date": "2026-07-12",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -2959,7 +2959,7 @@
     },
     "bank-grade-agent-security-iam-gateways": {
       "title": "Bank-Grade Agent Security: IAM, MCP Gateways, and Zero Trust at Enterprise Scale",
-      "date": "2028-05-18",
+      "date": "2026-07-12",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -3006,7 +3006,7 @@
     },
     "agent-authentication-oauth-mcp-identity": {
       "title": "Who Is Your Agent? OAuth, MCP Auth, and Identity for AI Agents — the Startup Playbook",
-      "date": "2028-05-11",
+      "date": "2026-07-12",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -3053,7 +3053,7 @@
     },
     "claude-certified-architect-professional-exam-guide": {
       "title": "The Claude Certified Architect Professional Exam (CCAR-P): A Complete Study Guide",
-      "date": "2028-05-04",
+      "date": "2026-07-12",
       "category": "field-notes",
       "tags": [
         "Anthropic",
@@ -3100,7 +3100,7 @@
     },
     "claude-certified-developer-exam-guide": {
       "title": "The Claude Certified Developer Exam: A Complete Study Guide",
-      "date": "2028-04-27",
+      "date": "2026-07-12",
       "category": "field-notes",
       "tags": [
         "Anthropic",
@@ -3147,7 +3147,7 @@
     },
     "claude-certified-associate-exam-guide": {
       "title": "The Claude Certified Associate Exam: A Complete Study Guide for CCAO-F",
-      "date": "2028-04-20",
+      "date": "2026-07-12",
       "category": "field-notes",
       "tags": [
         "Anthropic",
@@ -3190,7 +3190,7 @@
     },
     "graph-layer-in-production-mcp-build-vs-buy": {
       "title": "The Graph Layer in Production: MCP, Local-First, and Build vs Buy",
-      "date": "2028-04-13",
+      "date": "2026-06-30",
       "category": "field-notes",
       "tags": [
         "Model Context Protocol",
@@ -3237,7 +3237,7 @@
     },
     "graph-memory-temporal-agents-graphiti-cognee": {
       "title": "Graph Memory: Giving Agents a Temporal Knowledge Graph",
-      "date": "2028-04-06",
+      "date": "2026-06-30",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -3288,7 +3288,7 @@
     },
     "querying-code-graphs-blast-radius-localization": {
       "title": "Querying Code Graphs: Blast Radius, Localization, and Ranking Context",
-      "date": "2028-03-30",
+      "date": "2026-06-30",
       "category": "field-notes",
       "tags": [
         "Knowledge Graphs",
@@ -3337,7 +3337,7 @@
     },
     "repo-to-graph-ast-vs-llm-extraction": {
       "title": "Repo to Graph: AST-Derived vs LLM-Extracted Knowledge Graphs",
-      "date": "2028-03-23",
+      "date": "2026-06-30",
       "category": "field-notes",
       "tags": [
         "Knowledge Graphs",
@@ -3381,7 +3381,7 @@
     },
     "agent-graph-layer-why-grep-embeddings-fell-short": {
       "title": "The Graph Layer for Agents: Why Grep and Embeddings Stopped Being Enough",
-      "date": "2028-03-16",
+      "date": "2026-06-30",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -3429,7 +3429,7 @@
     },
     "senior-product-engineering-scale-prioritization-architecture": {
       "title": "Engineering for the Product: Scale, Prioritization, and Architecture as Judgment",
-      "date": "2028-03-09",
+      "date": "2026-06-30",
       "category": "field-notes",
       "tags": [
         "Software Engineering",
@@ -3470,7 +3470,7 @@
     },
     "senior-distributed-theory-cap-pacelc-tradeoffs": {
       "title": "The Theory That Survives: CAP, PACELC, and the Trade-offs an AI Will Quietly Violate",
-      "date": "2028-03-02",
+      "date": "2026-06-30",
       "category": "field-notes",
       "tags": [
         "Software Engineering",
@@ -3511,7 +3511,7 @@
     },
     "senior-api-design-contracts-versioning-dx": {
       "title": "The Container, Not the Code: API Design as a Contract",
-      "date": "2028-02-24",
+      "date": "2026-06-30",
       "category": "field-notes",
       "tags": [
         "Software Engineering",
@@ -3553,7 +3553,7 @@
     },
     "senior-data-modeling-query-patterns-database-design": {
       "title": "The Shelf That Outlives the Building: Data Modeling for the Senior Engineer",
-      "date": "2028-02-17",
+      "date": "2026-06-30",
       "category": "field-notes",
       "tags": [
         "Software Engineering",
@@ -3595,7 +3595,7 @@
     },
     "senior-infrastructure-distributed-systems-failure-networking": {
       "title": "The Grid Doesn't Care About Your Retry Loop: Infrastructure Judgment in the Age of AI Coding",
-      "date": "2028-02-10",
+      "date": "2026-06-30",
       "category": "field-notes",
       "tags": [
         "Software Engineering",
@@ -3637,7 +3637,7 @@
     },
     "enterprise-agents-governance-security-business": {
       "title": "The Enterprise Shield: Governance, Security, and Business Value of Agents",
-      "date": "2028-02-03",
+      "date": "2026-06-16",
       "category": "field-notes",
       "tags": [
         "Agentic AI",
@@ -3709,7 +3709,7 @@
     },
     "operating-agents-eval-observability-scale": {
       "title": "Operating Agents: Evaluation, Observability, and Scalability",
-      "date": "2028-01-27",
+      "date": "2026-06-16",
       "category": "field-notes",
       "tags": [
         "Agentic AI",
@@ -3780,7 +3780,7 @@
     },
     "agent-integration-protocols-mcp-and-a2a": {
       "title": "Integration Protocols: How Agents Talk to the World and to Each Other",
-      "date": "2028-01-20",
+      "date": "2026-06-16",
       "category": "field-notes",
       "tags": [
         "Agentic AI",
@@ -3835,7 +3835,7 @@
     },
     "agent-memory-and-retrieval-embeddings-to-rag": {
       "title": "Agent Memory and Retrieval: From Embeddings to Production RAG",
-      "date": "2028-01-13",
+      "date": "2026-06-16",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -3903,7 +3903,7 @@
     },
     "agent-architecture-and-orchestration": {
       "title": "Agent Architecture and Orchestration: Routers, Graphs, and Multi-Agent Workflows",
-      "date": "2028-01-06",
+      "date": "2026-06-16",
       "category": "field-notes",
       "tags": [
         "Agentic AI",
@@ -3965,7 +3965,7 @@
     },
     "foundations-of-agentic-ai-llms-to-agents": {
       "title": "Foundations of Agentic AI: How LLMs Think, and What Makes a Program an Agent",
-      "date": "2027-12-30",
+      "date": "2026-06-16",
       "category": "field-notes",
       "tags": [
         "Agentic AI",
@@ -4020,7 +4020,7 @@
     },
     "defining-the-knowledge-stack": {
       "title": "Defining the Knowledge Stack: Assets, Products, Tools, and Pipelines",
-      "date": "2027-12-23",
+      "date": "2026-06-08",
       "category": "field-notes",
       "tags": [
         "Knowledge Bases",
@@ -4065,7 +4065,7 @@
     },
     "comparing-knowledge-bases-semantic-overlap": {
       "title": "Comparing Knowledge Bases: Detecting Semantic and Textual Overlap Between Knowledge Products",
-      "date": "2027-12-16",
+      "date": "2026-06-08",
       "category": "field-notes",
       "tags": [
         "Knowledge Bases",
@@ -4112,7 +4112,7 @@
     },
     "adk-advanced-evolution-of-agent-engineering": {
       "title": "ADK, Advanced: The Evolution of Agent Engineering",
-      "date": "2027-12-09",
+      "date": "2026-06-08",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -4172,7 +4172,7 @@
     },
     "redis-for-ai-buy-vs-build-gcp": {
       "title": "Redis for AI on GCP: A Critical Buy-vs-Build Analysis",
-      "date": "2027-12-02",
+      "date": "2026-06-08",
       "category": "field-notes",
       "tags": [
         "Caching",
@@ -4217,7 +4217,7 @@
     },
     "spanner-graph-for-knowledge-and-agents": {
       "title": "Understanding Cloud Spanner: Graphs, Knowledge, and Where Ontologies Fit",
-      "date": "2027-11-25",
+      "date": "2026-06-08",
       "category": "field-notes",
       "tags": [
         "Knowledge Graphs",
@@ -4262,7 +4262,7 @@
     },
     "gemini-knowledge-catalog-workshop": {
       "title": "The Definitive Knowledge Catalog Workshop: Catalog, Enrich, Search",
-      "date": "2027-11-18",
+      "date": "2026-06-08",
       "category": "field-notes",
       "tags": [
         "Knowledge Engineering",
@@ -4312,7 +4312,7 @@
     },
     "vector-databases-indexes-to-vertex-search": {
       "title": "Vector Databases Demystified: From Indexes to Vertex AI Vector Search",
-      "date": "2027-11-11",
+      "date": "2026-06-08",
       "category": "field-notes",
       "tags": [
         "Vector Databases",
@@ -4357,7 +4357,7 @@
     },
     "regex-engines-finite-automata": {
       "title": "The Algorithm Behind Regex: From Patterns to Finite Automata",
-      "date": "2027-11-04",
+      "date": "2026-06-08",
       "category": "curiosities",
       "tags": [
         "Algorithms",
@@ -4400,7 +4400,7 @@
     },
     "enterprise-agent-governance-lifecycle": {
       "title": "Curating and Governing an Enterprise Agent: A Lifecycle Operating Model",
-      "date": "2027-10-28",
+      "date": "2026-05-30",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -4447,7 +4447,7 @@
     },
     "knowledge-as-a-product": {
       "title": "Knowledge as a Product: What a Knowledge Base Really Is, and How Large Organizations Should Build One",
-      "date": "2027-10-21",
+      "date": "2026-05-30",
       "category": "field-notes",
       "tags": [
         "Knowledge Bases",
@@ -4491,7 +4491,7 @@
     },
     "dev-environments-for-ai-teams": {
       "title": "Where Your Code Should Live: Cloud Workstations, Workbench, Coder, and the AI Team's Dev Environment",
-      "date": "2027-10-14",
+      "date": "2026-05-30",
       "category": "field-notes",
       "tags": [
         "Developer Tools",
@@ -4534,7 +4534,7 @@
     },
     "agent-architectures-productive-patterns": {
       "title": "Agent Architectures: What Makes an Agent Productive",
-      "date": "2027-10-07",
+      "date": "2026-05-12",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -4575,7 +4575,7 @@
     },
     "rl-algorithm-taxonomy-tour": {
       "title": "The RL Algorithm Tree: A Practitioner's Tour from Policy Gradients to AlphaZero",
-      "date": "2027-09-30",
+      "date": "2026-05-02",
       "category": "field-notes",
       "tags": [
         "Reinforcement Learning",
@@ -4618,7 +4618,7 @@
     },
     "ml-cert-review-part-2-deep-learning-and-beyond": {
       "title": "ML Cert Review, Part II: Deep Learning, Scale, NLP, RL, and Explainability",
-      "date": "2027-09-23",
+      "date": "2026-05-02",
       "category": "field-notes",
       "tags": [
         "Deep Learning",
@@ -4663,7 +4663,7 @@
     },
     "ml-cert-review-part-1-foundations": {
       "title": "ML Cert Review, Part I: How Models Learn and How We Measure Them",
-      "date": "2027-09-16",
+      "date": "2026-05-02",
       "category": "field-notes",
       "tags": [
         "Machine Learning",
@@ -4706,7 +4706,7 @@
     },
     "google-cloud-certifications-2026-roadmap": {
       "title": "Google Cloud Certifications in 2026: A Practical Roadmap",
-      "date": "2027-09-09",
+      "date": "2026-05-02",
       "category": "field-notes",
       "tags": [
         "Google Cloud",
@@ -4745,7 +4745,7 @@
     },
     "application-data-flow-replicas-backups": {
       "title": "The Forgotten Half of Your App: How Data Actually Flows Between Front, Back, and Backups",
-      "date": "2027-09-02",
+      "date": "2026-05-02",
       "category": "field-notes",
       "tags": [
         "Data Engineering",
@@ -4788,7 +4788,7 @@
     },
     "google-adk-agent-development-deep-dive": {
       "title": "Google ADK: Building Production Agents from First Principles",
-      "date": "2027-08-26",
+      "date": "2026-05-02",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -4856,7 +4856,7 @@
     },
     "stack-recommendations-after-100-posts": {
       "title": "The Stack I Would Adopt After 100 Posts: An Opinionated Manifesto",
-      "date": "2027-08-19",
+      "date": "2026-05-01",
       "category": "field-notes",
       "tags": [
         "Production ML",
@@ -4903,7 +4903,7 @@
     },
     "100-posts-knowledge-graph-retrospective": {
       "title": "100 Posts as a Knowledge Graph: A Retrospective in Network Science",
-      "date": "2027-08-12",
+      "date": "2026-05-01",
       "category": "curiosities",
       "tags": [
         "Knowledge Graphs",
@@ -4946,7 +4946,7 @@
     },
     "agent-engineering-disciplines": {
       "title": "Agent Engineering as a Discipline: Six Roles That Just Got Names",
-      "date": "2027-08-05",
+      "date": "2026-05-01",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -4993,7 +4993,7 @@
     },
     "knowledge-catalog-vs-ontologies": {
       "title": "Knowledge Catalog vs Ontologies: A Confluence, Not a Replacement",
-      "date": "2027-07-29",
+      "date": "2026-05-01",
       "category": "field-notes",
       "tags": [
         "Knowledge Graphs",
@@ -5040,7 +5040,7 @@
     },
     "gemini-enterprise-knowledge-catalog-deep-dive": {
       "title": "Gemini Enterprise and the Knowledge Catalog: Two Buildings, Room by Room",
-      "date": "2027-07-22",
+      "date": "2026-05-01",
       "category": "field-notes",
       "tags": [
         "Google Cloud",
@@ -5086,7 +5086,7 @@
     },
     "google-cloud-next-2026-agent-native-stack": {
       "title": "Google Cloud Next 2026: The Agent-Native Stack, Decoded",
-      "date": "2027-07-15",
+      "date": "2026-05-01",
       "category": "field-notes",
       "tags": [
         "GCP",
@@ -5132,7 +5132,7 @@
     },
     "agent-guardrails-field-guide": {
       "title": "Guardrails for Agent Systems: A Field Guide",
-      "date": "2027-07-08",
+      "date": "2026-05-01",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -5173,7 +5173,7 @@
     },
     "populating-knowledge-graph-llms-banking": {
       "title": "Populating a Knowledge Graph with LLMs: A Banking Case Study",
-      "date": "2027-07-01",
+      "date": "2026-04-19",
       "category": "field-notes",
       "tags": [
         "Knowledge Graphs",
@@ -5225,7 +5225,7 @@
     },
     "ontology-production-pipeline-gcp": {
       "title": "Ontologies in Production: A CI/CD Pipeline for Enterprise Schemas on GCP",
-      "date": "2027-06-24",
+      "date": "2026-04-19",
       "category": "field-notes",
       "tags": [
         "Ontology Engineering",
@@ -5272,7 +5272,7 @@
     },
     "modular-ontologies-core-domains-pattern": {
       "title": "Modular Ontologies: The Core + Domains Pattern for Enterprise Knowledge Graphs",
-      "date": "2027-06-17",
+      "date": "2026-04-19",
       "category": "field-notes",
       "tags": [
         "Knowledge Graphs",
@@ -5317,7 +5317,7 @@
     },
     "tbox-abox-schema-facts-distinction": {
       "title": "TBox and ABox: Why the Schema/Facts Split Matters in Production Knowledge Graphs",
-      "date": "2027-06-10",
+      "date": "2026-04-19",
       "category": "field-notes",
       "tags": [
         "Knowledge Graphs",
@@ -5366,7 +5366,7 @@
     },
     "ontology-grounded-rag-chunks-in-nodes": {
       "title": "Ontology-Grounded RAG: Why Chunks-in-Nodes Matter More Than the Ontology Itself",
-      "date": "2027-06-03",
+      "date": "2026-04-16",
       "category": "research",
       "tags": [
         "RAG",
@@ -5409,7 +5409,7 @@
     },
     "query-routing-agent-decisions": {
       "title": "Query Routing: How the Agent Decides Where to Look",
-      "date": "2027-05-27",
+      "date": "2026-04-15",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -5459,7 +5459,7 @@
     },
     "ontology-to-agent-toolbox": {
       "title": "From Ontology to Agent Toolbox: Turning Your Schema Into Tools",
-      "date": "2027-05-20",
+      "date": "2026-04-15",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -5511,7 +5511,7 @@
     },
     "lookml-semantic-layer-data-modeling": {
       "title": "LookML: The Semantic Layer That Turns SQL Into a Product",
-      "date": "2027-05-13",
+      "date": "2026-04-13",
       "category": "field-notes",
       "tags": [
         "Data Engineering",
@@ -5559,7 +5559,7 @@
     },
     "network-science-communities-centrality": {
       "title": "Network Science: Communities, Centrality, and Small Worlds",
-      "date": "2027-05-06",
+      "date": "2026-04-12",
       "category": "curiosities",
       "tags": [
         "Mathematics",
@@ -5598,7 +5598,7 @@
     },
     "graph-theory-mathematics-of-connections": {
       "title": "Graph Theory: The Mathematics of Connections",
-      "date": "2027-04-29",
+      "date": "2026-04-12",
       "category": "curiosities",
       "tags": [
         "Mathematics",
@@ -5637,7 +5637,7 @@
     },
     "ramanujan-constant-almost-integer": {
       "title": "Ramanujan's Constant: Why e^(pi*sqrt(163)) Is Almost an Integer",
-      "date": "2027-04-22",
+      "date": "2026-04-12",
       "category": "curiosities",
       "tags": [
         "Mathematics",
@@ -5676,7 +5676,7 @@
     },
     "fermat-n4-infinite-descent": {
       "title": "Fermat's Last Theorem for n=4: Infinite Descent and Gaussian Integers",
-      "date": "2027-04-15",
+      "date": "2026-04-12",
       "category": "curiosities",
       "tags": [
         "Mathematics",
@@ -5715,7 +5715,7 @@
     },
     "algebraic-number-theory-when-factorization-breaks": {
       "title": "Algebraic Number Theory: When Unique Factorization Breaks",
-      "date": "2027-04-08",
+      "date": "2026-04-12",
       "category": "curiosities",
       "tags": [
         "Mathematics",
@@ -5758,7 +5758,7 @@
     },
     "pagerank-eigenvectors": {
       "title": "PageRank: The Eigenvector That Launched Google",
-      "date": "2027-04-01",
+      "date": "2026-04-12",
       "category": "curiosities",
       "tags": [
         "Algorithms",
@@ -5801,7 +5801,7 @@
     },
     "graph-neural-networks-learning-structured-data": {
       "title": "Graph Neural Networks: Learning on Structured Data",
-      "date": "2027-03-25",
+      "date": "2026-04-12",
       "category": "field-notes",
       "tags": [
         "Deep Learning",
@@ -5849,7 +5849,7 @@
     },
     "vertex-ai-gcp-ml-platform-cli": {
       "title": "Vertex AI: The Complete GCP ML Platform from the CLI",
-      "date": "2027-03-18",
+      "date": "2026-04-12",
       "category": "field-notes",
       "tags": [
         "Vertex AI",
@@ -5892,7 +5892,7 @@
     },
     "network-fundamentals-every-concept": {
       "title": "Network Fundamentals: Every Concept You Need to Know",
-      "date": "2027-03-11",
+      "date": "2026-04-12",
       "category": "field-notes",
       "tags": [
         "Networking",
@@ -5933,7 +5933,7 @@
     },
     "terraform-infrastructure-as-code": {
       "title": "Terraform: Infrastructure as Code from Zero to Production",
-      "date": "2027-03-04",
+      "date": "2026-04-12",
       "category": "field-notes",
       "tags": [
         "Terraform",
@@ -5976,7 +5976,7 @@
     },
     "shannon-number-chess-game-tree": {
       "title": "Shannon's Number: Why Chess Is 'Uncomputable' and Why Computers Beat Us Anyway",
-      "date": "2027-02-25",
+      "date": "2026-04-11",
       "category": "curiosities",
       "tags": [
         "Mathematics",
@@ -6015,7 +6015,7 @@
     },
     "mcp-server-nl-to-powerbi-dashboard": {
       "title": "Designing an MCP Server That Turns Natural Language into Power BI Dashboards",
-      "date": "2027-02-18",
+      "date": "2026-04-11",
       "category": "field-notes",
       "tags": [
         "MCP",
@@ -6058,7 +6058,7 @@
     },
     "kubernetes-minimum-subset-ml": {
       "title": "Kubernetes for ML Engineers: The Minimum Subset You Actually Need",
-      "date": "2027-02-11",
+      "date": "2026-04-11",
       "category": "field-notes",
       "tags": [
         "Kubernetes",
@@ -6101,7 +6101,7 @@
     },
     "multimodal-embeddings-metric-problem": {
       "title": "Multimodal Embeddings: One Vector Space for Everything, and the Metric Problem Nobody Talks About",
-      "date": "2027-02-04",
+      "date": "2026-04-11",
       "category": "field-notes",
       "tags": [
         "Embeddings",
@@ -6144,7 +6144,7 @@
     },
     "bash-daily-driver-ml-engineer": {
       "title": "Bash as a Daily Driver: The Subset an ML Engineer Actually Uses",
-      "date": "2027-01-28",
+      "date": "2026-04-11",
       "category": "field-notes",
       "tags": [
         "Bash",
@@ -6183,7 +6183,7 @@
     },
     "llm-caching-four-layers": {
       "title": "Caching in LLM Systems: Four Layers That Actually Move the Needle",
-      "date": "2027-01-21",
+      "date": "2026-04-11",
       "category": "field-notes",
       "tags": [
         "Caching",
@@ -6226,7 +6226,7 @@
     },
     "production-llm-agents-patterns": {
       "title": "Production LLM Agents: Patterns That Survive Contact With Users",
-      "date": "2027-01-14",
+      "date": "2026-04-11",
       "category": "field-notes",
       "tags": [
         "Agents",
@@ -6274,7 +6274,7 @@
     },
     "content-addressable-hash-as-engineering-tool": {
       "title": "The Hash as an Engineering Tool: Content Addressing, Caches, and the Quiet Primitive Behind Modern Systems",
-      "date": "2027-01-07",
+      "date": "2026-04-11",
       "category": "field-notes",
       "tags": [
         "Hashing",
@@ -6317,7 +6317,7 @@
     },
     "emotion-concepts-in-llms": {
       "title": "When Models Feel: Inside Anthropic's Paper on Emotion Concepts in LLMs",
-      "date": "2026-12-31",
+      "date": "2026-04-11",
       "category": "research",
       "tags": [
         "Interpretability",
@@ -6360,7 +6360,7 @@
     },
     "microgpt-reading-karpathy": {
       "title": "Reading microgpt: What Karpathy's 200-Line LLM Teaches You That PyTorch Hides",
-      "date": "2026-12-24",
+      "date": "2026-04-10",
       "category": "research",
       "tags": [
         "Transformers",
@@ -6401,7 +6401,7 @@
     },
     "claude-code-complete-guide": {
       "title": "Claude Code: The Complete Guide to Becoming a Power User of the AI That Codes With You",
-      "date": "2026-12-17",
+      "date": "2026-04-10",
       "category": "field-notes",
       "tags": [
         "Claude Code",
@@ -6446,7 +6446,7 @@
     },
     "git-and-github-complete-guide": {
       "title": "Git and GitHub: The Complete Mental Model for Working with Code",
-      "date": "2026-12-10",
+      "date": "2026-04-10",
       "category": "field-notes",
       "tags": [
         "Git",
@@ -6489,7 +6489,7 @@
     },
     "apache-airflow-orchestration": {
       "title": "Apache Airflow: The Orchestrator That Runs the Data World",
-      "date": "2026-12-03",
+      "date": "2026-04-10",
       "category": "field-notes",
       "tags": [
         "Apache Airflow",
@@ -6532,7 +6532,7 @@
     },
     "fine-tuning-embeddings": {
       "title": "Fine-Tuning Embeddings: What You Gain, What You Need, and How to Actually Do It",
-      "date": "2026-11-26",
+      "date": "2026-04-10",
       "category": "field-notes",
       "tags": [
         "Embeddings",
@@ -6575,7 +6575,7 @@
     },
     "mamba-selective-state-spaces": {
       "title": "Mamba: The Paper That Asked If Attention Was Really All You Need",
-      "date": "2026-11-19",
+      "date": "2026-04-10",
       "category": "research",
       "tags": [
         "State Space Models",
@@ -6618,7 +6618,7 @@
     },
     "elevenlabs-voice-ai-engineering": {
       "title": "ElevenLabs in Production: How Neural Voice Synthesis Actually Works",
-      "date": "2026-11-12",
+      "date": "2026-04-10",
       "category": "field-notes",
       "tags": [
         "Voice AI",
@@ -6661,7 +6661,7 @@
     },
     "knowledge-base-curation": {
       "title": "Curating Knowledge Bases: The Unglamorous Work That Makes RAG Actually Work",
-      "date": "2026-11-05",
+      "date": "2026-04-10",
       "category": "field-notes",
       "tags": [
         "Knowledge Bases",
@@ -6704,7 +6704,7 @@
     },
     "knowledge-graphs-practice": {
       "title": "Knowledge Graphs in Practice: From Documents to Queryable Intelligence",
-      "date": "2026-10-29",
+      "date": "2026-04-10",
       "category": "field-notes",
       "tags": [
         "Knowledge Graphs",
@@ -6752,7 +6752,7 @@
     },
     "enterprise-ai-platform-selection": {
       "title": "Enterprise AI Stack: A Decision Framework That Outlasts the Hype Cycle",
-      "date": "2026-10-22",
+      "date": "2026-04-10",
       "category": "field-notes",
       "tags": [
         "Enterprise AI",
@@ -6795,7 +6795,7 @@
     },
     "ontologies-building-knowledge-bases": {
       "title": "Ontologies: The Blueprint Behind Every Knowledge Base That Actually Works",
-      "date": "2026-10-15",
+      "date": "2026-04-10",
       "category": "field-notes",
       "tags": [
         "Ontologies",
@@ -6842,7 +6842,7 @@
     },
     "data-silos-breaking-information-barriers": {
       "title": "Data Silos: The Silent Tax on Every Decision Your Company Makes",
-      "date": "2026-10-08",
+      "date": "2026-04-07",
       "category": "field-notes",
       "tags": [
         "Data Engineering",
@@ -6885,7 +6885,7 @@
     },
     "dama-dmbok-data-governance": {
       "title": "DAMA DMBOK: The Data Governance Framework Every Data Engineer Should Know",
-      "date": "2026-09-08",
+      "date": "2026-04-07",
       "category": "field-notes",
       "tags": [
         "Data Governance",
@@ -6928,7 +6928,7 @@
     },
     "apache-spark-ecosystem-guide": {
       "title": "Apache Spark: From a PhD Paper to the Backbone of the Modern Data Stack",
-      "date": "2026-09-01",
+      "date": "2026-04-06",
       "category": "field-notes",
       "tags": [
         "Apache Spark",
@@ -6971,7 +6971,7 @@
     },
     "dataiku-enterprise-data-ai-ecosystem": {
       "title": "Dataiku and the Enterprise AI Ecosystem: What Platforms Solve, What They Don't, and When to Use One",
-      "date": "2026-08-25",
+      "date": "2026-04-06",
       "category": "field-notes",
       "tags": [
         "Enterprise AI",
@@ -7014,7 +7014,7 @@
     },
     "document-processing-ocr-layout": {
       "title": "Document Processing: OCR, Layout Detection, and the Path to Clean Text",
-      "date": "2026-08-18",
+      "date": "2026-04-05",
       "category": "field-notes",
       "tags": [
         "Document Processing",
@@ -7057,7 +7057,7 @@
     },
     "llm-as-a-judge": {
       "title": "LLM as a Judge: Using Language Models to Evaluate Language Models",
-      "date": "2026-08-11",
+      "date": "2026-04-04",
       "category": "research",
       "tags": [
         "Evaluation",
@@ -7100,7 +7100,7 @@
     },
     "ai-poc-enterprise-evaluation": {
       "title": "Enterprise AI PoCs: From Vendor Demos to Decisions You Can Defend",
-      "date": "2026-08-04",
+      "date": "2026-04-04",
       "category": "field-notes",
       "tags": [
         "Enterprise AI",
@@ -7143,7 +7143,7 @@
     },
     "mcp-production-enterprise": {
       "title": "Building Enterprise MCP Servers: From Prototype to Production",
-      "date": "2026-07-28",
+      "date": "2026-04-04",
       "category": "field-notes",
       "tags": [
         "MCP",
@@ -7189,7 +7189,7 @@
     },
     "fourier-transform": {
       "title": "The Fourier Transform: Every Signal Is a Sum of Sine Waves",
-      "date": "2026-07-21",
+      "date": "2026-04-04",
       "category": "curiosities",
       "tags": [
         "Mathematics",
@@ -7230,7 +7230,7 @@
     },
     "pytorch-tensorflow-deep-learning-frameworks": {
       "title": "PyTorch, TensorFlow, and JAX: The Deep Learning Framework Landscape in 2026",
-      "date": "2026-07-14",
+      "date": "2026-04-04",
       "category": "field-notes",
       "tags": [
         "PyTorch",
@@ -7271,7 +7271,7 @@
     },
     "software-engineering-classics": {
       "title": "The Books That Shaped Software: Clean Code, Design Patterns, and Architecture",
-      "date": "2026-07-07",
+      "date": "2026-04-04",
       "category": "field-notes",
       "tags": [
         "Software Engineering",
@@ -7308,7 +7308,7 @@
     },
     "llamaindex-langchain-llm-frameworks": {
       "title": "LlamaIndex vs LangChain: Choosing Your LLM Framework in 2026",
-      "date": "2026-06-30",
+      "date": "2026-04-04",
       "category": "field-notes",
       "tags": [
         "LlamaIndex",
@@ -7351,7 +7351,7 @@
     },
     "local-llm-inference-tools": {
       "title": "The AI Engineer's Inference Toolkit: Ollama, vLLM, LM Studio, and Docker",
-      "date": "2026-06-23",
+      "date": "2026-04-04",
       "category": "field-notes",
       "tags": [
         "LLM Serving",
@@ -7394,7 +7394,7 @@
     },
     "rlhf-dpo-alignment": {
       "title": "RLHF, DPO, and the Art of Teaching Models to Behave",
-      "date": "2026-06-16",
+      "date": "2026-04-04",
       "category": "field-notes",
       "tags": [
         "RLHF",
@@ -7437,7 +7437,7 @@
     },
     "fine-tuning-gemma4-lora-qlora": {
       "title": "Fine-tuning Gemma 4: When Prompting Isn't Enough",
-      "date": "2026-06-09",
+      "date": "2026-04-04",
       "category": "field-notes",
       "tags": [
         "Fine-Tuning",
@@ -7480,7 +7480,7 @@
     },
     "lakehouse-architecture": {
       "title": "Lakehouse Architecture: How Open Table Formats Fixed the Data Lake's Original Sin",
-      "date": "2026-06-02",
+      "date": "2026-04-04",
       "category": "field-notes",
       "tags": [
         "Data Engineering",
@@ -7523,7 +7523,7 @@
     },
     "dbt-analytics-engineering": {
       "title": "dbt: The Analytics Engineering Tool That Turned SQL into Software",
-      "date": "2026-05-26",
+      "date": "2026-04-04",
       "category": "field-notes",
       "tags": [
         "dbt",
@@ -7566,7 +7566,7 @@
     },
     "dimensional-modeling-kimball": {
       "title": "Dimensional Modeling: The Kimball Method for Analytical Data Warehouses",
-      "date": "2026-05-19",
+      "date": "2026-04-04",
       "category": "field-notes",
       "tags": [
         "Data Engineering",
@@ -7609,7 +7609,7 @@
     },
     "sql-pandas-pyspark-duckdb": {
       "title": "SQL, Pandas, PySpark, and DuckDB: The Data Engineer's Complete Reference",
-      "date": "2026-05-12",
+      "date": "2026-04-02",
       "category": "field-notes",
       "tags": [
         "SQL",
@@ -7652,7 +7652,7 @@
     },
     "data-engineering-fundamentals": {
       "title": "Data Engineering Fundamentals: The Mental Model Every Engineer Needs",
-      "date": "2026-05-05",
+      "date": "2026-04-02",
       "category": "field-notes",
       "tags": [
         "Data Engineering",
@@ -7695,7 +7695,7 @@
     },
     "gcp-ai-stack-vertex-alloydb-knowledge-pipeline": {
       "title": "GCP AI Stack: Vertex AI, AlloyDB, and the Cloud-Native Knowledge Pipeline",
-      "date": "2026-04-25",
+      "date": "2026-04-01",
       "category": "field-notes",
       "tags": [
         "GCP",
@@ -7742,7 +7742,7 @@
     },
     "enterprise-knowledge-bases": {
       "title": "Enterprise Knowledge Bases: From RAG Pipelines to Agent-Ready Context Engines",
-      "date": "2026-04-21",
+      "date": "2026-04-01",
       "category": "field-notes",
       "tags": [
         "Knowledge Bases",
@@ -7787,7 +7787,7 @@
     },
     "ragas-evaluating-rag": {
       "title": "RAGAS: Evaluating RAG End-to-End",
-      "date": "2026-04-14",
+      "date": "2026-04-01",
       "category": "field-notes",
       "tags": [
         "RAG",
@@ -7835,7 +7835,7 @@
     },
     "langgraph-multi-agent-workflows": {
       "title": "LangGraph: Orchestrating Multi-Agent Workflows",
-      "date": "2026-04-10",
+      "date": "2026-03-28",
       "category": "field-notes",
       "tags": [
         "LangGraph",
@@ -7878,7 +7878,7 @@
     },
     "text-to-sql": {
       "title": "Text-to-SQL: Bridging Natural Language and Structured Data",
-      "date": "2026-04-06",
+      "date": "2026-03-28",
       "category": "field-notes",
       "tags": [
         "Text-to-SQL",
@@ -7921,7 +7921,7 @@
     },
     "mteb-embedding-benchmarks": {
       "title": "MTEB: Choosing the Right Embedding Model for Your Task",
-      "date": "2026-04-04",
+      "date": "2026-03-28",
       "category": "field-notes",
       "tags": [
         "Benchmarks",
@@ -7964,7 +7964,7 @@
     },
     "llm-benchmarks": {
       "title": "LLM Benchmarks: A Field Guide to Reading the Leaderboards",
-      "date": "2026-04-02",
+      "date": "2026-03-28",
       "category": "field-notes",
       "tags": [
         "Benchmarks",
@@ -7992,148 +7992,6 @@
         "nlp",
         "deep learning",
         "research papers"
-      ],
-      "prereqs": [],
-      "teaches": [],
-      "tech": [],
-      "depth": "deep",
-      "audio_available": [
-        "en",
-        "es"
-      ],
-      "augmented": false
-    },
-    "rag-advanced-patterns": {
-      "title": "Advanced RAG: From Naive Retrieval to Systems That Actually Work",
-      "date": "2026-03-30",
-      "category": "field-notes",
-      "tags": [
-        "RAG",
-        "LangChain",
-        "LlamaIndex",
-        "GraphRAG",
-        "Agentic AI",
-        "NLP",
-        "Production ML",
-        "MLOps",
-        "LLMs",
-        "Agents",
-        "Knowledge Engineering"
-      ],
-      "excerpt": "Naive RAG — chunk documents, embed them, retrieve the top-k, stuff into the prompt — works in demos. In production, it fails in predictable, fixable ways. This post covers the patterns that separate brittle prototypes from reliable systems: query transformation, advanced retrieval strategies, re-ranking, agentic RAG, GraphRAG, and how to decide when RAG is the wrong answer entirely.",
-      "url": "https://juanlara18.github.io/portfolio/blog/field-notes/rag-advanced-patterns/",
-      "source_path": "front/public/blog/posts/field-notes/rag-advanced-patterns.md",
-      "reading_minutes": 30,
-      "word_count": 7500,
-      "concepts": [
-        "hybrid retrieval",
-        "reranking",
-        "query rewriting",
-        "multi-vector retrieval",
-        "parent-child chunking"
-      ],
-      "prereqs": [
-        "rag-retrieval-augmented-generation",
-        "rag-building-production-systems"
-      ],
-      "teaches": [
-        "combine BM25 with dense vectors",
-        "rerank with cross-encoders",
-        "rewrite queries",
-        "parent-child chunking"
-      ],
-      "tech": [
-        "langchain",
-        "llamaindex"
-      ],
-      "depth": "deep",
-      "audio_available": [
-        "en",
-        "es"
-      ],
-      "augmented": true
-    },
-    "rag-building-production-systems": {
-      "title": "Building RAG Systems: Pipelines, Chunking, and Vector Search",
-      "date": "2026-03-29",
-      "category": "field-notes",
-      "tags": [
-        "RAG",
-        "Vector Databases",
-        "Embeddings",
-        "LangChain",
-        "LlamaIndex",
-        "NLP",
-        "Production ML",
-        "MLOps",
-        "Information Retrieval",
-        "Chunking",
-        "Data Pipelines"
-      ],
-      "excerpt": "A language model that can look things up is more useful than one that can't. But building a RAG system that actually works in production requires understanding dozens of decisions that the research paper glossed over: how to split documents, which embeddings to use, which vector database to run, how to retrieve well. This is the complete practical guide to the first half of the RAG stack.",
-      "url": "https://juanlara18.github.io/portfolio/blog/field-notes/rag-building-production-systems/",
-      "source_path": "front/public/blog/posts/field-notes/rag-building-production-systems.md",
-      "reading_minutes": 28,
-      "word_count": 7000,
-      "concepts": [
-        "chunking",
-        "ingestion pipeline",
-        "embedding model selection",
-        "evaluation harness"
-      ],
-      "prereqs": [
-        "rag-retrieval-augmented-generation",
-        "embeddings-geometry-of-meaning"
-      ],
-      "teaches": [
-        "design a chunker",
-        "build an ingestion pipeline",
-        "pick an embedding model",
-        "set up an eval harness"
-      ],
-      "tech": [
-        "langchain",
-        "llamaindex"
-      ],
-      "depth": "deep",
-      "audio_available": [
-        "en",
-        "es"
-      ],
-      "augmented": true
-    },
-    "rag-retrieval-augmented-generation": {
-      "title": "RAG: How Language Models Learned to Look Things Up",
-      "date": "2026-03-29",
-      "category": "research",
-      "tags": [
-        "RAG",
-        "Deep Learning",
-        "NLP",
-        "Information Retrieval",
-        "Research Papers",
-        "Language Models",
-        "Knowledge Bases",
-        "LLMs",
-        "Embeddings",
-        "Vector Databases"
-      ],
-      "excerpt": "Language models are powerful but trapped. They know only what they saw during training—a snapshot of the world that freezes the moment training ends. RAG broke this constraint. By combining a neural retriever with a neural generator, it gave language models the ability to consult external knowledge at inference time. This is the story of the original paper, the idea it introduced, and why it changed how we think about what language models can be.",
-      "url": "https://juanlara18.github.io/portfolio/blog/research/rag-retrieval-augmented-generation/",
-      "source_path": "front/public/blog/posts/research/rag-retrieval-augmented-generation.md",
-      "reading_minutes": 30,
-      "word_count": 7500,
-      "concepts": [
-        "rag",
-        "deep learning",
-        "nlp",
-        "information retrieval",
-        "research papers",
-        "language models",
-        "knowledge bases",
-        "llms",
-        "embeddings",
-        "vector databases"
       ],
       "prereqs": [],
       "teaches": [],
@@ -8188,9 +8046,151 @@
       ],
       "augmented": false
     },
+    "rag-advanced-patterns": {
+      "title": "Advanced RAG: From Naive Retrieval to Systems That Actually Work",
+      "date": "2026-03-26",
+      "category": "field-notes",
+      "tags": [
+        "RAG",
+        "LangChain",
+        "LlamaIndex",
+        "GraphRAG",
+        "Agentic AI",
+        "NLP",
+        "Production ML",
+        "MLOps",
+        "LLMs",
+        "Agents",
+        "Knowledge Engineering"
+      ],
+      "excerpt": "Naive RAG — chunk documents, embed them, retrieve the top-k, stuff into the prompt — works in demos. In production, it fails in predictable, fixable ways. This post covers the patterns that separate brittle prototypes from reliable systems: query transformation, advanced retrieval strategies, re-ranking, agentic RAG, GraphRAG, and how to decide when RAG is the wrong answer entirely.",
+      "url": "https://juanlara18.github.io/portfolio/blog/field-notes/rag-advanced-patterns/",
+      "source_path": "front/public/blog/posts/field-notes/rag-advanced-patterns.md",
+      "reading_minutes": 30,
+      "word_count": 7500,
+      "concepts": [
+        "hybrid retrieval",
+        "reranking",
+        "query rewriting",
+        "multi-vector retrieval",
+        "parent-child chunking"
+      ],
+      "prereqs": [
+        "rag-retrieval-augmented-generation",
+        "rag-building-production-systems"
+      ],
+      "teaches": [
+        "combine BM25 with dense vectors",
+        "rerank with cross-encoders",
+        "rewrite queries",
+        "parent-child chunking"
+      ],
+      "tech": [
+        "langchain",
+        "llamaindex"
+      ],
+      "depth": "deep",
+      "audio_available": [
+        "en",
+        "es"
+      ],
+      "augmented": true
+    },
+    "rag-retrieval-augmented-generation": {
+      "title": "RAG: How Language Models Learned to Look Things Up",
+      "date": "2026-03-26",
+      "category": "research",
+      "tags": [
+        "RAG",
+        "Deep Learning",
+        "NLP",
+        "Information Retrieval",
+        "Research Papers",
+        "Language Models",
+        "Knowledge Bases",
+        "LLMs",
+        "Embeddings",
+        "Vector Databases"
+      ],
+      "excerpt": "Language models are powerful but trapped. They know only what they saw during training—a snapshot of the world that freezes the moment training ends. RAG broke this constraint. By combining a neural retriever with a neural generator, it gave language models the ability to consult external knowledge at inference time. This is the story of the original paper, the idea it introduced, and why it changed how we think about what language models can be.",
+      "url": "https://juanlara18.github.io/portfolio/blog/research/rag-retrieval-augmented-generation/",
+      "source_path": "front/public/blog/posts/research/rag-retrieval-augmented-generation.md",
+      "reading_minutes": 30,
+      "word_count": 7500,
+      "concepts": [
+        "rag",
+        "deep learning",
+        "nlp",
+        "information retrieval",
+        "research papers",
+        "language models",
+        "knowledge bases",
+        "llms",
+        "embeddings",
+        "vector databases"
+      ],
+      "prereqs": [],
+      "teaches": [],
+      "tech": [],
+      "depth": "deep",
+      "audio_available": [
+        "en",
+        "es"
+      ],
+      "augmented": false
+    },
+    "rag-building-production-systems": {
+      "title": "Building RAG Systems: Pipelines, Chunking, and Vector Search",
+      "date": "2026-03-26",
+      "category": "field-notes",
+      "tags": [
+        "RAG",
+        "Vector Databases",
+        "Embeddings",
+        "LangChain",
+        "LlamaIndex",
+        "NLP",
+        "Production ML",
+        "MLOps",
+        "Information Retrieval",
+        "Chunking",
+        "Data Pipelines"
+      ],
+      "excerpt": "A language model that can look things up is more useful than one that can't. But building a RAG system that actually works in production requires understanding dozens of decisions that the research paper glossed over: how to split documents, which embeddings to use, which vector database to run, how to retrieve well. This is the complete practical guide to the first half of the RAG stack.",
+      "url": "https://juanlara18.github.io/portfolio/blog/field-notes/rag-building-production-systems/",
+      "source_path": "front/public/blog/posts/field-notes/rag-building-production-systems.md",
+      "reading_minutes": 28,
+      "word_count": 7000,
+      "concepts": [
+        "chunking",
+        "ingestion pipeline",
+        "embedding model selection",
+        "evaluation harness"
+      ],
+      "prereqs": [
+        "rag-retrieval-augmented-generation",
+        "embeddings-geometry-of-meaning"
+      ],
+      "teaches": [
+        "design a chunker",
+        "build an ingestion pipeline",
+        "pick an embedding model",
+        "set up an eval harness"
+      ],
+      "tech": [
+        "langchain",
+        "llamaindex"
+      ],
+      "depth": "deep",
+      "audio_available": [
+        "en",
+        "es"
+      ],
+      "augmented": true
+    },
     "scaling-laws-neural-language-models": {
       "title": "Scaling Laws: The Equations That Predicted the Future of AI",
-      "date": "2026-03-28",
+      "date": "2026-03-26",
       "category": "research",
       "tags": [
         "Scaling Laws",
@@ -8274,47 +8274,6 @@
       ],
       "augmented": false
     },
-    "experiment-tracking-mlops": {
-      "title": "Experiment Tracking in MLOps: Never Lose a Good Run Again",
-      "date": "2026-03-25",
-      "category": "field-notes",
-      "tags": [
-        "MLOps",
-        "Experiment Tracking",
-        "MLflow",
-        "Weights & Biases",
-        "Machine Learning",
-        "Reproducibility",
-        "Production ML",
-        "Best Practices",
-        "Deep Learning"
-      ],
-      "excerpt": "Every ML engineer has had the same nightmare: a model that performed brilliantly last week, and no record of how to reproduce it. Experiment tracking is the discipline that makes that nightmare impossible. This is the complete guide—from what needs to be tracked and why, to deep dives into MLflow, Weights & Biases, Trackio, Neptune, and DVC, with production-grade patterns for teams that need to move fast without losing their work.",
-      "url": "https://juanlara18.github.io/portfolio/blog/field-notes/experiment-tracking-mlops/",
-      "source_path": "front/public/blog/posts/field-notes/experiment-tracking-mlops.md",
-      "reading_minutes": 28,
-      "word_count": 7000,
-      "concepts": [
-        "mlops",
-        "experiment tracking",
-        "mlflow",
-        "weights & biases",
-        "machine learning",
-        "reproducibility",
-        "production ml",
-        "best practices",
-        "deep learning"
-      ],
-      "prereqs": [],
-      "teaches": [],
-      "tech": [],
-      "depth": "deep",
-      "audio_available": [
-        "en",
-        "es"
-      ],
-      "augmented": false
-    },
     "bert-pre-training-bidirectional-transformers": {
       "title": "BERT: How Machines Learned to Read in Both Directions",
       "date": "2026-03-25",
@@ -8358,9 +8317,50 @@
       ],
       "augmented": false
     },
+    "experiment-tracking-mlops": {
+      "title": "Experiment Tracking in MLOps: Never Lose a Good Run Again",
+      "date": "2026-03-25",
+      "category": "field-notes",
+      "tags": [
+        "MLOps",
+        "Experiment Tracking",
+        "MLflow",
+        "Weights & Biases",
+        "Machine Learning",
+        "Reproducibility",
+        "Production ML",
+        "Best Practices",
+        "Deep Learning"
+      ],
+      "excerpt": "Every ML engineer has had the same nightmare: a model that performed brilliantly last week, and no record of how to reproduce it. Experiment tracking is the discipline that makes that nightmare impossible. This is the complete guide—from what needs to be tracked and why, to deep dives into MLflow, Weights & Biases, Trackio, Neptune, and DVC, with production-grade patterns for teams that need to move fast without losing their work.",
+      "url": "https://juanlara18.github.io/portfolio/blog/field-notes/experiment-tracking-mlops/",
+      "source_path": "front/public/blog/posts/field-notes/experiment-tracking-mlops.md",
+      "reading_minutes": 28,
+      "word_count": 7000,
+      "concepts": [
+        "mlops",
+        "experiment tracking",
+        "mlflow",
+        "weights & biases",
+        "machine learning",
+        "reproducibility",
+        "production ml",
+        "best practices",
+        "deep learning"
+      ],
+      "prereqs": [],
+      "teaches": [],
+      "tech": [],
+      "depth": "deep",
+      "audio_available": [
+        "en",
+        "es"
+      ],
+      "augmented": false
+    },
     "collatz-conjecture": {
       "title": "The Collatz Conjecture: The Simplest Problem No One Can Solve",
-      "date": "2026-02-28",
+      "date": "2026-02-24",
       "category": "curiosities",
       "tags": [
         "Mathematics",
@@ -8386,45 +8386,6 @@
         "algorithms",
         "computer science",
         "simulation"
-      ],
-      "prereqs": [],
-      "teaches": [],
-      "tech": [],
-      "depth": "deep",
-      "audio_available": [
-        "en",
-        "es"
-      ],
-      "augmented": false
-    },
-    "godels-incompleteness-theorems": {
-      "title": "Gödel's Incompleteness Theorems: The Day Mathematics Discovered Its Own Limits",
-      "date": "2026-02-24",
-      "category": "curiosities",
-      "tags": [
-        "Mathematics",
-        "Logic",
-        "Formal Systems",
-        "Computability",
-        "Set Theory",
-        "Foundations of Mathematics",
-        "Computer Science",
-        "Algorithms"
-      ],
-      "excerpt": "In 1931, a 25-year-old Austrian logician proved that mathematics cannot fully know itself. Kurt Gödel showed that any consistent formal system powerful enough to express arithmetic contains true statements that it can never prove. This is the story of that proof, the machinery behind it, and why its consequences still reverberate through mathematics, computer science, and philosophy.",
-      "url": "https://juanlara18.github.io/portfolio/blog/curiosities/godels-incompleteness-theorems/",
-      "source_path": "front/public/blog/posts/curiosities/godels-incompleteness-theorems.md",
-      "reading_minutes": 35,
-      "word_count": 9500,
-      "concepts": [
-        "mathematics",
-        "logic",
-        "formal systems",
-        "computability",
-        "set theory",
-        "foundations of mathematics",
-        "computer science",
-        "algorithms"
       ],
       "prereqs": [],
       "teaches": [],
@@ -8464,6 +8425,45 @@
         "algorithms",
         "linux",
         "performance"
+      ],
+      "prereqs": [],
+      "teaches": [],
+      "tech": [],
+      "depth": "deep",
+      "audio_available": [
+        "en",
+        "es"
+      ],
+      "augmented": false
+    },
+    "godels-incompleteness-theorems": {
+      "title": "Gödel's Incompleteness Theorems: The Day Mathematics Discovered Its Own Limits",
+      "date": "2026-02-24",
+      "category": "curiosities",
+      "tags": [
+        "Mathematics",
+        "Logic",
+        "Formal Systems",
+        "Computability",
+        "Set Theory",
+        "Foundations of Mathematics",
+        "Computer Science",
+        "Algorithms"
+      ],
+      "excerpt": "In 1931, a 25-year-old Austrian logician proved that mathematics cannot fully know itself. Kurt Gödel showed that any consistent formal system powerful enough to express arithmetic contains true statements that it can never prove. This is the story of that proof, the machinery behind it, and why its consequences still reverberate through mathematics, computer science, and philosophy.",
+      "url": "https://juanlara18.github.io/portfolio/blog/curiosities/godels-incompleteness-theorems/",
+      "source_path": "front/public/blog/posts/curiosities/godels-incompleteness-theorems.md",
+      "reading_minutes": 35,
+      "word_count": 9500,
+      "concepts": [
+        "mathematics",
+        "logic",
+        "formal systems",
+        "computability",
+        "set theory",
+        "foundations of mathematics",
+        "computer science",
+        "algorithms"
       ],
       "prereqs": [],
       "teaches": [],
@@ -8518,7 +8518,7 @@
     },
     "docker-for-ml-engineers": {
       "title": "Docker for Machine Learning Engineers: From 'Works on My Machine' to Works Everywhere",
-      "date": "2026-02-13",
+      "date": "2026-02-12",
       "category": "field-notes",
       "tags": [
         "Docker",
@@ -8603,7 +8603,7 @@
     },
     "reinforcement-learning-in-practice": {
       "title": "Reinforcement Learning in Practice: The Engineering That Makes It Work",
-      "date": "2026-02-07",
+      "date": "2026-02-05",
       "category": "field-notes",
       "tags": [
         "Reinforcement Learning",
@@ -8687,7 +8687,7 @@
     },
     "ml-libraries-under-the-hood": {
       "title": "Machine Learning Libraries Under the Hood: The Definitive Deep Dive",
-      "date": "2026-01-10",
+      "date": "2025-12-28",
       "category": "field-notes",
       "tags": [
         "Python",
@@ -8730,7 +8730,7 @@
     },
     "cloud-ml-infrastructure": {
       "title": "Cloud Infrastructure for Machine Learning: From Local to Global Scale",
-      "date": "2025-12-31",
+      "date": "2025-12-28",
       "category": "field-notes",
       "tags": [
         "Cloud Computing",
@@ -9023,43 +9023,6 @@
       ],
       "augmented": false
     },
-    "sum-of-naturals-minus-one-twelfth": {
-      "title": "1+2+3+4+... = -1/12: From Magic Trick to Deep Truth",
-      "date": "2025-10-22",
-      "category": "curiosities",
-      "tags": [
-        "Mathematics",
-        "Number Theory",
-        "Complex Analysis",
-        "Series",
-        "Foundations of Mathematics",
-        "Deep Learning",
-        "Neural Network Theory"
-      ],
-      "excerpt": "A viral equation that seems impossible. Then the revelation: it's a glimpse into how mathematics transcends intuition. The journey from viral paradox to zeta function truth.",
-      "url": "https://juanlara18.github.io/portfolio/blog/curiosities/sum-of-naturals-minus-one-twelfth/",
-      "source_path": "front/public/blog/posts/curiosities/sum-of-naturals-minus-one-twelfth.md",
-      "reading_minutes": 15,
-      "word_count": 2924,
-      "concepts": [
-        "mathematics",
-        "number theory",
-        "complex analysis",
-        "series",
-        "foundations of mathematics",
-        "deep learning",
-        "neural network theory"
-      ],
-      "prereqs": [],
-      "teaches": [],
-      "tech": [],
-      "depth": "working",
-      "audio_available": [
-        "en",
-        "es"
-      ],
-      "augmented": false
-    },
     "embeddings-geometry-of-meaning": {
       "title": "Embeddings: The Geometry of Meaning",
       "date": "2025-10-22",
@@ -9101,9 +9064,46 @@
       ],
       "augmented": true
     },
+    "sum-of-naturals-minus-one-twelfth": {
+      "title": "1+2+3+4+... = -1/12: From Magic Trick to Deep Truth",
+      "date": "2025-10-22",
+      "category": "curiosities",
+      "tags": [
+        "Mathematics",
+        "Number Theory",
+        "Complex Analysis",
+        "Series",
+        "Foundations of Mathematics",
+        "Deep Learning",
+        "Neural Network Theory"
+      ],
+      "excerpt": "A viral equation that seems impossible. Then the revelation: it's a glimpse into how mathematics transcends intuition. The journey from viral paradox to zeta function truth.",
+      "url": "https://juanlara18.github.io/portfolio/blog/curiosities/sum-of-naturals-minus-one-twelfth/",
+      "source_path": "front/public/blog/posts/curiosities/sum-of-naturals-minus-one-twelfth.md",
+      "reading_minutes": 15,
+      "word_count": 2924,
+      "concepts": [
+        "mathematics",
+        "number theory",
+        "complex analysis",
+        "series",
+        "foundations of mathematics",
+        "deep learning",
+        "neural network theory"
+      ],
+      "prereqs": [],
+      "teaches": [],
+      "tech": [],
+      "depth": "working",
+      "audio_available": [
+        "en",
+        "es"
+      ],
+      "augmented": false
+    },
     "tetris-np-complete": {
       "title": "Tetris Is NP-Complete: The Hardest Problem Hiding in Plain Sight",
-      "date": "2025-08-23T00:00:00.000Z",
+      "date": "2025-05-26",
       "category": "curiosities",
       "tags": [
         "Mathematics",
@@ -17724,6 +17724,12 @@
         "depth": "deep"
       }
     ],
+    "bert": [
+      {
+        "slug": "bert-pre-training-bidirectional-transformers",
+        "depth": "deep"
+      }
+    ],
     "experiment tracking": [
       {
         "slug": "experiment-tracking-mlops",
@@ -17753,12 +17759,6 @@
       },
       {
         "slug": "structuring-ml-projects",
-        "depth": "deep"
-      }
-    ],
-    "bert": [
-      {
-        "slug": "bert-pre-training-bidirectional-transformers",
         "depth": "deep"
       }
     ],
@@ -20748,6 +20748,9 @@
     "T5": [
       "t5-text-to-text-transfer-transformer"
     ],
+    "BERT": [
+      "bert-pre-training-bidirectional-transformers"
+    ],
     "Experiment Tracking": [
       "experiment-tracking-mlops"
     ],
@@ -20761,9 +20764,6 @@
       "docker-for-ml-engineers",
       "experiment-tracking-mlops",
       "structuring-ml-projects"
-    ],
-    "BERT": [
-      "bert-pre-training-bidirectional-transformers"
     ],
     "Dynamical Systems": [
       "collatz-conjecture"

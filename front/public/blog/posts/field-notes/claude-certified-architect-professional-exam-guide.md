@@ -1,6 +1,7 @@
 ---
 title: "The Claude Certified Architect Professional Exam (CCAR-P): A Complete Study Guide"
-date: "2028-05-04"
+date: "2026-07-12"
+dayOrder: 3
 excerpt: "The Professional Architect certification is the hardest credential in Anthropic's track: seven domains, 63 scenario questions, and almost no code. This guide teaches the architecture reasoning, governance frameworks, and lifecycle discipline the exam actually tests, from someone who does this work in a regulated bank."
 tags: ["Anthropic", "Certifications", "LLMs", "Agents", "Agentic AI", "AI Governance", "Evaluation", "Enterprise AI", "Production ML", "Best Practices", "MLOps", "Data Architecture"]
 headerImage: "/blog/headers/anthropic-wordmark-header.jpg"

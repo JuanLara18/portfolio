@@ -1,6 +1,7 @@
 ---
 title: "Modeling a Graph That Survives Production"
-date: "2029-04-12"
+date: "2026-11-29"
+dayOrder: 2
 excerpt: "Graph models rarely fail in production for exotic reasons. They fail because a category became a node, a MERGE had no constraint behind it, or history was bolted on after the first audit. This post builds Kestrel Bank's model from its questions and turns it into a contract the database enforces."
 tags: ["Neo4j", "Data Modeling", "Graph Databases", "Knowledge Graphs", "Best Practices", "Data Architecture", "Banking", "Data Quality", "Enterprise Data"]
 headerImage: "/blog/headers/wax-foundation-comb-header.jpg"

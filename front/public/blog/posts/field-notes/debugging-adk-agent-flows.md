@@ -1,6 +1,6 @@
 ---
 title: "Nothing Threw: Debugging Agent Flows in ADK 2.x"
-date: "2028-11-16"
+date: "2026-09-01"
 excerpt: "The hardest agent bugs raise nothing. The stack trace is empty, the run completed, the answer was fluent and wrong. Or the right answer was produced by a sub-agent and never reached the user at all. This is a field guide to debugging flow errors in ADK 2.x: what the framework hides by default, why the event stream is the only ground truth, who actually owns the user-facing turn, and the flow recorder plugin you should write once and never write again."
 tags: ["Google ADK", "Agents", "Agentic AI", "Agent Engineering", "Observability", "Evaluation", "Production ML", "MLOps", "Software Engineering", "AI Engineering", "GCP", "Best Practices"]
 headerImage: "/blog/headers/schlieren-shockwave-header.jpg"

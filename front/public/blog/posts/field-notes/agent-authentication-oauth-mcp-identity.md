@@ -1,6 +1,7 @@
 ---
 title: "Who Is Your Agent? OAuth, MCP Auth, and Identity for AI Agents — the Startup Playbook"
-date: "2028-05-11"
+date: "2026-07-12"
+dayOrder: 4
 excerpt: "AI agents are non-human identities that act with delegated human power, long after the login that granted it. This post — part 1 of a two-part series on agent security — rebuilds OAuth from the agent's point of view, walks through the MCP authorization spec requirement by requirement, and lays out a concrete identity architecture for a five-person startup shipping an agent that touches users' Gmail, Calendar, and CRM."
 tags: ["Agents", "Agentic AI", "AI Engineering", "Security", "Authentication", "OAuth", "MCP", "Protocols", "LLMs", "Production ML", "Best Practices", "APIs"]
 headerImage: "/blog/headers/passport-control-header.jpg"

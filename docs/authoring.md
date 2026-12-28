@@ -21,7 +21,7 @@ front/public/blog/posts/<category>/<slug>.md
 ```yaml
 ---
 title: "Double Descent: Where the Classical Theory Runs Out"
-date: "2029-03-01"
+date: "2026-06-30"
 excerpt: "One to three sentences. Shown on cards, in search results, and as the social preview text."
 tags: ["Statistical Learning Theory", "Machine Learning", "Deep Learning", "Optimization"]
 headerImage: "/blog/headers/mountain-pass-road-header.jpg"
@@ -31,7 +31,8 @@ headerImage: "/blog/headers/mountain-pass-road-header.jpg"
 | Field | Required | Notes |
 |---|---|---|
 | `title` | yes | Also used for the page title and social previews. |
-| `date` | yes | `YYYY-MM-DD`. Orders the feed and is shown to readers. It is a publication slot, not a writing date: never write "as of 2027" in the body. Anchor claims to versions instead ("as of ADK 2.6"). |
+| `date` | yes | `YYYY-MM-DD`. The day the post goes live, never a future one. Orders the feed and is shown to readers. Do not write "as of 2027" in the body: anchor claims to versions instead ("as of ADK 2.6"). |
+| `dayOrder` | no | Position among posts published on the same day (1 is the earliest). |
 | `excerpt` | yes | Without it, the first 160 characters of the body are used. |
 | `tags` | yes | 8 to 12. Tags become subjects of the knowledge graph, so reuse existing names exactly. Check `src/data/blogData.json` before inventing one; a tag used by a single post connects nothing. |
 | `headerImage` | yes | A JPEG under `/blog/headers/`, at least 1200 px wide. It is shown in its own colours, so pick one that differs from its neighbours in the feed. `npm run optimize-images` (part of `sync`) creates its WebP twin. Credit the source in `front/public/blog/headers/ATTRIBUTIONS.md`. |

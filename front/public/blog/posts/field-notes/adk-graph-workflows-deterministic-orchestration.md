@@ -1,6 +1,7 @@
 ---
 title: "Graph Workflows in ADK 2.0: Putting Control Flow Back in Code"
-date: "2028-11-02"
+date: "2026-08-10"
+dayOrder: 1
 excerpt: "ADK 2.0 replaced the agent hierarchy with a graph. Agents, tools and plain functions are all nodes now, edges are written in Python rather than negotiated with a prompt, and every node can choose independently whether a model or a compiler decides what happens next. This is the deep dive on the Workflow runtime: routes, typed data flow, JoinNode fan-in, retries and timeouts, human-in-the-loop pauses, dynamic workflows with automatic checkpointing, and an honest look at where LangGraph still wins."
 tags: ["Google ADK", "Agents", "Agentic AI", "Orchestration", "Multi-Agent", "LangGraph", "AI Engineering", "Production ML", "Software Engineering", "Best Practices", "GCP"]
 headerImage: "/blog/headers/signal-lever-frame-header.jpg"

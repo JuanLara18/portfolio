@@ -1,6 +1,7 @@
 ---
 title: "When the Hypothesis Class Is Infinite: VC Dimension and the Sauer-Shelah Lemma"
-date: "2028-12-21"
+date: "2026-09-02"
+dayOrder: 5
 excerpt: "There are uncountably many linear classifiers in the plane, and the union bound over them proves nothing at all. Yet linear classifiers generalize. The resolution is that cardinality was never the right measure: what matters is how many distinct labelings a class can produce on a finite sample, and that count is either exponential forever or polynomial. There is nothing in between."
 tags: ["Statistical Learning Theory", "Mathematics", "Machine Learning", "Probability", "Statistics", "Research Papers", "Algorithms", "Foundations of Mathematics", "Deep Learning"]
 headerImage: "/blog/headers/cracked-glacier-ice-header.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "The Distribution Has a Shape"
-date: "2029-03-15"
+date: "2026-09-08"
+dayOrder: 2
 excerpt: "Expectation is a projection, covariance is a quadratic form, and information is curvature. Those are the same three geometric operations that read an objective function, applied instead to the data -- and once they land, most of statistics stops being a list of formulas and becomes one picture examined from three sides."
 tags: ["Statistical Learning Theory", "Mathematics", "Probability", "Statistics", "Machine Learning", "Information Theory", "Linear Algebra", "Embeddings", "Algorithms", "Foundations of Mathematics"]
 headerImage: "/blog/headers/sahara-dunes-header.jpg"

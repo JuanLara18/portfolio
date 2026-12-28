@@ -1,6 +1,7 @@
 ---
 title: "The Algorithm Behind Regex: From Patterns to Finite Automata"
-date: "2027-11-04"
+date: "2026-06-08"
+dayOrder: 1
 excerpt: "A regular expression looks like line noise but it is secretly a tiny, beautiful machine. The same pattern can be matched in guaranteed linear time, yet the regex engine shipped with Python, Perl, and JavaScript can grind to a halt for minutes on a 30-character string. This is the story of Thompson's construction, finite automata, and why the most popular regex engines on earth chose the one algorithm that can blow up exponentially."
 tags: ["Algorithms", "Mathematics", "Computer Science", "Computational Complexity", "Search Algorithms", "Formal Systems", "Computability", "Foundations of Mathematics", "Regular Expressions", "Theory of Computation"]
 headerImage: "/blog/headers/diamond-crossing-rails-header.jpg"

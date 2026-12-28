@@ -1,6 +1,7 @@
 ---
 title: "Vector Databases Demystified: From Indexes to Vertex AI Vector Search"
-date: "2027-11-11"
+date: "2026-06-08"
+dayOrder: 2
 excerpt: "You have embeddings. Now you need to find the nearest ones among billions, in milliseconds, without melting your budget. This is the full story of how vector indexes emerge from that one constraint, how the major index families actually work, and how to run a production vector database on Google Cloud with Vertex AI Vector Search."
 tags: ["Vector Databases", "Embeddings", "Information Retrieval", "Algorithms", "RAG", "GCP", "Vertex AI", "Data Architecture", "Production ML", "Cloud Computing", "Search Algorithms"]
 headerImage: "/blog/headers/milky-way-alma-header.jpg"

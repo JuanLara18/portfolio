@@ -29,7 +29,7 @@ for p in data['posts']:
 
 Goals:
 - Know what's already covered so you don't repeat it
-- Find the most recent post date to schedule the new post after it
+- Use today's date for the new post; if others share it, set `dayOrder` to the next number
 - Understand which category fits (field-notes / research / curiosities)
 
 For a lighter-weight view of what the blog already covers by concept/tech, you can also query `knowledge-base/posts.json`:
@@ -90,7 +90,7 @@ This research feeds the **Prerequisites**, **Where to Run**, and **Known Gotchas
 - `research` — paper deep-dives, research-heavy Going Deeper, ~28 min read, less code
 - `curiosities` — math/science narrative, heavy derivations, 4,500–5,500 words
 
-**Date:** most recent post date + 7 days minimum.
+**Date:** today, the day it goes live. Never a future date.
 
 **Slug:** kebab-case, descriptive.
 

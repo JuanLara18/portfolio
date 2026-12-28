@@ -1,6 +1,6 @@
 ---
 title: "The Agent That Remembers You: Continuity Engineering on ADK 2.0 and Gemini Enterprise"
-date: "2028-06-29"
+date: "2026-07-13"
 excerpt: "Hermes and OpenClaw feel alive because they remember and compound. Most production agents feel frozen. Here is how to engineer that continuity into real enterprise agents on ADK 2.0 and the Gemini Enterprise Agent Platform, without reinventing the wheel, with a BI dashboard agent for durable facts and an on-call agent for durable procedures, plus how the same ideas map to LangGraph, the Anthropic and OpenAI SDKs, and Bedrock AgentCore."
 tags: ["Agents", "Agentic AI", "Google ADK", "LLMs", "Production ML", "MLOps", "RAG", "Knowledge Bases", "BigQuery", "Cloud Computing", "Data Engineering", "Best Practices"]
 headerImage: "/blog/headers/card-catalog-header.jpg"

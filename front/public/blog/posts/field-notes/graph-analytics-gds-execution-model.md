@@ -1,6 +1,7 @@
 ---
 title: "Graph Analytics at Scale: The GDS Execution Model"
-date: "2028-08-24"
+date: "2026-08-07"
+dayOrder: 4
 excerpt: "Most engineers meet graph algorithms as textbook pseudocode, then try to run one on a real graph and discover the algorithm was never the hard part. Part 1 of a series on graph analytics in production: why transactional storage is the wrong shape, what CSR actually is, how projections decide both your memory bill and your answer, the five execution modes, and the serverless shift that takes the graph database off the critical path."
 tags: ["Neo4j", "Graph Databases", "Knowledge Graphs", "Algorithms", "Data Engineering", "Production ML", "Graph Theory", "Data Architecture", "Infrastructure", "Best Practices"]
 headerImage: "/blog/headers/foundry-casting-header.jpg"

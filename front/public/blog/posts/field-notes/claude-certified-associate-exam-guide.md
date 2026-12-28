@@ -1,6 +1,7 @@
 ---
 title: "The Claude Certified Associate Exam: A Complete Study Guide for CCAO-F"
-date: "2028-04-20"
+date: "2026-07-12"
+dayOrder: 1
 excerpt: "Anthropic's entry-level certification tests whether you can evaluate Claude's outputs, design workflows around it, and use it responsibly. This is the full study guide: every domain in blueprint order, the actual material behind each one, and how to walk into the exam ready to pass."
 tags: ["Anthropic", "Certifications", "LLMs", "Prompt Engineering", "Evaluation", "AI Governance", "Best Practices", "AI Engineering", "AI Strategy", "Agents"]
 headerImage: "/blog/headers/claude-spark-header.jpg"

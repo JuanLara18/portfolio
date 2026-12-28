@@ -1,6 +1,7 @@
 ---
 title: "Probably Approximately Correct: What It Means to Say a Machine Learned"
-date: "2028-12-14"
+date: "2026-09-02"
+dayOrder: 4
 excerpt: "Before 1984 nobody could state, precisely enough to prove, what it means for an algorithm to have learned something. Valiant gave the definition, and both of its hedges turn out to be forced. This post proves three theorems inside that framework, starting with the cleanest nontrivial result in learning theory: how many examples it takes to learn a rectangle you cannot see."
 tags: ["Statistical Learning Theory", "Mathematics", "Machine Learning", "Probability", "Statistics", "Research Papers", "Algorithms", "Theory of Computation", "Foundations of Mathematics"]
 headerImage: "/blog/headers/farmland-aerial-mosaic-header.jpg"

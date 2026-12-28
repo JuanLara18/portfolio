@@ -1,6 +1,7 @@
 ---
 title: "Sandboxing Agents: microVMs, gVisor, and the Isolation Boundary That Actually Holds"
-date: "2028-10-12"
+date: "2026-08-07"
+dayOrder: 11
 excerpt: "Part 3 of The Agent Platform. When an agent executes code, the container boundary is not enough — namespaces and cgroups were built for resource isolation, not security. This is the engineering guide to microVMs, gVisor, and hardened containers: the mechanism of each, the cold start versus isolation tradeoff, the egress control everyone forgets, and how to match isolation strength to what the agent is actually trusted with."
 tags: ["Agents", "Agentic AI", "Platform Engineering", "Security", "Infrastructure", "Docker", "Kubernetes", "Cloud Computing", "Production ML", "Best Practices"]
 headerImage: "/blog/headers/glovebox-containment-header.jpg"

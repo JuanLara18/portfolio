@@ -1,6 +1,7 @@
 ---
 title: "Ten Things That Look Right in Neo4j and Are Not"
-date: "2029-06-07"
+date: "2026-11-29"
+dayOrder: 10
 excerpt: "Part 10 of Neo4j in the Enterprise. The incidents that hurt a graph in production rarely start with an exotic bug. They start with a choice that looked reasonable: a MERGE, a load balancer, a GRANT, a PageRank on the live cluster. Ten of them, with the evidence from Kestrel Bank and a checklist to run before go live."
 tags: ["Neo4j", "Best Practices", "Graph Databases", "Data Modeling", "Security", "Performance", "GraphRAG", "Knowledge Graphs", "Banking", "Enterprise Data"]
 headerImage: "/blog/headers/pitcher-plant-header.jpg"

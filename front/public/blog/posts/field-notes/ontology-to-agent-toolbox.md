@@ -1,6 +1,7 @@
 ---
 title: "From Ontology to Agent Toolbox: Turning Your Schema Into Tools"
-date: "2027-05-20"
+date: "2026-04-15"
+dayOrder: 1
 excerpt: "An ontology is not just a schema — it is the blueprint that tells you which tools to give your agent. This post walks through three levels of tool granularity, from a monolithic Cypher endpoint to domain-scoped tools derived class-by-class from an OWL ontology, with production-quality Python, guardrails, and role-based access."
 tags: ["Agents", "Agentic AI", "Knowledge Graphs", "Ontologies", "LLMs", "RAG", "Tool Use", "Neo4j", "Production ML", "Software Engineering"]
 headerImage: "/blog/headers/blacksmith-workshop-header.jpg"

@@ -1,6 +1,6 @@
 ---
 title: "Ontology-Grounded RAG: Why Chunks-in-Nodes Matter More Than the Ontology Itself"
-date: "2027-06-03"
+date: "2026-04-16"
 excerpt: "A 2025 paper quietly demolishes the assumption that ontology source is what matters for graph-based RAG. The real lever is whether your nodes carry text chunks — and if they don't, structure alone underperforms naive vector RAG by 40 points."
 tags: ["RAG", "Knowledge Graphs", "Ontologies", "Vector Databases", "Information Retrieval", "LLMs", "Research Papers", "Algorithms", "Neo4j", "Data Engineering"]
 headerImage: "/blog/headers/trellis-roses-header.jpg"

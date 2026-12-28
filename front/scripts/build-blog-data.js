@@ -183,7 +183,8 @@ function buildBlogData() {
 
   console.log(`  audio matched: EN ${matchedEn}/${posts.length}, ES ${matchedEs}/${posts.length}`);
 
-  posts.sort((a, b) => new Date(b.date) - new Date(a.date));
+  // Newest first; `dayOrder` settles posts published on the same day.
+  posts.sort((a, b) => new Date(b.date) - new Date(a.date) || (b.dayOrder || 0) - (a.dayOrder || 0));
 
   const blogData = {
     posts,

@@ -1,6 +1,7 @@
 ---
 title: "No Free Lunch: Every Model Is an Assumption You Already Made"
-date: "2028-12-28"
+date: "2026-09-02"
+dayOrder: 6
 excerpt: "The fundamental theorem of statistical learning says a class is learnable exactly when its VC dimension is finite. The obvious escape is to take a bigger class. A short theorem forbids it. This post proves that theorem, separates it from the two other results that share its name, and then reads the standard toolbox backwards to the assumption each method is quietly making."
 tags: ["Statistical Learning Theory", "Mathematics", "Machine Learning", "Probability", "Statistics", "Research Papers", "Algorithms", "Deep Learning", "Best Practices", "Optimization"]
 headerImage: "/blog/headers/diner-lunch-counter-header.jpg"

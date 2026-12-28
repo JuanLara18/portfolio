@@ -1,6 +1,7 @@
 ---
 title: "The Bellman Operator Is a Contraction"
-date: "2029-02-08"
+date: "2026-09-02"
+dayOrder: 12
 excerpt: "Everyone who has written value iteration has watched it converge and taken it on faith. The guarantee is a theorem with a one-page proof, and it explains three things at once: why an optimal value function exists, why iteration finds it geometrically fast, and why the discount factor is a convergence rate rather than a statement about caring about the future. It also explains precisely why all of that dies the moment the table becomes a neural network."
 tags: ["Statistical Learning Theory", "Mathematics", "Reinforcement Learning", "Machine Learning", "Algorithms", "Optimization", "Foundations of Mathematics", "Research Papers", "Deep Learning", "Neural Network Theory"]
 headerImage: "/blog/headers/matryoshka-dolls-header.jpg"

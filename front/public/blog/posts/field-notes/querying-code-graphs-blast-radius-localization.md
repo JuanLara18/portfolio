@@ -1,6 +1,7 @@
 ---
 title: "Querying Code Graphs: Blast Radius, Localization, and Ranking Context"
-date: "2028-03-30"
+date: "2026-06-30"
+dayOrder: 8
 excerpt: "Part 3 of The Graph Layer for Agents. You have a code graph. Now what queries actually make an agent smarter? Localization, blast radius, PageRank-ranked context, and multi-hop retrieval, with real networkx over a call graph. The point is fewer tokens, fewer tool calls, better grounding."
 tags: ["Knowledge Graphs", "Agents", "Algorithms", "Software Engineering", "PageRank", "RAG", "Information Retrieval", "Best Practices", "Agentic AI", "Graph Theory"]
 headerImage: "/blog/headers/water-ripples-blast-radius-header.jpg"

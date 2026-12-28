@@ -1,6 +1,7 @@
 ---
 title: "Defining the Knowledge Stack: Assets, Products, Tools, and Pipelines"
-date: "2027-12-23"
+date: "2026-06-08"
+dayOrder: 8
 excerpt: "You cannot structure what you cannot define. Before an enterprise argues about which knowledge base to build, it needs crisp words for the strata involved: assets, products, tools, pipelines, and the discipline that binds them. This is the definitional companion to the knowledge-as-a-product argument, a layered vocabulary you can lift straight into your own org docs."
 tags: ["Knowledge Bases", "Knowledge Engineering", "Knowledge Management", "Data Architecture", "Vector Databases", "Knowledge Graphs", "Embeddings", "RAG", "MCP", "Ontologies", "Information Retrieval", "Knowledge Representation"]
 headerImage: "/blog/headers/strata-cliff-header.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "Double Descent: Where the Classical Theory Runs Out"
-date: "2029-03-01"
+date: "2026-09-04"
+dayOrder: 3
 excerpt: "Two theorems proved earlier in this series predict that a model with far more parameters than data cannot generalize. Those models are the state of the art. This post locates exactly which step of the reasoning fails, proves the implicit-bias result that replaces it, measures the double descent curve in numpy, and ends where the theory actually ends: on an open problem."
 tags: ["Statistical Learning Theory", "Mathematics", "Machine Learning", "Deep Learning", "Neural Network Theory", "Statistics", "Research Papers", "Optimization", "Evaluation", "Algorithms"]
 headerImage: "/blog/headers/mountain-pass-road-header.jpg"

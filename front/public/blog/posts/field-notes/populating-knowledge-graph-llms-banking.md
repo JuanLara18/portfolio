@@ -1,6 +1,7 @@
 ---
 title: "Populating a Knowledge Graph with LLMs: A Banking Case Study"
-date: "2027-07-01"
+date: "2026-04-19"
+dayOrder: 4
 excerpt: "There is an abyss between the GraphRAG paper and a pipeline that runs reliably in production. This post crosses that gap with a worked banking case — ingesting mortgage-loan documents into Neo4j with a schema-embedded extraction prompt, Pydantic repair, pySHACL validation, entity resolution, and idempotent MERGE Cypher."
 tags: ["Knowledge Graphs", "LLMs", "Ontologies", "Information Extraction", "Neo4j", "Entity Resolution", "SHACL", "Data Pipelines", "Production ML", "Prompt Engineering", "Banking", "Data Engineering"]
 headerImage: "/blog/headers/bee-pollinating-flower-header.jpg"

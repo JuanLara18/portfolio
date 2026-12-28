@@ -1,6 +1,7 @@
 ---
 title: "100 Posts as a Knowledge Graph: A Retrospective in Network Science"
-date: "2027-08-12"
+date: "2026-05-01"
+dayOrder: 6
 excerpt: "When you write 99 posts and then plot the result as a graph, the picture is not what you thought you were drawing. This is post number 100, and instead of a victory lap I ran the corpus through networkx: 99 nodes, 685k words, 223 tags, 2,408 tag-tag edges. What the structure reveals is more interesting than the chronology. There is a spine, four-and-a-half communities, a long tail of singleton tags that I tagged once and forgot, a handful of bridge posts holding the graph together, and a measurable bias toward production over theory. This is the blog reading itself, with real numbers, real cluster names, and the uncomfortable parts left in."
 tags: ["Knowledge Graphs", "Graph Theory", "Mathematics", "Algorithms", "Software Engineering", "Best Practices", "Statistics", "Data Engineering", "Information Retrieval", "Computer Science"]
 headerImage: "/blog/headers/star-clusters-carina-header.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "Agent Architecture and Orchestration: Routers, Graphs, and Multi-Agent Workflows"
-date: "2028-01-06"
+date: "2026-06-16"
+dayOrder: 2
 excerpt: "Control flow is the part of agent engineering nobody puts in the demo and everybody fights with in production. This is a working tour of the topologies that matter, routers, hierarchical supervisors, consensus layers, and the cyclic graphs underneath them, plus the LangGraph, CrewAI, LangChain, and LlamaIndex machinery that makes them durable instead of brittle."
 tags: ["Agentic AI", "Agents", "Multi-Agent", "LangChain", "LangGraph", "LlamaIndex", "AI Engineering", "Software Engineering", "Best Practices", "Production ML"]
 headerImage: "/blog/headers/railway-yard-header.jpg"

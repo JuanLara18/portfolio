@@ -1,6 +1,7 @@
 ---
 title: "What Are We Actually Minimizing? Empirical Risk, and the Two Decompositions Everyone Conflates"
-date: "2028-11-30"
+date: "2026-09-02"
+dayOrder: 2
 excerpt: "You minimize training error. You care about test error. Nothing in that sentence connects the two. This post proves the two theorems that name what sits in the gap -- the approximation/estimation split, which works for any loss, and the bias-variance split, which does not -- and then insists that they are not the same decomposition."
 tags: ["Statistical Learning Theory", "Mathematics", "Machine Learning", "Statistics", "Probability", "Research Papers", "Evaluation", "Optimization", "Algorithms", "Neural Network Theory"]
 headerImage: "/blog/headers/archery-target-range-header.jpg"

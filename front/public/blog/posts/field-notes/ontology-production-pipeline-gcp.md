@@ -1,6 +1,7 @@
 ---
 title: "Ontologies in Production: A CI/CD Pipeline for Enterprise Schemas on GCP"
-date: "2027-06-24"
+date: "2026-04-19"
+dayOrder: 3
 excerpt: "An ontology that lives on one engineer's laptop is not an ontology, it is a document. Putting one into production has its own architectural shape: Git as source of truth, YAML authored and compiled into OWL, SHACL, and JSON-Schema, CI that runs competency questions as tests, and GCP plumbing that treats the schema as code, not data."
 tags: ["Ontology Engineering", "Knowledge Graphs", "MLOps", "Data Engineering", "CI/CD", "Cloud Computing", "GCP", "SHACL", "Airflow", "Software Engineering", "Data Architecture"]
 headerImage: "/blog/headers/industrial-conveyor-belt-header.jpg"

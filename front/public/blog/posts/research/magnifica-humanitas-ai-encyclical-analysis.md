@@ -1,6 +1,7 @@
 ---
 title: "Magnifica Humanitas: Reading the Pope's AI Encyclical as an Engineer"
-date: "2028-06-01"
+date: "2026-07-12"
+dayOrder: 7
 excerpt: "Pope Leo XIV's first encyclical is a 42,300-word argument about artificial intelligence, signed on the 135th anniversary of Rerum Novarum — the document that defined the Church's response to the industrial revolution. Most engineers will never read it. This post does: chapter by chapter, quote by quote, mapping its claims about non-neutrality, cognitive disarmament, and concentration of power onto the design decisions ML practitioners make every day."
 tags: ["AI Governance", "AI Safety", "Responsible AI", "LLMs", "Agents", "Agentic AI", "Machine Learning", "Enterprise AI", "Best Practices", "Research Papers"]
 headerImage: "/blog/headers/st-peters-basilica-header.jpg"

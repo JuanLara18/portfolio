@@ -1,6 +1,7 @@
 ---
 title: "Google Cloud Certifications in 2026: A Practical Roadmap"
-date: "2027-09-09"
+date: "2026-05-02"
+dayOrder: 3
 excerpt: "What the cert ladder actually looks like in 2026, what's been added in the agent era, what each exam is honestly like, and how a working engineer should pick one. The post I wish had existed when I started planning."
 tags: ["Google Cloud", "GCP", "Cloud Computing", "Software Engineering", "AI Engineering", "Data Engineering", "MLOps", "Best Practices"]
 headerImage: "/blog/headers/mountain-trail-header.jpg"

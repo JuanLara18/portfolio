@@ -1,6 +1,7 @@
 ---
 title: "Agent Memory and Retrieval: From Embeddings to Production RAG"
-date: "2028-01-13"
+date: "2026-06-16"
+dayOrder: 3
 excerpt: "An agent's intelligence is mostly its context system: what it can remember across turns and what it can pull in from the outside. Memory and retrieval are one design surface. This is the engineering of that surface, from the geometry of embeddings to the production failures that decide whether your agent answers from today's policy or last year's deleted record."
 tags: ["Agents", "Agentic AI", "RAG", "Embeddings", "Vector Databases", "Information Retrieval", "Knowledge Graphs", "LLMs", "AI Engineering", "Best Practices"]
 headerImage: "/blog/headers/library-reading-room-header.jpg"

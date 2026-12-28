@@ -1,6 +1,7 @@
 ---
 title: "Golden Paths for Agents: Multi-Tenancy, Self-Service, and the Platform as Product"
-date: "2028-10-26"
+date: "2026-08-07"
+dayOrder: 13
 excerpt: "The four previous parts of this series described components: a control plane, a runtime, a sandbox, a tool plane. This one describes the discipline that turns components into a platform. Golden paths for agent teams, multi-tenancy that survives a shared vector store, policy as code instead of policy as wiki page, cost attribution that keeps the platform politically alive, and the honest organizational problem underneath all of it."
 tags: ["Platform Engineering", "Agents", "Agentic AI", "Enterprise AI", "Data Governance", "Infrastructure", "Production ML", "MLOps", "Best Practices", "Cloud Computing"]
 headerImage: "/blog/headers/appian-way-header.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "The Claude Certified Developer Exam: A Complete Study Guide"
-date: "2028-04-27"
+date: "2026-07-12"
+dayOrder: 2
 excerpt: "A domain-by-domain study guide for Anthropic's CCDV-F exam. Eight domains, real SDK code for every one of them, a worked mini-project, and a preparation plan built for working engineers."
 tags: ["Anthropic", "LLMs", "Agents", "Agentic AI", "Prompt Engineering", "MCP", "Evaluation", "APIs", "Software Engineering", "AI Engineering", "Best Practices", "Tool Use"]
 headerImage: "/blog/headers/claude-wordmark-header.jpg"

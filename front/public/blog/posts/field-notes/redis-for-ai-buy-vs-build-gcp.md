@@ -1,6 +1,7 @@
 ---
 title: "Redis for AI on GCP: A Critical Buy-vs-Build Analysis"
-date: "2027-12-02"
+date: "2026-06-08"
+dayOrder: 5
 excerpt: "You already run everything on Google Cloud. Redis is selling an AI bundle -- agent memory, vector search, semantic caching, feature serving -- and it is one click away on the Marketplace. This is a skeptical procurement analysis of what you actually gain by adding it, where Memorystore and Vertex already cover you, and three POCs that would prove or disprove the value before you sign anything."
 tags: ["Caching", "Vector Databases", "Agents", "Feature Store", "Production ML", "GCP", "Infrastructure", "MLOps", "Performance", "AI Engineering", "Cost Optimization"]
 headerImage: "/blog/headers/swiss-army-knife-header.jpg"

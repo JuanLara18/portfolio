@@ -1,6 +1,7 @@
 ---
 title: "Bank-Grade Agent Security: IAM, MCP Gateways, and Zero Trust at Enterprise Scale"
-date: "2028-05-18"
+date: "2026-07-12"
+dayOrder: 5
 excerpt: "Part 2 of the agent security series moves from the startup to the bank: enterprise IAM for agents as first-class principals, agent identity on Google Cloud, the MCP gateway pattern that never lets a client touch a server directly, zero trust with SPIFFE-style workload identity, and the audit machinery regulators actually ask for."
 tags: ["Agents", "Agentic AI", "Security", "Authentication", "OAuth", "Enterprise AI", "MCP", "Cloud Computing", "GCP", "Vertex AI", "Production ML", "AI Governance"]
 headerImage: "/blog/headers/safe-deposit-vault-header.jpg"

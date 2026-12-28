@@ -1,6 +1,7 @@
 ---
 title: "Where Your Code Should Live: Cloud Workstations, Workbench, Coder, and the AI Team's Dev Environment"
-date: "2027-10-14"
+date: "2026-05-30"
+dayOrder: 1
 excerpt: "The blog has eighty-something posts on what to build and almost nothing on where to build it. This is the missing one. For an AI engineering team in a regulated enterprise, the dev environment is not a personal preference, it is part of the architecture, and choosing it badly costs you GPUs, data residency, and your audit trail."
 tags: ["Developer Tools", "Cloud Computing", "GCP", "Docker", "DevOps", "AI Engineering", "Best Practices", "Infrastructure", "MLOps", "Software Engineering"]
 headerImage: "/blog/headers/restaurant-kitchen-line-header.jpg"

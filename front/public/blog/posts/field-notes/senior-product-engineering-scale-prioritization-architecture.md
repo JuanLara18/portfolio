@@ -1,6 +1,7 @@
 ---
 title: "Engineering for the Product: Scale, Prioritization, and Architecture as Judgment"
-date: "2028-03-09"
+date: "2026-06-30"
+dayOrder: 5
 excerpt: "The capstone of the senior-in-the-age-of-AI series. Implementation is cheap now, so the scarce skill moves up the stack: deciding what to build, how much to scale, which trade-off to take, and when generated code is subtly wrong. A field guide to engineering judgment as a product discipline, told through the lens of city planning."
 tags: ["Software Engineering", "System Design", "Software Architecture", "Scalability", "Product Engineering", "Technical Debt", "Decision Making", "Best Practices", "Agentic AI"]
 headerImage: "/blog/headers/city-skyline-aerial-header.jpg"

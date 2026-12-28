@@ -1,6 +1,7 @@
 ---
 title: "Getting Data into Neo4j and Keeping It True"
-date: "2029-04-19"
+date: "2026-11-29"
+dayOrder: 3
 excerpt: "A graph in a bank is a derived store, and it is only as good as the pipeline that feeds it. This post covers the load paths from GCP into Neo4j, how to make every load safe to run twice, and the curation that keeps the graph honest: provenance, deletes and entity resolution."
 tags: ["Neo4j", "Data Pipelines", "Data Engineering", "GCP", "BigQuery", "Entity Resolution", "Data Quality", "Data Curation", "Knowledge Graphs", "Banking", "ETL"]
 headerImage: "/blog/headers/salt-evaporation-ponds-header.jpg"

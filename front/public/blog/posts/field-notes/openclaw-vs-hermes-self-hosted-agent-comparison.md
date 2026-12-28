@@ -1,6 +1,7 @@
 ---
 title: "OpenClaw vs Hermes: Two Philosophies of the Self-Hosted Agent"
-date: "2028-06-22"
+date: "2026-07-12"
+dayOrder: 10
 excerpt: "Two open-source agents exploded in 2026 with opposite instincts: OpenClaw wants to do everything on your machine right now, Hermes wants to remember and compound. This is the honest head-to-head, with a decision matrix you can actually use."
 tags: ["Agents", "Agentic AI", "LLMs", "Open Source", "Production ML", "MLOps", "AI Safety", "Automation", "Best Practices", "Software Engineering", "Security"]
 headerImage: "/blog/headers/brass-balance-header.jpg"

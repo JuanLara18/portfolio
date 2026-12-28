@@ -1,6 +1,7 @@
 ---
 title: "Thinking in Graphs with Neo4j"
-date: "2029-04-05"
+date: "2026-11-29"
+dayOrder: 1
 excerpt: "Part 1 of Neo4j in the Enterprise. What a property graph is, why a traversal is not a join, when a graph pays and when it does not, the Cypher you need on day one, and the three ideas that decide how Neo4j fits next to BigQuery in a bank."
 tags: ["Neo4j", "Graph Databases", "Knowledge Graphs", "Data Modeling", "Data Architecture", "GCP", "BigQuery", "Banking", "Enterprise Data", "Best Practices"]
 headerImage: "/blog/headers/leaf-veins-network-header.jpg"

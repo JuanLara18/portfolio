@@ -1,6 +1,7 @@
 ---
 title: "The Loss Function Is a Probability Assumption"
-date: "2028-11-23"
+date: "2026-09-02"
+dayOrder: 1
 excerpt: "Almost nobody is told that MSE and cross-entropy are derived rather than chosen. They fall out of one theorem: the loss you minimize is the negative log-density of the noise you assumed, up to a positive affine transformation. Change the assumption and you get a different loss -- Laplace gives absolute error, Poisson gives deviance, Student-t gives a redescending robust loss, and Huber's loss is the exact maximum-likelihood loss for the least favorable distribution near a Gaussian."
 tags: ["Statistical Learning Theory", "Mathematics", "Machine Learning", "Statistics", "Probability", "Research Papers", "Optimization", "Evaluation", "Neural Network Theory", "Algorithms"]
 headerImage: "/blog/headers/balance-scale-jewellers-header.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "Operating Agents: Evaluation, Observability, and Scalability"
-date: "2028-01-27"
+date: "2026-06-16"
+dayOrder: 5
 excerpt: "An agent that demos beautifully is not a production service. This is the operations layer of agentic engineering: how to measure quality with RAGAS-style metrics, build regression gates that block bad deploys, make stochastic bugs reproducible, trace every decision for audit, and scale the whole thing without setting your token budget on fire."
 tags: ["Agentic AI", "Agents", "Evaluation", "Observability", "MLOps", "Production ML", "LLMs", "AI Engineering", "Best Practices", "RAG"]
 headerImage: "/blog/headers/control-room-header.jpg"

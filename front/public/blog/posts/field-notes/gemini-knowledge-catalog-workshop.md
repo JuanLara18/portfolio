@@ -1,6 +1,7 @@
 ---
 title: "The Definitive Knowledge Catalog Workshop: Catalog, Enrich, Search"
-date: "2027-11-18"
+date: "2026-06-08"
+dayOrder: 3
 excerpt: "A hands-on, lab-style walkthrough of Google's Knowledge Catalog, the Dataplex-lineage cataloging and AI-grounding layer. We work the three core moves end to end, catalog then enrich then search, explain how each works under the hood, and close with the hard usability questions: catalog everything or be selective, one catalog or many, and what the service genuinely does not solve."
 tags: ["Knowledge Engineering", "Data Governance", "GCP", "Knowledge Bases", "Metadata", "Data Architecture", "Enterprise AI", "Knowledge Management", "Information Retrieval", "Best Practices", "Vertex AI"]
 headerImage: "/blog/headers/specimen-cabinet-drawers-header.jpg"

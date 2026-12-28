@@ -1,6 +1,7 @@
 ---
 title: "EM Never Goes Down: Jensen's Inequality as an Algorithm"
-date: "2029-02-01"
+date: "2026-09-02"
+dayOrder: 11
 excerpt: "Expectation-Maximization looks like a heuristic: guess the hidden labels, refit, repeat. It is not. Every iteration provably cannot decrease the observed-data likelihood, and the whole proof is Jensen's inequality applied once. The same decomposition turns out to be the ELBO, which makes EM and variational inference one identity read two ways."
 tags: ["Statistical Learning Theory", "Mathematics", "Machine Learning", "Statistics", "Probability", "Optimization", "Algorithms", "Research Papers", "Best Practices", "Data Science"]
 headerImage: "/blog/headers/canal-staircase-lock-header.jpg"

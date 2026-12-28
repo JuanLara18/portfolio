@@ -1,6 +1,7 @@
 ---
 title: "ML Cert Review, Part II: Deep Learning, Scale, NLP, RL, and Explainability"
-date: "2027-09-23"
+date: "2026-05-02"
+dayOrder: 5
 excerpt: "Part II of the cert review picks up where the classical foundations end. This is the modern stack: deep learning core, regularization, optimizers, distributed training, the NLP and RL fast tours, explainability, and the tooling map. Crisp coverage at cert speed."
 tags: ["Deep Learning", "Neural Network Theory", "CNNs", "RNNs", "PyTorch", "NLP", "Reinforcement Learning", "MLOps", "Distributed Computing", "Best Practices", "AI Engineering"]
 headerImage: "/blog/headers/datacenter-racks-header.jpg"

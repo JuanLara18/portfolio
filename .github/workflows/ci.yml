@@ -53,7 +53,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          slugs=$(gh pr diff ${{ github.event.number }} --repo ${{ github.repository }} --name-only \
+          # Posts whose only change is the date are skipped: their diagrams are untouched.
+          slugs=$(gh pr diff ${{ github.event.number }} --repo ${{ github.repository }} \
+            | awk '/^diff --git /{f=$NF; sub(/^b\//,"",f); next} /^(\+\+\+|---) /{next} /^[+-]/ && !/^[+-](date|dayOrder):/{if(!seen[f]++) print f}' \
             | grep -E '^front/public/blog/posts/.+\.md$' \
             | while read -r f; do [ -f "../$f" ] && basename "$f" .md; done || true)
           if [ -z "$slugs" ]; then echo "No posts changed."; exit 0; fi

@@ -1,6 +1,7 @@
 ---
 title: "The RL Algorithm Tree: A Practitioner's Tour from Policy Gradients to AlphaZero"
-date: "2027-09-30"
+date: "2026-05-02"
+dayOrder: 6
 excerpt: "The cert review showed you the silhouette of reinforcement learning. The tree the field actually uses has four branches, fifteen named algorithms, and a clean logic for which one to reach for. This is the tour through it, with the equation, the contribution, and the minimal skeleton for each."
 tags: ["Reinforcement Learning", "Deep Learning", "Machine Learning", "Algorithms", "Neural Network Theory", "Mathematics", "Optimization", "PyTorch", "AI Engineering", "Research Papers"]
 headerImage: "/blog/headers/river-delta-aerial-header.jpg"

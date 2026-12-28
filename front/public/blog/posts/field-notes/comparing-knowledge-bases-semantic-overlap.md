@@ -1,6 +1,7 @@
 ---
 title: "Comparing Knowledge Bases: Detecting Semantic and Textual Overlap Between Knowledge Products"
-date: "2027-12-16"
+date: "2026-06-08"
+dayOrder: 7
 excerpt: "A large organization rarely has one knowledge base. It has two FAQ spreadsheets that nobody realized were eighty percent the same, plus a vectorized KB and a structured one that may or may not be talking about the same things. This is the rigorous version of the question every governance review eventually asks, do these two knowledge bases overlap, and what should we do about it, worked from exact-duplicate hashing through MinHash, embeddings, optimal transport, and the contradiction case that usually matters most."
 tags: ["Knowledge Bases", "Knowledge Management", "Embeddings", "Information Retrieval", "Vector Databases", "Entity Resolution", "RAG", "NLP", "Data Architecture", "Knowledge Engineering", "MCP"]
 headerImage: "/blog/headers/interference-ripples-header.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "Knowledge as a Product: What a Knowledge Base Really Is, and How Large Organizations Should Build One"
-date: "2027-10-21"
+date: "2026-05-30"
+dayOrder: 2
 excerpt: "Most enterprises treat their knowledge base as a pile of documents bolted onto a vector store, then wonder why nobody trusts it. The fix is older than RAG and borrowed from data mesh: treat knowledge as a product, with an owner, a contract, an SLA, and a shelf you can actually find it on. This is the long version of that argument, applied to a large regulated bank."
 tags: ["Knowledge Bases", "Knowledge Management", "Data Architecture", "Data Mesh", "Enterprise AI", "Data Governance", "Cloud Computing", "GCP", "RAG", "Knowledge Graphs", "Best Practices", "AI Strategy"]
 headerImage: "/blog/headers/apothecary-shelves-header.jpg"

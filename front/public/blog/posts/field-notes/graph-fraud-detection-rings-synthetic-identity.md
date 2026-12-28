@@ -1,6 +1,7 @@
 ---
 title: "Graph Fraud Detection: Rings, Synthetic Identity, and the Pipeline That Ships"
-date: "2028-09-21"
+date: "2026-08-07"
+dayOrder: 8
 excerpt: "Part 5 of Graph Analytics in Production. Fraud is where graphs earn their keep, because the signal is structurally invisible to a row-wise model — a ring sits six hops deep and no amount of feature engineering on a flat table recovers it. This is the working guide: the four typologies and their graph signatures, which shared attributes should become edges and which are pure supernode poison, the community-plus-embeddings-plus-gradient-boosting pipeline that actually reaches production, why precision at the alert budget is the only metric your operation feels, and why the model decays faster here than anywhere else you have deployed."
 tags: ["Knowledge Graphs", "Neo4j", "Graph Databases", "Machine Learning", "Production ML", "Algorithms", "Evaluation", "Best Practices", "Data Science", "Graph Theory"]
 headerImage: "/blog/headers/mimicry-camouflage-header.jpg"
