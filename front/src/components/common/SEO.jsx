@@ -1,31 +1,12 @@
 import { Helmet } from 'react-helmet-async';
 
-// Canonical site identity. Keep in sync with public/index.html, package.json
-// `homepage`, and scripts/build-sitemap.js so crawlers see one consistent URL.
-const SITE_URL = 'https://juanlara18.github.io/portfolio';
-const SITE_NAME = 'Juan Lara';
+import { SITE_URL, SITE_NAME, SAME_AS, PERSON_SCHEMA, pageSchema, pastDate } from '../../data/identity';
+
+// Who the site is about lives in data/identity.js, shared with the build. Keep
+// its URL in sync with public/index.html, package.json `homepage`, and
+// scripts/build-sitemap.js so crawlers see one consistent URL.
 const DEFAULT_IMAGE = `${SITE_URL}/og-default.png`;
 const LOGO_URL = `${SITE_URL}/icon-512.png`;
-
-// sameAs links feed Google's Knowledge Graph. Add ORCID/Scholar/X here when
-// those profiles exist.
-const SAME_AS = [
-  'https://github.com/JuanLara18',
-  'https://www.linkedin.com/in/julara/',
-];
-
-// Person schema reused by every page so author attribution stays coherent.
-const PERSON_SCHEMA = {
-  '@type': 'Person',
-  name: 'Juan Lara',
-  url: SITE_URL,
-  jobTitle: 'Applied AI Engineer',
-  affiliation: {
-    '@type': 'Organization',
-    name: 'Davivienda',
-  },
-  sameAs: SAME_AS,
-};
 
 const PUBLISHER_SCHEMA = {
   '@type': 'Person',
@@ -70,7 +51,7 @@ export function canonicalUrl(url) {
  * Emits three layers of structured data so different crawlers get the
  * redundancy they expect:
  *   1. Open Graph + Twitter meta (social previews)
- *   2. BlogPosting / WebPage JSON-LD (Google rich results, LLM ingestion)
+ *   2. BlogPosting / ProfilePage / WebPage JSON-LD (Google rich results, LLM ingestion)
  *   3. BreadcrumbList / WebSite JSON-LD (sitelinks, trail display)
  *
  * @param {Object} props
@@ -127,8 +108,8 @@ export const SEO = ({
         publisher: PUBLISHER_SCHEMA,
         inLanguage: 'en',
         ...(article && {
-          datePublished: article.publishedDate,
-          dateModified: article.modifiedDate || article.publishedDate,
+          datePublished: pastDate(article.publishedDate),
+          dateModified: pastDate(article.modifiedDate) || pastDate(article.publishedDate),
           keywords: article.tags?.join(', '),
           articleSection: article.category,
           wordCount: article.wordCount,
@@ -146,16 +127,7 @@ export const SEO = ({
           }),
         }),
       }
-    : {
-        '@context': 'https://schema.org',
-        '@type': 'WebSite',
-        name: SITE_NAME,
-        url: SITE_URL,
-        description,
-        inLanguage: 'en',
-        author: PERSON_SCHEMA,
-        publisher: PUBLISHER_SCHEMA,
-      };
+    : pageSchema({ path: pageUrl.slice(SITE_URL.length).replace(/^\/|\/$/g, ''), title, description });
 
   // BreadcrumbList for rich result trails. Only emitted when the caller
   // provides an explicit list — we don't try to infer from pageUrl.
@@ -202,8 +174,10 @@ export const SEO = ({
       {/* Article-specific meta */}
       {isArticle && article && (
         <>
-          <meta property="article:published_time" content={article.publishedDate} />
-          {article.modifiedDate && (
+          {pastDate(article.publishedDate) && (
+            <meta property="article:published_time" content={article.publishedDate} />
+          )}
+          {pastDate(article.modifiedDate) && (
             <meta property="article:modified_time" content={article.modifiedDate} />
           )}
           <meta property="article:author" content={author} />
@@ -245,7 +219,7 @@ export const SEO = ({
 export const defaultSEO = {
   title: 'Juan Lara · Applied AI Engineer',
   description:
-    "Applied AI Engineer. I build governed agentic systems, connected to the platforms, knowledge and data a business runs on.",
+    "Juan Lara, Applied AI Engineer in Bogotá, Colombia. I build governed agentic systems, connected to the platforms, knowledge and data a business runs on.",
   keywords: [
     'Juan Lara',
     'Applied AI Engineer',

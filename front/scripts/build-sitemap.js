@@ -89,7 +89,8 @@ function build() {
   for (const post of posts) {
     if (!post || !post.slug || !post.category) continue;
     const loc = `${SITE_URL}/blog/${encodeURIComponent(post.category)}/${encodeURIComponent(post.slug)}/`;
-    const lastmod = toIsoDate(post.updatedDate) || toIsoDate(post.date) || today;
+    // Dates are publication slots; a future one is not a real modification date.
+    const lastmod = [toIsoDate(post.updatedDate), toIsoDate(post.date)].find((d) => d && d <= today);
     entries.push(urlEntry(loc, lastmod, 'monthly', '0.7'));
   }
 

@@ -1,4 +1,5 @@
 import BRAND_TOKENS from './brandTokens.json';
+import { HOME_DESCRIPTION } from './identity.js';
 
 // Canonical brand constants for the verbal layer of the personal brand.
 // Mirror of docs/brand.md. Update both in the same commit.
@@ -189,9 +190,7 @@ export const FOOTER_CONNECT_BLURB =
   "Open to talks, technical engagements, and collaborations on production AI systems.";
 
 // Default SEO description. No em-dashes; periods for cadence.
-export const SEO_DEFAULT_DESCRIPTION =
-  "Applied AI Engineer. I build governed agentic systems, connected to the platforms, " +
-  "knowledge and data a business runs on.";
+export const SEO_DEFAULT_DESCRIPTION = HOME_DESCRIPTION;
 
 // Default SEO title. Single separator (middle dot). Tab-truncation safe.
 // Stays readable when truncated to "Juan Lara · Applied AI Engineer".

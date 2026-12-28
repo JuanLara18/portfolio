@@ -15,6 +15,7 @@ import {
   ArrowRight
 } from 'lucide-react';
 import { OptimizedImage, ViewToggle } from '../components/ui';
+import { PROJECTS_DESCRIPTION } from '../data/identity';
 
 // Animation variants (centralized)
 const fadeInUp = motionVariants.fadeInUp();
@@ -502,7 +503,7 @@ export default function ProjectsPage() {
     <>
       <SEO
         title="Projects · Juan Lara"
-        description="Portfolio of AI and machine learning projects including TextInsight, RAG systems, and production-ready generative AI solutions. Explore ML engineering work and research implementations."
+        description={PROJECTS_DESCRIPTION}
         canonical="https://juanlara18.github.io/portfolio/projects/"
         keywords={[
           'AI Projects',

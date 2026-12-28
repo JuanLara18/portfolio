@@ -31,6 +31,7 @@ import {
 import { HoverMotion } from '../components/layout';
 import { OptimizedImage } from '../components/ui';
 import { STRAP_LINE } from '../data/brand';
+import { ABOUT_DESCRIPTION, ABOUT_TITLE, FULL_NAME } from '../data/identity';
 
 // Animation variants
 const fadeInUp = motionVariants.fadeInUp();
@@ -495,11 +496,12 @@ const courses = [
   return (
     <>
       <SEO
-        title="About · Juan Lara"
-        description="Applied AI Engineer. I build governed agentic systems, connected to the platforms, knowledge and data a business runs on."
+        title={ABOUT_TITLE}
+        description={ABOUT_DESCRIPTION}
         canonical="https://juanlara18.github.io/portfolio/about/"
         keywords={[
           'Juan Lara',
+          FULL_NAME,
           'Applied AI Engineer',
           'AI Engineer',
           'Production AI',
@@ -543,7 +545,7 @@ const courses = [
               <div className="relative w-full h-full overflow-hidden">
                 <OptimizedImage
                   src="/images/Profile.jpeg"
-                  alt="Juan Lara"
+                  alt={FULL_NAME}
                   className="object-cover w-full h-full"
                   eager={true}
                 />
