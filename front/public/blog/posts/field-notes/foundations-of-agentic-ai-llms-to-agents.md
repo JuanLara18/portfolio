@@ -1,6 +1,7 @@
 ---
 title: "Foundations of Agentic AI: How LLMs Think, and What Makes a Program an Agent"
-date: "2027-12-30"
+date: "2026-06-16"
+dayOrder: 1
 excerpt: "Part one of a six-part series on agentic AI engineering. We demystify what an LLM actually does when it thinks, why it can never be certain, and where the bright line falls between a hardcoded chain and a program that controls its own flow."
 tags: ["Agentic AI", "Agents", "LLMs", "Transformers", "Attention Mechanism", "Prompt Engineering", "AI Engineering", "NLP", "Tokenization", "Best Practices"]
 headerImage: "/blog/headers/prism-glass-header.jpg"

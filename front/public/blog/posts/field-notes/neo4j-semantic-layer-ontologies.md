@@ -1,6 +1,7 @@
 ---
 title: "Meaning on Top of the Graph: Semantic Layers, Ontologies, and Where Each One Lives"
-date: "2029-05-24"
+date: "2026-11-29"
+dayOrder: 8
 excerpt: "Part 8 of Neo4j in the Enterprise. Analytics says the semantic layer is in Looker, governance says it is the catalog, the AI team says it is the graph. All three are right about different things. This post draws the stack in six layers, puts ontologies, schemas and GraphRAG each in its place, and says who owns what."
 tags: ["Neo4j", "Ontologies", "Knowledge Graphs", "Semantic Web", "Metadata", "Data Governance", "GCP", "Knowledge Engineering", "Enterprise AI", "Banking"]
 headerImage: "/blog/headers/specimen-drawer-labels-header.jpg"

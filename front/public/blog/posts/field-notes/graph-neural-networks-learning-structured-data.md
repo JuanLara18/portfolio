@@ -1,6 +1,7 @@
 ---
 title: "Graph Neural Networks: Learning on Structured Data"
-date: "2027-03-25"
+date: "2026-04-12"
+dayOrder: 4
 excerpt: "Your data has structure that tabular models ignore. Graph Neural Networks learn directly from nodes, edges, and neighborhoods — turning social networks into recommendations, molecules into property predictions, and transaction graphs into fraud detectors. This post covers message passing, GCN, GAT, GraphSAGE, and production deployment with PyTorch Geometric."
 tags: ["Deep Learning", "Machine Learning", "Neural Network Theory", "PyTorch", "Knowledge Graphs", "Embeddings", "Representation Learning", "Algorithms", "Graph Theory", "Fraud Detection", "Attention"]
 headerImage: "/blog/headers/branching-coral-header.jpg"

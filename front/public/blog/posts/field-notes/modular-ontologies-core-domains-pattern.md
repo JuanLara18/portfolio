@@ -1,6 +1,7 @@
 ---
 title: "Modular Ontologies: The Core + Domains Pattern for Enterprise Knowledge Graphs"
-date: "2027-06-17"
+date: "2026-04-19"
+dayOrder: 2
 excerpt: "An enterprise ontology is neither a single monolithic file nor a loose federation of domain silos. Real projects converge to Core + Domains: a small, stable core of cross-cutting concepts and orbiting modules per business line. This post derives the operational rule that governs that split, using banking as the grounded example."
 tags: ["Knowledge Graphs", "Ontology Engineering", "Data Architecture", "Best Practices", "OWL", "RDF", "FIBO", "Neo4j", "Banking", "Enterprise Architecture", "Software Engineering"]
 headerImage: "/blog/headers/solar-system-orbits-header.jpg"

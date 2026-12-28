@@ -1,6 +1,7 @@
 ---
 title: "Query Routing: How the Agent Decides Where to Look"
-date: "2027-05-27"
+date: "2026-04-15"
+dayOrder: 2
 excerpt: "In a hybrid retrieval system with vector stores, graphs, SQL and APIs, the quality of each source matters less than the decision of which one to consult. This post walks through three routing strategies — LLM-only, explicit classifier, cascading fallback — and shows how to evaluate the router as a first-class component."
 tags: ["Agents", "Agentic AI", "RAG", "LLMs", "Vector Databases", "Knowledge Graphs", "Information Retrieval", "Evaluation", "Production ML", "Embeddings"]
 headerImage: "/blog/headers/railway-diamond-crossing-header.jpg"

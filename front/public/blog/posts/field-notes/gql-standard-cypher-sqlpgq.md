@@ -1,6 +1,7 @@
 ---
 title: "GQL: The First New ISO Query Language Standard Since SQL"
-date: "2028-08-10"
+date: "2026-08-07"
+dayOrder: 2
 excerpt: "In April 2024, ISO published GQL as ISO/IEC 39075 — the first genuinely new database query language standard since SQL in 1987. Thirty-seven years. Part 2 of Graph Engines Under the Hood looks at what GQL actually standardizes, how it diverges from Cypher, why SQL/PGQ matters more than most teams realize, and how much of it is really implemented in 2026."
 tags: ["Graph Databases", "SQL", "Knowledge Graphs", "Neo4j", "Data Architecture", "Data Engineering", "Databases", "Best Practices", "Software Engineering"]
 headerImage: "/blog/headers/rosetta-stone-header.jpg"

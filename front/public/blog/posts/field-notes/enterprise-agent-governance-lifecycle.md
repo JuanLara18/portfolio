@@ -1,6 +1,7 @@
 ---
 title: "Curating and Governing an Enterprise Agent: A Lifecycle Operating Model"
-date: "2027-10-28"
+date: "2026-05-30"
+dayOrder: 3
 excerpt: "Most teams treat an agent like a product launch: build it, ship it, move on. A production agent is more like a warship. It gets designed, sea-trialed, and certified, and then it returns to the dry dock again and again for inspection and refit across its whole service life. This is the end-to-end operating model for curating and governing an enterprise agent, phase by phase, with owners, gates, artifacts, and the GCP services that help at each step."
 tags: ["Agents", "Agentic AI", "AI Governance", "Enterprise AI", "GCP", "Vertex AI", "MLOps", "Best Practices", "Production ML", "Knowledge Management", "AI Engineering", "Evaluation"]
 headerImage: "/blog/headers/ship-dry-dock-header.jpg"

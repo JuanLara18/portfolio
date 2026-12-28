@@ -1,6 +1,7 @@
 ---
 title: "Guardrails for Agent Systems: A Field Guide"
-date: "2027-07-08"
+date: "2026-05-01"
+dayOrder: 1
 excerpt: "What goes wrong when an agent gets loose in production, and the layered defenses that actually keep it from doing damage. A practitioner's mental model: threat taxonomy, five guardrail layers with code, blast radius reasoning, the tooling landscape, evaluation, and the anti-patterns that defeat the whole effort."
 tags: ["Agents", "Agentic AI", "LLMs", "Production ML", "Best Practices", "Evaluation", "MLOps", "Prompt Engineering", "Software Engineering", "Infrastructure", "Security"]
 headerImage: "/blog/headers/mountain-road-guardrail-header.jpg"

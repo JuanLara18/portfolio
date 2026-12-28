@@ -1,6 +1,7 @@
 ---
 title: "Penalizing Is Constraining: What Regularization Actually Does"
-date: "2029-01-04"
+date: "2026-09-02"
+dayOrder: 7
 excerpt: "Everyone has seen the picture: elliptical error contours meeting a circle for ridge, a diamond for LASSO, and the diamond's corners explaining sparsity. That picture is about a constrained problem. What you actually minimize is a penalized one. This post proves they are the same problem, and then derives -- rather than asserts -- why L1 produces exact zeros and L2 never can."
 tags: ["Statistical Learning Theory", "Mathematics", "Machine Learning", "Optimization", "Statistics", "Research Papers", "Algorithms", "Foundations of Mathematics", "Linear Algebra", "Deep Learning"]
 headerImage: "/blog/headers/engineers-vise-header.jpg"

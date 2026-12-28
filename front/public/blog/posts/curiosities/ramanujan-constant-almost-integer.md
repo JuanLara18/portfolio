@@ -1,6 +1,7 @@
 ---
 title: "Ramanujan's Constant: Why e^(pi*sqrt(163)) Is Almost an Integer"
-date: "2027-04-22"
+date: "2026-04-12"
+dayOrder: 8
 excerpt: "The number e^(pi*sqrt(163)) misses being an integer by about 7.5 x 10^-13. This is not a coincidence -- it is a consequence of 163 being a Heegner number, where the j-invariant, complex multiplication, and the class number one problem converge into one of the most beautiful near-misses in all of mathematics."
 tags: ["Mathematics", "Number Theory", "Complex Analysis", "Series", "Foundations of Mathematics", "Algorithms", "Topology", "Computer Science"]
 headerImage: "/blog/headers/nautilus-shell-header.jpg"

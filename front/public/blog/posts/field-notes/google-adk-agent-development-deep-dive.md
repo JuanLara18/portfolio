@@ -1,6 +1,7 @@
 ---
 title: "Google ADK: Building Production Agents from First Principles"
-date: "2027-08-26"
+date: "2026-05-02"
+dayOrder: 1
 excerpt: "The Agent Development Kit is Google's open-source framework for authoring, evaluating, and deploying agents. This post is the most thorough single resource I could write on it: the pillar mental model as it stands after ADK 2.0, runnable code for every core abstraction, graph workflows, skills, an end-to-end multi-agent finance assistant, the agent loop drawn properly, eval, deployment to Agent Runtime, and an honest comparison with the rest of the field."
 tags: ["Agents", "Agentic AI", "Agent Engineering", "Google ADK", "Google Cloud", "AI Engineering", "LLMs", "Multi-Agent", "Production ML", "Software Engineering", "Tool Use", "MLOps"]
 headerImage: "/blog/headers/vintage-workshop-header.jpg"

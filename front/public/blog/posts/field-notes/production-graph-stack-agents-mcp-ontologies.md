@@ -1,6 +1,7 @@
 ---
 title: "The Production Graph Stack for Agents: Pragmatic Ontologies, LightRAG, and MCP Context Engines"
-date: "2028-07-06"
+date: "2026-08-01"
+dayOrder: 1
 excerpt: "Why pure vector embeddings fail at multi-hop reasoning in production, how Pragmatic Ontologies provide neurosymbolic grounding, and why modern agentic architectures choose MCP Tool Traversals over raw NL2Cypher."
 tags: ["Knowledge Graphs", "GraphRAG", "Model Context Protocol", "Agents", "Agentic AI", "RAG", "Ontologies", "Infrastructure", "Production ML", "Vector Databases"]
 headerImage: "/blog/headers/telephone-switchboard-header.jpg"

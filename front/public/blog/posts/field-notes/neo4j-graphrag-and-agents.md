@@ -1,6 +1,7 @@
 ---
 title: "GraphRAG and Agents on Neo4j: What Works, What Is Announced"
-date: "2029-05-31"
+date: "2026-11-29"
+dayOrder: 9
 excerpt: "Part 9 of Neo4j in the Enterprise. Retrieval over a graph is a Cypher clause plus a traversal, and an agent reaches the graph through one of three doors. This post runs the pattern on Kestrel Bank, separates what is GA from what is Labs or announced, and shows where the security boundary really is."
 tags: ["Neo4j", "GraphRAG", "RAG", "Agents", "MCP", "Vector Databases", "Knowledge Graphs", "GCP", "Google ADK", "Enterprise AI", "Banking"]
 headerImage: "/blog/headers/hedge-maze-header.jpg"

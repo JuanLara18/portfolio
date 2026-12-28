@@ -1,6 +1,7 @@
 ---
 title: "Text-to-SQL: Bridging Natural Language and Structured Data"
-date: "2026-04-06"
+date: "2026-03-28"
+dayOrder: 4
 tags: ["Text-to-SQL", "NLP", "LLMs", "BigQuery", "Data Engineering", "Agents", "SQL", "AI Engineering", "Evaluation", "Data Pipelines"]
 category: "field-notes"
 headerImage: "/blog/headers/text-to-sql-header.jpg"

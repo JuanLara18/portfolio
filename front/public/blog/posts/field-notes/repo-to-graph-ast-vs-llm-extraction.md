@@ -1,6 +1,7 @@
 ---
 title: "Repo to Graph: AST-Derived vs LLM-Extracted Knowledge Graphs"
-date: "2028-03-23"
+date: "2026-06-30"
+dayOrder: 7
 excerpt: "Part 2 of The Graph Layer for Agents. Two indexers point at the same Java repo. One finishes in eight seconds and answers every architecture question correctly. The other takes forty minutes, silently drops 377 files, and still gets some answers wrong. This is the story of how a repository actually becomes a graph, and why the boring deterministic path wins."
 tags: ["Knowledge Graphs", "Agents", "Software Engineering", "LLMs", "RAG", "Best Practices", "Data Architecture", "Information Retrieval", "Algorithms", "Agentic AI"]
 headerImage: "/blog/headers/bare-branches-ast-header.jpg"

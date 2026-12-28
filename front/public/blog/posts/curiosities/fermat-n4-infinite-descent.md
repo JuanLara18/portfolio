@@ -1,6 +1,7 @@
 ---
 title: "Fermat's Last Theorem for n=4: Infinite Descent and Gaussian Integers"
-date: "2027-04-15"
+date: "2026-04-12"
+dayOrder: 7
 excerpt: "Fermat proved exactly one case of his famous Last Theorem: the case n=4, using a technique he invented called infinite descent. We walk through his classical proof step by step, then re-prove it using Gaussian integers to reveal why algebraic number theory makes everything cleaner. Two proofs, one theorem, and the birth of a proof technique that changed mathematics."
 tags: ["Mathematics", "Number Theory", "Foundations of Mathematics", "Group Theory", "Algorithms", "Computer Science", "Linear Algebra", "Geometry"]
 headerImage: "/blog/headers/spiral-staircase-header.jpg"

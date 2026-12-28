@@ -1,6 +1,7 @@
 ---
 title: "Migrating from ADK 1.x to 2.0: The Breaking Changes That Actually Break You"
-date: "2028-11-09"
+date: "2026-08-10"
+dayOrder: 2
 excerpt: "ADK 2.0 replaced the execution model, not just the feature set. Three of its breaking changes do not raise an exception: your orchestration override gets bypassed, your event appends stop routing, and your exception handler eats the framework's retries. This is the migration guide, including the database work everyone underestimates and the honest case for staying on 1.x."
 tags: ["Google ADK", "Agents", "Agentic AI", "Agent Engineering", "Production ML", "MLOps", "Software Engineering", "Best Practices", "AI Engineering", "GCP", "Deployment", "Databases"]
 headerImage: "/blog/headers/cicada-molting-header.jpg"

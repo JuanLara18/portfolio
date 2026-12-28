@@ -1,6 +1,7 @@
 ---
 title: "The Shelf That Outlives the Building: Data Modeling for the Senior Engineer"
-date: "2028-02-17"
+date: "2026-06-30"
+dayOrder: 2
 excerpt: "An AI will generate a CREATE TABLE statement in two seconds. It cannot tell you whether that table is the right shape for the queries you will run for the next ten years. The data model is the one decision that outlives every rewrite and is the most expensive to get wrong. This is the second post in a series on the judgment that stays scarce when machines write the code."
 tags: ["Software Engineering", "System Design", "Data Engineering", "Data Architecture", "Databases", "SQL", "Data Modeling", "Query Optimization", "Best Practices", "Agentic AI"]
 headerImage: "/blog/headers/library-archive-stacks-header.jpg"

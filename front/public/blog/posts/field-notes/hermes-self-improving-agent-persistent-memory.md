@@ -1,6 +1,7 @@
 ---
 title: "Hermes: The Self-Improving Agent That Remembers"
-date: "2028-06-15"
+date: "2026-07-12"
+dayOrder: 9
 excerpt: "Nous Research built a model lab. Then they built an agent that gets more capable the longer it runs, writing its own skills from experience and storing them next to a memory of who you are. This is the anatomy of Hermes, what its self-improvement actually is, and where the marketing outruns the mechanism."
 tags: ["Agents", "Agentic AI", "LLMs", "MLOps", "Production ML", "Automation", "Software Engineering", "Fine-Tuning", "Reinforcement Learning", "Tool Use", "Open Source"]
 headerImage: "/blog/headers/hermes-statue-header.jpg"

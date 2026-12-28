@@ -1,6 +1,7 @@
 ---
 title: "Graph Analytics That Pay Their Way"
-date: "2029-05-17"
+date: "2026-11-29"
+dayOrder: 7
 excerpt: "Part 7 of Neo4j in the Enterprise. Graph Data Science copies the graph into memory and computes there, so the projection is the real decision. This post runs it on Kestrel Bank, chooses where the computation should live, and takes the results back to BigQuery and to the analysts."
 tags: ["Neo4j", "Graph Theory", "Fraud Detection", "Entity Resolution", "BigQuery", "GCP", "Data Science", "Banking", "Knowledge Graphs", "Best Practices"]
 headerImage: "/blog/headers/leafcutter-ant-header.jpg"

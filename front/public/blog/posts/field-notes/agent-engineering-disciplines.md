@@ -1,6 +1,7 @@
 ---
 title: "Agent Engineering as a Discipline: Six Roles That Just Got Names"
-date: "2027-08-05"
+date: "2026-05-01"
+dayOrder: 5
 excerpt: "By 2026 the people who keep production agents alive had stopped calling themselves AI engineers and started using more specific titles. Context Engineer. Memory Engineer. Harness Engineer. Tool Engineer. Eval Engineer. Identity and Policy Engineer. This post is a tour of those six disciplines: what each one owns, the artifacts they produce, the named effects they fight, the anti-patterns that keep biting, and an honest projection of which roles will consolidate, which will be absorbed by vendors, and which are LinkedIn theater."
 tags: ["Agents", "Agentic AI", "LLMs", "Production ML", "Best Practices", "Software Engineering", "MLOps", "Prompt Engineering", "Evaluation", "RAG", "Infrastructure", "AI Engineering"]
 headerImage: "/blog/headers/mission-control-apollo-header.jpg"

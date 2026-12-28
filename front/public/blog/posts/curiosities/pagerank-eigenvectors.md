@@ -1,6 +1,7 @@
 ---
 title: "PageRank: The Eigenvector That Launched Google"
-date: "2027-04-01"
+date: "2026-04-12"
+dayOrder: 5
 excerpt: "An algorithm most engineers have heard of but few understand mathematically. Starting from the original problem of ranking web pages without reading them, we build the random surfer model, derive PageRank as the dominant eigenvector of a stochastic transition matrix, and trace how one linear algebra insight became worth hundreds of billions of dollars."
 tags: ["Algorithms", "Mathematics", "Linear Algebra", "Graph Theory", "Information Retrieval", "Knowledge Graphs", "Computer Science", "Search Algorithms", "Probability", "Data Structures"]
 headerImage: "/blog/headers/spider-web-dew-header.jpg"

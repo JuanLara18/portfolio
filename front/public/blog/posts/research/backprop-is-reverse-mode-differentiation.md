@@ -1,6 +1,7 @@
 ---
 title: "Backprop Is Reverse-Mode Differentiation"
-date: "2029-02-22"
+date: "2026-09-04"
+dayOrder: 2
 excerpt: "Backpropagation is not a neural-network trick. It is reverse-mode automatic differentiation on a computational graph, and the reason it is the only viable choice is a complexity theorem from 1983 that predates its fame in machine learning. This post derives the delta recursion from the chain rule, states the cheap gradient principle, and shows that weight initialization is a short variance calculation rather than folklore."
 tags: ["Statistical Learning Theory", "Mathematics", "Machine Learning", "Deep Learning", "Neural Network Theory", "Algorithms", "Optimization", "Research Papers", "Linear Algebra", "Computational Complexity"]
 headerImage: "/blog/headers/crane-gear-train-header.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "LangGraph: Orchestrating Multi-Agent Workflows"
-date: "2026-04-10"
+date: "2026-03-28"
+dayOrder: 5
 tags: ["LangGraph", "Agents", "LLMs", "Orchestration", "LangChain", "Multi-Agent", "AI Engineering", "Production ML", "Tool Use", "Agentic AI"]
 category: "field-notes"
 headerImage: "/blog/headers/langgraph-multi-agent-workflows-header.jpg"

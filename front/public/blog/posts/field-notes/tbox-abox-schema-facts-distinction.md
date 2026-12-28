@@ -1,6 +1,7 @@
 ---
 title: "TBox and ABox: Why the Schema/Facts Split Matters in Production Knowledge Graphs"
-date: "2027-06-10"
+date: "2026-04-19"
+dayOrder: 1
 excerpt: "Most enterprise knowledge-graph projects fail at the same join: the place where the schema of the world meets the facts about the world. The Description-Logic distinction between TBox, ABox, and RBox is not academic pedantry. It is the operating model that tells you how to lay out files, who owns what, how often each piece changes, which tools to use, and where SHACL sits in the pipeline. This post grounds the theory in a banking knowledge graph and shows the concrete failure modes when teams collapse the distinction."
 tags: ["Knowledge Graphs", "Ontology Engineering", "Data Engineering", "Data Architecture", "Neo4j", "RDF", "OWL", "SHACL", "Description Logic", "Knowledge Representation", "Banking"]
 headerImage: "/blog/headers/architectural-blueprint-header.jpg"

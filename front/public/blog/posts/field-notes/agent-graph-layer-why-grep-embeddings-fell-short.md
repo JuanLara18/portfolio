@@ -1,6 +1,7 @@
 ---
 title: "The Graph Layer for Agents: Why Grep and Embeddings Stopped Being Enough"
-date: "2028-03-16"
+date: "2026-06-30"
+dayOrder: 6
 excerpt: "Coding agents hit a hard ceiling with grep and vector embeddings, because neither can answer the questions that matter, what breaks if I touch this, who calls this, where does this decision actually live. The answer emerging across the industry in 2025 and 2026 is the context engine, a pre-analyzed queryable graph of your codebase served to the agent over MCP. This is part one of a five-part series, the map before the deep dives."
 tags: ["Agents", "Agentic AI", "Knowledge Graphs", "RAG", "Embeddings", "Model Context Protocol", "Software Engineering", "Best Practices", "Vector Databases", "Information Retrieval"]
 headerImage: "/blog/headers/aerial-city-network-header.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "ML Cert Review, Part I: How Models Learn and How We Measure Them"
-date: "2027-09-16"
+date: "2026-05-02"
+dayOrder: 4
 excerpt: "You've picked your cert. Now here is the ground you actually need to be solid on. A dense, opinionated refresher on the classical ML half of any modern ML certification: metrics, losses, activations, the bias-variance trade-off, feature engineering, evaluation, ensembles, and the algorithm zoo."
 tags: ["Machine Learning", "Statistics", "Mathematics", "Optimization", "Evaluation", "Best Practices", "AI Engineering", "Algorithms", "Linear Algebra", "MLOps"]
 headerImage: "/blog/headers/fluorescence-microscope-header.jpg"

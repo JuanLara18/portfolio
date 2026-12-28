@@ -1,6 +1,7 @@
 ---
 title: "Centrality and Communities in Practice"
-date: "2028-08-31"
+date: "2026-08-07"
+dayOrder: 5
 excerpt: "The theory says betweenness finds brokers and modularity finds communities. Production says your top broker is the IT helpdesk service account and your communities change every time you rerun the job. This is the practitioner's guide to centrality and community detection on real graphs: which measure answers which question, why betweenness will not scale, what the PageRank knobs actually control, the resolution limit you cannot tune away, and why you must never ship a community ID as a stable key."
 tags: ["Graph Theory", "Neo4j", "Algorithms", "Knowledge Graphs", "Graph Databases", "Data Science", "Production ML", "Mathematics", "Statistics", "Best Practices"]
 headerImage: "/blog/headers/flamingo-flock-header.jpg"

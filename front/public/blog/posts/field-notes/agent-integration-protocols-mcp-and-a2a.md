@@ -1,6 +1,7 @@
 ---
 title: "Integration Protocols: How Agents Talk to the World and to Each Other"
-date: "2028-01-20"
+date: "2026-06-16"
+dayOrder: 4
 excerpt: "Every agent you build has to reach data it does not own and cooperate with agents it did not write. Do that with bespoke connectors and the cost explodes as M times N. This is the protocol layer of agentic engineering: MCP for tools and context, A2A for agent-to-agent collaboration, and why a standard beats a super-agent, a single model, or a shared vector database every time."
 tags: ["Agentic AI", "Agents", "Multi-Agent", "MCP", "AI Engineering", "LLMs", "Software Engineering", "Best Practices", "Production ML", "Protocols"]
 headerImage: "/blog/headers/container-port-header.jpg"

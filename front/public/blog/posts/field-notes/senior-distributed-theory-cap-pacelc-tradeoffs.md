@@ -1,6 +1,7 @@
 ---
 title: "The Theory That Survives: CAP, PACELC, and the Trade-offs an AI Will Quietly Violate"
-date: "2028-03-02"
+date: "2026-06-30"
+dayOrder: 4
 excerpt: "Frameworks churn. The theorems that bound what a distributed system can do are permanent, and an AI coding tool will confidently generate a system that quietly violates the consistency model you actually needed. This is the theory with the longest shelf life, framed as a brass balance scale where every guarantee you add to one pan is paid for in another."
 tags: ["Software Engineering", "System Design", "Distributed Systems", "CAP Theorem", "Consistency", "Databases", "Trade-offs", "Best Practices", "Agentic AI"]
 headerImage: "/blog/headers/balance-scale-header.jpg"

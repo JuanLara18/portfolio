@@ -1,6 +1,7 @@
 ---
 title: "The Agent Platform: Control Plane, Data Plane, and Everything You Have to Own"
-date: "2028-09-28"
+date: "2026-08-07"
+dayOrder: 9
 excerpt: "Almost everything written about agents is written from the seat of the team building one. This series is written from the other seat: the platform engineer who has to host everyone else's. Part one maps the ten layers of an agent platform, separates control plane from data plane, and is honest about what an LLM firewall does not solve."
 tags: ["Agents", "Agentic AI", "Infrastructure", "Platform Engineering", "Enterprise AI", "Production ML", "Model Context Protocol", "Security", "Data Architecture", "Best Practices"]
 headerImage: "/blog/headers/organ-console-header.jpg"

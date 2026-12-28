@@ -1,6 +1,7 @@
 ---
 title: "Node Embeddings: FastRP, Node2Vec, and GraphSAGE in Production"
-date: "2028-09-07"
+date: "2026-08-07"
+dayOrder: 6
 excerpt: "Part 3 of Graph Analytics in Production. Centrality gives you one number per node; embeddings give you a hundred and twenty-eight. This post covers what those numbers actually preserve, why FastRP wins on cost through the Johnson-Lindenstrauss lemma, when Node2Vec's p and q knobs are worth their price, why GraphSAGE is the only inductive option, and the temporal leakage trap that makes offline metrics beautiful and production metrics honest."
 tags: ["Embeddings", "Neo4j", "Graph Databases", "Machine Learning", "Representation Learning", "Knowledge Graphs", "Production ML", "Algorithms", "Linear Algebra", "Graph Theory"]
 headerImage: "/blog/headers/cosmographic-chart-header.jpg"

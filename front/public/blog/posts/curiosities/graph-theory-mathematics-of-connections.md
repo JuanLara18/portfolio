@@ -1,6 +1,7 @@
 ---
 title: "Graph Theory: The Mathematics of Connections"
-date: "2027-04-29"
+date: "2026-04-12"
+dayOrder: 9
 excerpt: "From Euler's walk across seven bridges in 1736 to the mathematics that powers social networks, recommendation systems, and neural networks -- graph theory is the language of connections. This is the foundation that every algorithm on networks assumes you already know."
 tags: ["Mathematics", "Graph Theory", "Algorithms", "Computer Science", "Topology", "Combinatorics", "Data Structures", "Foundations of Mathematics"]
 headerImage: "/blog/headers/bridge-arches-header.jpg"

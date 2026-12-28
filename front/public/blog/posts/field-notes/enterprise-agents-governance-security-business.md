@@ -1,6 +1,7 @@
 ---
 title: "The Enterprise Shield: Governance, Security, and Business Value of Agents"
-date: "2028-02-03"
+date: "2026-06-16"
+dayOrder: 6
 excerpt: "The strategic close to the agentic engineering arc. An agent that is fluent and clever but insecure, unaccountable, or untethered to a business metric should not ship. This is the shield a regulated bank wraps around a production agent: prompt-injection defense in depth, retrieval ACLs, PII masking, an incident protocol for a jailbreak in the wild, responsible-AI controls for proxy bias, system cards and red teaming to satisfy a security review, and the FinOps and ROI arguments that prove the thing earns its keep."
 tags: ["Agentic AI", "Agents", "AI Governance", "Security", "Responsible AI", "Enterprise AI", "Prompt Engineering", "AI Engineering", "Best Practices", "Production ML", "RAG"]
 headerImage: "/blog/headers/bank-vault-door-header.jpg"

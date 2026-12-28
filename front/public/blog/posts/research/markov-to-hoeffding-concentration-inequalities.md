@@ -1,6 +1,7 @@
 ---
 title: "From Markov to Hoeffding: The Inequalities Every Generalization Bound Is Made Of"
-date: "2028-12-07"
+date: "2026-09-02"
+dayOrder: 3
 excerpt: "You report 94.2% accuracy on a held-out set. What is the honest error bar? Four theorems, each proved from the one before it, answer that question, and the answer is much wider than anyone puts in a paper. This is the toolbox every generalization bound in machine learning is secretly built from."
 tags: ["Statistical Learning Theory", "Mathematics", "Probability", "Statistics", "Machine Learning", "Research Papers", "Evaluation", "Algorithms", "Foundations of Mathematics"]
 headerImage: "/blog/headers/starling-murmuration-header.jpg"

@@ -1,6 +1,6 @@
 ---
 title: "LookML: The Semantic Layer That Turns SQL Into a Product"
-date: "2027-05-13"
+date: "2026-04-13"
 excerpt: "Raw SQL tables are not data products. Between the warehouse and the business sits a translation layer that defines what metrics mean, how tables relate, and who can see what. LookML is one answer to that problem -- a code-based semantic modeling language that version-controls your analytics and opens the door to agentic, programmatic BI."
 tags: ["Data Engineering", "Data Architecture", "SQL", "Analytics Engineering", "Business Intelligence", "Data Modeling", "Agentic AI", "Best Practices", "Data Governance", "GCP"]
 headerImage: "/blog/headers/glass-prism-spectrum-header.jpg"

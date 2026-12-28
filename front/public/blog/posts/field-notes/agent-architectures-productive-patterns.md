@@ -1,6 +1,6 @@
 ---
 title: "Agent Architectures: What Makes an Agent Productive"
-date: "2027-10-07"
+date: "2026-05-12"
 excerpt: "We put LLMs in a loop, gave them tools, and called them agents. But putting an engine in a chassis doesn't make a car. This is the engineering behind agent architectures—from single routers to multi-agent supervisors—and the enterprise tools and cloud services that turn brittle demos into productive enterprise systems."
 tags: ["Agents", "Agentic AI", "LLMs", "Best Practices", "AI Engineering", "Production ML", "MLOps", "Software Engineering", "Cloud Computing"]
 headerImage: "/blog/headers/air-traffic-control-header.jpg"

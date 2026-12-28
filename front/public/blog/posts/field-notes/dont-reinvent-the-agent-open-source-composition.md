@@ -1,6 +1,7 @@
 ---
 title: "Don't Reinvent the Agent: How to Compose, Adapt, and Fork Open-Source Repositories into Production AI Systems"
-date: "2028-07-20"
+date: "2026-08-01"
+dayOrder: 3
 excerpt: "Why senior AI architects stop building agent infrastructure from scratch, how to compose heavy-hitting open-source building blocks like superpowers, Mem0, Instructor, and turbovec, and critical trade-offs vs enterprise cloud platforms like GCP GEAP."
 tags: ["Agents", "Agentic AI", "Open Source", "Software Engineering", "Model Context Protocol", "Vector Databases", "GCP", "Production ML", "MLOps", "Best Practices"]
 headerImage: "/blog/headers/letterpress-typesetting-header.jpg"

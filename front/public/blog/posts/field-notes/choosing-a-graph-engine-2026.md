@@ -1,6 +1,7 @@
 ---
 title: "Choosing a Graph Engine in 2026"
-date: "2028-08-17"
+date: "2026-08-07"
+dayOrder: 3
 excerpt: "Part 3 of Graph Engines Under the Hood. Not a feature matrix, but a decision framework: four questions about your workload that actually determine the answer, an honest survey of where every engine category sits in 2026, the cautionary tale of Kuzu's disappearance, and the uncomfortable case that you may not need a graph database at all."
 tags: ["Graph Databases", "Neo4j", "Data Architecture", "Infrastructure", "Cloud Computing", "Knowledge Graphs", "Databases", "Best Practices", "Data Engineering", "Benchmarks"]
 headerImage: "/blog/headers/locomotive-roundhouse-header.jpg"

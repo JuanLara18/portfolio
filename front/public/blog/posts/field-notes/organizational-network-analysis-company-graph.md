@@ -1,6 +1,7 @@
 ---
 title: "Organizational Network Analysis: The Company Graph Nobody Drew"
-date: "2028-09-14"
+date: "2026-08-07"
+dayOrder: 7
 excerpt: "Every company has two structures: the org chart someone designed, and the collaboration network that actually emerged. Part 4 of Graph Analytics in Production applies centrality, community detection, and structural holes to the organization itself, and spends as much time on the ethics as on the algorithms, because this is the one graph where getting the governance wrong hurts people."
 tags: ["Graph Theory", "Knowledge Graphs", "Data Governance", "Data Science", "Algorithms", "Best Practices", "Data Architecture", "Statistics", "Enterprise Data", "Data Quality"]
 headerImage: "/blog/headers/pedestrian-flows-header.jpg"

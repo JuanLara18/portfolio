@@ -1,6 +1,7 @@
 ---
 title: "The Kernel Trick Is a Theorem, Not a Trick"
-date: "2029-01-11"
+date: "2026-09-02"
+dayOrder: 8
 excerpt: "An RBF kernel corresponds to an infinite-dimensional feature space, and people say this cheerfully without noticing that optimizing over an infinite-dimensional space should be impossible. It is not impossible, and the reason is a theorem from 1971 that almost nobody who trains an SVM has read."
 tags: ["Statistical Learning Theory", "Mathematics", "Machine Learning", "Linear Algebra", "Optimization", "Research Papers", "Algorithms", "Foundations of Mathematics", "Statistics"]
 headerImage: "/blog/headers/dichroic-prism-header.jpg"

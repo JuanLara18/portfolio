@@ -1,6 +1,7 @@
 ---
 title: "Network Science: Communities, Centrality, and Small Worlds"
-date: "2027-05-06"
+date: "2026-04-12"
+dayOrder: 10
 excerpt: "Graph theory gives you the language. Network science asks: what does a graph's structure tell you about the system it represents? From Granovetter's weak ties to Barabasi's scale-free hubs, this is the science of extracting meaning from connections -- who matters most, who belongs together, and why real networks look nothing like random ones."
 tags: ["Mathematics", "Graph Theory", "Algorithms", "Probability", "Data Science", "Statistics", "Computer Science", "Knowledge Graphs"]
 headerImage: "/blog/headers/city-lights-network-header.jpg"

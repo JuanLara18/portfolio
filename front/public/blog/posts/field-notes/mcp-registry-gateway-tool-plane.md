@@ -1,6 +1,7 @@
 ---
 title: "The Tool Plane: MCP Registry, Gateway, and Governing Ten Thousand Servers"
-date: "2028-10-19"
+date: "2026-08-07"
+dayOrder: 12
 excerpt: "Choosing MCP as your tool interface is the easy decision and the right one. It is also where the platform problems begin. Part 4 of The Agent Platform builds the tool plane: an internal registry that says what exists, a gateway that decides who may call it, credential brokering so agents never hold secrets, versioning that survives schema drift, and a curation discipline for a world with more than ten thousand public servers."
 tags: ["Model Context Protocol", "Agents", "Agentic AI", "Platform Engineering", "Enterprise AI", "Security", "Infrastructure", "Data Governance", "Best Practices", "Production ML"]
 headerImage: "/blog/headers/gatehouse-header.jpg"

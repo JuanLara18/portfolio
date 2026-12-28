@@ -1,6 +1,7 @@
 ---
 title: "Governing the Graph: Access, Audit, and Schema as Contract"
-date: "2029-05-03"
+date: "2026-11-29"
+dayOrder: 5
 excerpt: "A shared graph is the most connected copy of the bank's data, which makes it the easiest to leak. This post covers who sees which subgraph in Neo4j, why a hidden read returns no error, how to get audit logs into Cloud Logging without PII, and how to keep the schema, the privileges and erasure under version control."
 tags: ["Neo4j", "Data Governance", "Security", "AI Governance", "Knowledge Graphs", "GCP", "Banking", "Enterprise Data", "Best Practices", "MCP"]
 headerImage: "/blog/headers/concentric-castle-walls-header.jpg"

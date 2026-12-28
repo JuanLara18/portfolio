@@ -1,6 +1,7 @@
 ---
 title: "The Container, Not the Code: API Design as a Contract"
-date: "2028-02-24"
+date: "2026-06-30"
+dayOrder: 3
 excerpt: "An AI can generate endpoint handlers and an OpenAPI spec in seconds. But an API is a promise to other humans and systems, and promises are expensive to break. This is the third field note in a series on what stays scarce when the implementation becomes free: the contract, not the code, is the hard part."
 tags: ["Software Engineering", "System Design", "API Design", "Developer Experience", "Versioning", "REST", "Backend Engineering", "Best Practices", "Agentic AI"]
 headerImage: "/blog/headers/container-terminal-header.jpg"

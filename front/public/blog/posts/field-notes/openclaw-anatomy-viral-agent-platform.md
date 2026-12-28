@@ -1,6 +1,7 @@
 ---
 title: "OpenClaw: Anatomy of the Agent Platform That Ate GitHub"
-date: "2028-06-08"
+date: "2026-07-12"
+dayOrder: 8
 excerpt: "In five months an open-source personal agent went from a solo developer's side project to the sixth most-starred repository on GitHub. This is a deep technical anatomy of OpenClaw: the Gateway that runs the whole show, the skills plugin model, vector-DB memory, the genuinely surprising things people built with it, and the failure modes that turned it into a favorite case study for AI security researchers."
 tags: ["Agents", "Agentic AI", "LLMs", "Open Source", "Automation", "Tool Use", "Production ML", "AI Safety", "Vector Databases", "Software Engineering"]
 headerImage: "/blog/headers/osprey-talons-header.jpg"

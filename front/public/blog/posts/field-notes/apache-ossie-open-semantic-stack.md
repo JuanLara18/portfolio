@@ -1,6 +1,6 @@
 ---
 title: "Apache Ossie: Ontologies, Semantic Models, and Data Contracts as One Open Stack"
-date: "2029-03-29"
+date: "2026-10-12"
 excerpt: "Every company defines 'customer' and 'revenue' five times, in five tools, in five formats. Apache Ossie, the former Open Semantic Interchange, is the first serious attempt to write those definitions once in an open format, from the business concept down to the SQL. This is the complete guide: the vocabulary, the theory behind it, the three layers, a banking example that validates against the real schemas, and an honest account of what the standard still leaves out."
 tags: ["Ontologies", "Data Modeling", "Data Architecture", "Data Governance", "Data Engineering", "Metadata", "Business Intelligence", "Analytics Engineering", "Data Mesh", "Knowledge Graphs", "Open Source", "Agents"]
 headerImage: "/blog/headers/wallaby-joey-pouch-header.jpg"

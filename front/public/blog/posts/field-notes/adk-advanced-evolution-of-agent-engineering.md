@@ -1,6 +1,7 @@
 ---
 title: "ADK, Advanced: The Evolution of Agent Engineering"
-date: "2027-12-09"
+date: "2026-06-08"
+dayOrder: 6
 slug: adk-advanced-evolution-of-agent-engineering
 category: "field-notes"
 headerImage: "/blog/headers/vintage-aircraft-header.jpg"

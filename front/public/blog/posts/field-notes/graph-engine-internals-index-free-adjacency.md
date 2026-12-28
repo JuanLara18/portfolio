@@ -1,6 +1,7 @@
 ---
 title: "Inside a Graph Engine: Index-Free Adjacency and Why a Traversal Is Not a Join"
-date: "2028-08-03"
+date: "2026-08-07"
+dayOrder: 1
 excerpt: "Everyone repeats that graph databases are faster for connected data, and almost nobody says why. This is the mechanical answer: fixed-size records, physical pointers, offset arithmetic, and the doubly-linked relationship chain that turns a hop into a dereference. Plus the honest accounting of what it costs, when a columnar relational engine still wins, and why traversal-as-matrix-multiply is a genuinely different machine."
 tags: ["Graph Databases", "Neo4j", "Data Architecture", "Databases", "Algorithms", "Data Structures", "Software Engineering", "Knowledge Graphs", "Infrastructure", "Best Practices"]
 headerImage: "/blog/headers/mycelium-network-header.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "Knowledge Catalog vs Ontologies: A Confluence, Not a Replacement"
-date: "2027-07-29"
+date: "2026-05-01"
+dayOrder: 4
 excerpt: "Google's Knowledge Catalog and a domain ontology look like they answer the same question. They do not. One is an asset registry with governance and lineage; the other is a formal model of meaning with inferential reasoning. A mature knowledge layer almost always needs both, with a clear arrow of dependency between them. This post is the four-part arc's closing piece, naming the substitutions, the anti-patterns, and the honest hybrid architecture."
 tags: ["Knowledge Graphs", "Ontologies", "Ontology Engineering", "GCP", "Data Architecture", "Agents", "Agentic AI", "RAG", "Best Practices", "Knowledge Bases", "OWL", "Semantic Web"]
 headerImage: "/blog/headers/rivers-confluence-header.jpg"

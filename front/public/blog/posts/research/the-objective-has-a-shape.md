@@ -1,6 +1,7 @@
 ---
 title: "The Objective Has a Shape"
-date: "2029-03-08"
+date: "2026-09-08"
+dayOrder: 1
 excerpt: "The same least-squares problem, with one column expressed in micrometres instead of metres, goes from converging in forty-four steps to not converging in forty thousand. Nothing statistical changed; the geometry did. Conditioning, curvature and duality are three numbers you can read off an objective before you run anything, and they explain most of what you experience as a model refusing to train."
 tags: ["Statistical Learning Theory", "Mathematics", "Linear Algebra", "Optimization", "Machine Learning", "Neural Network Theory", "Deep Learning", "Algorithms", "Foundations of Mathematics", "Research Papers"]
 headerImage: "/blog/headers/zabriskie-badlands-header.jpg"

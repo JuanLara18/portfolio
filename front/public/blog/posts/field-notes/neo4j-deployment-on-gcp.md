@@ -1,6 +1,7 @@
 ---
 title: "Deploying Neo4j on GCP: Aura, GKE, and the Choices in Between"
-date: "2029-04-26"
+date: "2026-11-29"
+dayOrder: 4
 excerpt: "Where Neo4j runs decides what you can operate. This post compares Aura's plans with Enterprise on GKE for a bank with private networks and its own keys, then covers cluster shape, driver routing, backups, disaster recovery and the version you should run."
 tags: ["Neo4j", "GCP", "Kubernetes", "Infrastructure", "Cloud Computing", "Data Architecture", "Graph Databases", "Enterprise Architecture", "Banking", "Best Practices"]
 headerImage: "/blog/headers/offshore-wind-farm-rows-header.jpg"

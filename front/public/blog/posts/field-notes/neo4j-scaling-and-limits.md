@@ -1,6 +1,7 @@
 ---
 title: "How Neo4j Scales, and Where It Stops"
-date: "2029-05-10"
+date: "2026-11-29"
+dayOrder: 6
 excerpt: "Most slow graph queries are slow plans, not small machines. This post reads real Neo4j plans from the Kestrel Bank case, sizes memory in its three buckets plus the part everyone forgets, and climbs the scaling ladder from one server to Infinigraph, up to the ceiling no rung removes: one writer per database."
 tags: ["Neo4j", "Performance", "Scalability", "Graph Databases", "Data Architecture", "Infrastructure", "Best Practices", "Banking", "GCP"]
 headerImage: "/blog/headers/bamboo-scaffolding-header.jpg"

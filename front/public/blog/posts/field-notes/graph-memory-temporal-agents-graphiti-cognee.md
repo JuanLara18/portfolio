@@ -1,6 +1,7 @@
 ---
 title: "Graph Memory: Giving Agents a Temporal Knowledge Graph"
-date: "2028-04-06"
+date: "2026-06-30"
+dayOrder: 9
 excerpt: "Vector memory retrieves text that looks like the past. It cannot tell you that the past changed. This is the fourth post in The Graph Layer for Agents: how to give an agent a memory that models evolving, contradicting facts over time as a bi-temporal knowledge graph, why fact invalidation beats deletion, what Graphiti and Cognee actually do, and the senior judgment of when none of this is worth the cost."
 tags: ["Agents", "Knowledge Graphs", "Agentic AI", "RAG", "Embeddings", "Vector Databases", "Information Retrieval", "Software Engineering", "Best Practices", "Model Context Protocol"]
 headerImage: "/blog/headers/tree-rings-temporal-header.jpg"

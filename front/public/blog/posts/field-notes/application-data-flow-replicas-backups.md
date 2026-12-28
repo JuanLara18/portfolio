@@ -1,6 +1,7 @@
 ---
 title: "The Forgotten Half of Your App: How Data Actually Flows Between Front, Back, and Backups"
-date: "2027-09-02"
+date: "2026-05-02"
+dayOrder: 2
 excerpt: "Most engineers can draw a frontend, a backend, and a database. Then the interviewer asks about backups, replicas, dev refresh, point in time recovery, and the analytics warehouse, and the room goes quiet. The second half of the data plane is where production maturity lives. This post is the honest map: vocabulary, trade offs, and a default architecture you can copy."
 tags: ["Data Engineering", "Data Architecture", "Data Pipelines", "Software Engineering", "Cloud Computing", "Best Practices", "Data Quality", "Data Governance", "Data Lakehouse", "Infrastructure"]
 headerImage: "/blog/headers/canal-locks-header.jpg"

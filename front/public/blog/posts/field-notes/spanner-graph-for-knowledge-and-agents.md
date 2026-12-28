@@ -1,6 +1,7 @@
 ---
 title: "Understanding Cloud Spanner: Graphs, Knowledge, and Where Ontologies Fit"
-date: "2027-11-25"
+date: "2026-06-08"
+dayOrder: 4
 excerpt: "Spanner was built to solve a problem most databases declare impossible: global scale, horizontal sharding, and external consistency at the same time. This is a field-notes tour of why it exists, how Spanner Graph layers a property graph on relational tables, and the honest answer to the question I keep getting asked: should your ontology and knowledge graph live in Spanner?"
 tags: ["Knowledge Graphs", "GCP", "Data Architecture", "Distributed Systems", "Graph Databases", "Ontologies", "SQL", "Agents", "Knowledge Bases", "Distributed Computing", "Data Modeling"]
 headerImage: "/blog/headers/spiderweb-droplets-header.jpg"

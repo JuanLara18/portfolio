@@ -1,6 +1,7 @@
 ---
 title: "Production LLM Agents: Patterns That Survive Contact With Users"
-date: "2027-01-14"
+date: "2026-04-11"
+dayOrder: 3
 tags: ["Agents", "LLMs", "Production ML", "Multi-Agent", "MCP", "Observability", "AI Engineering", "Tool Use", "Software Engineering", "Deployment"]
 category: "field-notes"
 headerImage: "/blog/headers/murmuration-header.jpg"

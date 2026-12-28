@@ -1,6 +1,7 @@
 ---
 title: "Weak Learnability Equals Strong Learnability"
-date: "2029-01-18"
+date: "2026-09-02"
+dayOrder: 9
 excerpt: "Kearns and Valiant asked whether a hypothesis barely better than a coin flip could be amplified to arbitrary accuracy. Schapire proved it could. This post derives AdaBoost as coordinate descent on the exponential loss, proves the training-error bound that makes the equivalence constructive, and then treats the anomaly that followed as the unresolved question it remains."
 tags: ["Statistical Learning Theory", "Mathematics", "Machine Learning", "Statistics", "Algorithms", "Research Papers", "Optimization", "Evaluation", "Probability"]
 headerImage: "/blog/headers/steel-cable-construction-header.jpg"

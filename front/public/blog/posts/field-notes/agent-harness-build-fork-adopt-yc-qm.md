@@ -1,6 +1,7 @@
 ---
 title: "Anatomy of an Agent Harness: Reading YC's QM and Deciding When to Build, Fork, or Adopt"
-date: "2028-07-27"
+date: "2026-08-01"
+dayOrder: 4
 excerpt: "Y Combinator open-sourced the multi-agent harness that runs its own company. Reading the source settles an argument: the agent loop is the easy part, and the other forty-six directories are the reason you should not write one from scratch."
 tags: ["Agents", "Agentic AI", "Open Source", "Software Engineering", "Agent Engineering", "Multi-Agent", "Infrastructure", "Production ML", "Software Architecture", "Best Practices"]
 headerImage: "/blog/headers/single-harness-plate-header.jpg"

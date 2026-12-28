@@ -1,6 +1,7 @@
 ---
 title: "FinOps for AI Agents: Token Economics, Cost Observability, and a Bill You Can Explain"
-date: "2028-05-25"
+date: "2026-07-12"
+dayOrder: 6
 excerpt: "Token spend is the new cloud bill -- variable, usage-driven, and easy to ignore until it triples. This post applies the FinOps discipline to LLM and agent systems: the real cost equation of an agent task, unit economics that survive a CFO meeting, attribution and metering architecture, the optimization levers ranked by effort and impact, and a budget-aware agent loop in production-quality Python."
 tags: ["Agents", "Agentic AI", "LLMs", "Production ML", "MLOps", "Cloud Computing", "Enterprise AI", "Best Practices", "Observability", "Cost Optimization"]
 headerImage: "/blog/headers/electricity-meter-header.jpg"

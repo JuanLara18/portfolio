@@ -1,6 +1,7 @@
 ---
 title: "The Representation Has a Shape"
-date: "2029-03-22"
+date: "2026-09-08"
+dayOrder: 3
 excerpt: "High-dimensional theory says two random vectors are almost surely nearly orthogonal. Embed a few thousand unrelated sentences with a real encoder and the mean pairwise cosine comes back large and positive. The gap between those two facts is a narrow cone, a packing bound, and a curvature nobody chose -- and every one of them is measurable."
 tags: ["Embeddings", "Representation Learning", "Deep Learning", "Mathematics", "Linear Algebra", "Geometry", "Neural Network Theory", "Mechanistic Interpretability", "Information Retrieval", "Vector Databases"]
 headerImage: "/blog/headers/nudibranch-mantle-header.jpg"

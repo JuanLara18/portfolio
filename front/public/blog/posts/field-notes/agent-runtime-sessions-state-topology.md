@@ -1,6 +1,7 @@
 ---
 title: "The Agent Runtime: Sessions, State, and Where the Turn Loop Actually Executes"
-date: "2028-10-05"
+date: "2026-08-07"
+dayOrder: 10
 excerpt: "Everyone argues about frameworks. Almost nobody asks where the turn loop physically runs, what happens to a session between turns, or what breaks when a pod is rescheduled mid-conversation. Part two of The Agent Platform: the runtime is the least glamorous and most consequential choice you will make."
 tags: ["Agents", "Agentic AI", "Platform Engineering", "Infrastructure", "Distributed Systems", "Production ML", "Cloud Computing", "Kubernetes", "Best Practices", "Enterprise AI"]
 headerImage: "/blog/headers/chess-clock-header.jpg"
