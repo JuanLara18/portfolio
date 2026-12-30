@@ -1,0 +1,11 @@
+#!/bin/sh
+# Rejects commit messages that carry AI attribution lines.
+# Enable once per clone: git config core.hooksPath .githooks
+
+pattern='^[[:space:]]*co-authored-by:.*(claude|anthropic)|generated (with|by) \[?claude|^[[:space:]]*claude-session:'
+
+if grep -v '^#' "$1" | grep -Eiq "$pattern"; then
+  echo "commit-msg: remove the AI attribution lines from the message:" >&2
+  grep -v '^#' "$1" | grep -Ei "$pattern" >&2
+  exit 1
+fi

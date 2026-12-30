@@ -41,6 +41,14 @@ git switch -c feat/projects-redesign archive/projects-redesign   # to resume it
 
 Force-pushing and deleting `main` are blocked. As repository admin you can bypass the rules for an emergency fix; use it rarely.
 
+### Commit messages
+
+Commits and PRs carry no AI attribution. `.claude/settings.json` turns it off in Claude Code, and `.githooks/commit-msg` rejects a commit that still has it. Enable the hook once per clone:
+
+```bash
+git config core.hooksPath .githooks
+```
+
 ## Versions
 
 The site is versioned with [Semantic Versioning](https://semver.org/) on annotated `vX.Y.Z` tags, each with a GitHub Release.

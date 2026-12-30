@@ -113,6 +113,7 @@ pnpm-lock.yaml
 **/.claude/*
 !/.claude/skills/
 !/.claude/commands/
+!/.claude/settings.json
 
 # Diagram previews from `npm run diagrams:render`
 front/.diagram-preview/
