@@ -43,7 +43,7 @@ const postToMarkdown = (post) => {
     `date: ${JSON.stringify(post.date || '')}`,
     `category: ${post.category || ''}`,
     `slug: ${post.slug || ''}`,
-    `url: https://juanlara18.github.io/portfolio/blog/${post.category || ''}/${post.slug || ''}/`,
+    `url: https://juanlara.dev/blog/${post.category || ''}/${post.slug || ''}/`,
     '---',
     '',
     '',
@@ -52,7 +52,7 @@ const postToMarkdown = (post) => {
   // downloaded file gets absolute ones; /blog/<slug> redirects to the post.
   const body = (post.content || '')
     .trim()
-    .replace(/\]\(\/blog\//g, '](https://juanlara18.github.io/portfolio/blog/');
+    .replace(/\]\(\/blog\//g, '](https://juanlara.dev/blog/');
   return front + body + '\n';
 };
 
@@ -411,10 +411,10 @@ export default function BlogSeriesPage() {
       <SEO
         title="Reading Series · Juan Lara"
         description="Curated, multi-part reading series from the blog — ordered arcs on RAG, agents, graph engineering, knowledge systems, ML fundamentals, data engineering, and more."
-        canonical="https://juanlara18.github.io/portfolio/blog/series/"
+        canonical="https://juanlara.dev/blog/series/"
         breadcrumbs={[
-          { name: 'Blog', url: 'https://juanlara18.github.io/portfolio/blog/' },
-          { name: 'Reading Series', url: 'https://juanlara18.github.io/portfolio/blog/series/' },
+          { name: 'Blog', url: 'https://juanlara.dev/blog/' },
+          { name: 'Reading Series', url: 'https://juanlara.dev/blog/series/' },
         ]}
       />
 

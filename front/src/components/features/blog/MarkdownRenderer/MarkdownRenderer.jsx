@@ -921,8 +921,7 @@ const BlogMarkdownRenderer = memo(({ content, className = "", baseImagePath = ""
 			const linkClass = "text-cyan-700 dark:text-brand-accent hover:text-cyan-800 dark:hover:text-brand-accent-soft underline decoration-1 underline-offset-2 transition-colors";
 
 			// Links into this site (posts, blog pages) go through React Router so
-			// the GitHub Pages basename "/portfolio" is preserved and they open in
-			// the same tab. `/blog/<slug>` resolves to the canonical
+			// they open in the same tab. `/blog/<slug>` resolves to the canonical
 			// `/blog/<category>/<slug>`; see utils/postLinks.js.
 			const internalRoute = resolveInternalHref(href);
 			if (internalRoute) {

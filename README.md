@@ -7,11 +7,11 @@
 
 **Applied AI Engineer.** Frontier AI. Engineered for production.
 
-[![Live site](https://img.shields.io/badge/site-juanlara18.github.io%2Fportfolio-0891b2?style=flat-square)](https://juanlara18.github.io/portfolio/)
+[![Live site](https://img.shields.io/badge/site-juanlara.dev-0891b2?style=flat-square)](https://juanlara.dev/)
 [![Deploy](https://img.shields.io/github/actions/workflow/status/JuanLara18/portfolio/deploy.yml?style=flat-square&label=deploy)](https://github.com/JuanLara18/portfolio/actions/workflows/deploy.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-64748b?style=flat-square)](LICENSE)
 
-[Website](https://juanlara18.github.io/portfolio/) · [Blog](https://juanlara18.github.io/portfolio/blog/) · [LinkedIn](https://www.linkedin.com/in/julara/) · [RSS](https://juanlara18.github.io/portfolio/rss.xml)
+[Website](https://juanlara.dev/) · [Blog](https://juanlara.dev/blog/) · [LinkedIn](https://www.linkedin.com/in/julara/) · [RSS](https://juanlara.dev/rss.xml)
 
 <br/>
 

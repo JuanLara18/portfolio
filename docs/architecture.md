@@ -91,11 +91,12 @@ Post bodies are deliberately not in `blogData.json`. That file is bundled into t
 
 ## Routing on GitHub Pages
 
-The site lives under `/portfolio`, on a host that only serves files. Three mechanisms make clean URLs work there.
+The site lives at the root of `juanlara.dev`, on a host that only serves files. Three mechanisms make clean URLs work there.
 
 1. **One HTML file per route.** `inject-blog-meta.js` copies `build/index.html` into `build/<route>/index.html` for every post and every page (about, projects, blog, series, books, graph, categories), rewriting the title, description, and Open Graph tags. Crawlers and link previews see the right metadata without running JavaScript, and the route answers with a 200.
 2. **Deep links to anything else.** GitHub Pages answers unknown paths with `404.html`, which re-encodes the path as a query string and redirects to the app root. A script in `index.html` decodes it back before React Router starts.
 3. **Old links.** The site once used hash routing (`/#/blog/...`). `index.html` rewrites those URLs to clean paths, so old backlinks still land.
+4. **The old address.** Until December 2026 the site was at `juanlara18.github.io/portfolio`. With the custom domain set in the repository's Pages settings, GitHub redirects every address under it to the same path on `juanlara.dev`. The domain is registered and has its DNS at Cloudflare; the records are DNS only (not proxied) so GitHub can issue the certificate, which `.dev` domains require.
 
 Canonical URLs carry a trailing slash (`/blog/research/double-descent/`) because that is the form the host serves with a 200. `canonicalUrl()` in `SEO.jsx`, the sitemap, and the shards all agree on it.
 

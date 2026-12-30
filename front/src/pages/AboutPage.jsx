@@ -498,7 +498,7 @@ const courses = [
       <SEO
         title={ABOUT_TITLE}
         description={ABOUT_DESCRIPTION}
-        canonical="https://juanlara18.github.io/portfolio/about/"
+        canonical="https://juanlara.dev/about/"
         keywords={[
           'Juan Lara',
           FULL_NAME,

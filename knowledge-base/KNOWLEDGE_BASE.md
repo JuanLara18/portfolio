@@ -7,7 +7,7 @@ This file is the human-curated map of the blog. Its companion `posts.json` is au
 - Load **this file first** for the high-level map: scope, reading paths, cross-cutting views, author context.
 - Load **`knowledge-base/posts.json`** when you need structured queries: post metadata by slug, posts that cover a concept, prerequisite walks, tech filters.
 - To open the full text of a post, read `front/public/blog/posts/<category>/<slug>.md`. Slugs are stable; treat them as canonical IDs.
-- When citing a post to the user, use its `url` from `posts.json` (`https://juanlara18.github.io/portfolio/blog/<category>/<slug>/`). `https://juanlara18.github.io/portfolio/blog/<slug>` also works: it redirects.
+- When citing a post to the user, use its `url` from `posts.json` (`https://juanlara.dev/blog/<category>/<slug>/`). `https://juanlara.dev/blog/<slug>` also works: it redirects.
 - **Inside a post**, link another post as `[text](/blog/<slug>)` — slug only, site-relative. Never the absolute URL, never `#/blog/...`, never `./<slug>`. The app resolves the category, and `npm run validate-links` (part of the build) fails on any other form or on an unknown slug.
 - This is a personal knowledge base, not a tutorial site. Posts are how the author thinks through topics — treat them as primary sources written by the user themselves.
 

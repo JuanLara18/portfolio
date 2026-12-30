@@ -373,7 +373,7 @@ ${prereqs.map((p) => `\\item {\\small ${md2tex(p)}}`).join('\n')}
 
 \\vfill
 {\\normalfont\\sffamily\\small Juan Lara}\\par\\smallskip
-{\\normalfont\\sffamily\\scriptsize\\color{notecolor}juanlara18.github.io/portfolio}\\par
+{\\normalfont\\sffamily\\scriptsize\\color{notecolor}juanlara.dev}\\par
 {\\color{rulecolor}\\rule{\\linewidth}{0.4pt}}
 \\end{titlepage}
 

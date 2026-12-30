@@ -504,7 +504,7 @@ export default function ProjectsPage() {
       <SEO
         title="Projects · Juan Lara"
         description={PROJECTS_DESCRIPTION}
-        canonical="https://juanlara18.github.io/portfolio/projects/"
+        canonical="https://juanlara.dev/projects/"
         keywords={[
           'AI Projects',
           'Machine Learning Portfolio',

@@ -34,7 +34,8 @@ const path = require('path');
 const POSTS_DIR = path.join(__dirname, '..', 'public', 'blog', 'posts');
 const FIX = process.argv.includes('--fix');
 
-const SITE_RE = /^https?:\/\/juanlara18\.github\.io\/portfolio(?=\/|#|$)/i;
+// The current domain and the GitHub Pages address the site had before it.
+const SITE_RE = /^https?:\/\/(?:juanlara\.dev|juanlara18\.github\.io\/portfolio)(?=\/|#|$)/i;
 const PAGES = new Set(['category', 'tag', 'series', 'books', 'graph']);
 const ASSET_DIRS = new Set(['figures', 'headers', 'posts', 'audio', 'audio-es']);
 

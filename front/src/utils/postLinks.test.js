@@ -43,7 +43,13 @@ describe('resolveInternalHref', () => {
   it('passes unknown slugs through so the router can show not-found', () => {
     expect(r('/blog/missing-post')).toBe('/blog/missing-post');
   });
-  it('maps the site root', () => {
+  it('resolves absolute links on the current domain', () => {
+    expect(r('https://juanlara.dev/blog/research/double-descent/')).toBe('/blog/research/double-descent');
+    expect(r('https://juanlara.dev/')).toBe('/');
+    expect(r('https://juanlara.dev')).toBe('/');
+    expect(r('https://juanlara.dev.example.com/blog')).toBeNull();
+  });
+  it('maps the old site root', () => {
     expect(r('https://juanlara18.github.io/portfolio/')).toBe('/');
     expect(r('https://juanlara18.github.io/portfolio')).toBe('/');
   });

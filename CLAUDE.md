@@ -31,7 +31,7 @@ jq '.posts["ontology-to-agent-toolbox"].prereqs' knowledge-base/posts.json
 
 **To read the full text of a post**, open the file at `front/public/blog/posts/<category>/<slug>.md`. Slugs are stable canonical IDs.
 
-When citing a post to the user, link as `https://juanlara18.github.io/portfolio/blog/<category>/<slug>/` (the `url` field in `posts.json`).
+When citing a post to the user, link as `https://juanlara.dev/blog/<category>/<slug>/` (the `url` field in `posts.json`).
 
 **Links between posts** are written `[text](/blog/<slug>)` — slug only, site-relative. The app resolves the category at render time; `/blog/<slug>` is also a real route that redirects. Never use the absolute URL, the old `#/blog/...` form, or `./<slug>`. `npm run validate-links` runs in `prebuild` and fails the build on any other form or an unknown slug.
 

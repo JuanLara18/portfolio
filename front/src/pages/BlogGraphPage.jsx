@@ -174,10 +174,10 @@ export default function BlogGraphPage() {
       <SEO
         title="Knowledge Graph · Juan Lara"
         description="Every post and how it relies on the others: prerequisites, series, citations and subjects, with the reading path to any post."
-        canonical="https://juanlara18.github.io/portfolio/blog/graph/"
+        canonical="https://juanlara.dev/blog/graph/"
         breadcrumbs={[
-          { name: 'Blog', url: 'https://juanlara18.github.io/portfolio/blog/' },
-          { name: 'Knowledge Graph', url: 'https://juanlara18.github.io/portfolio/blog/graph/' },
+          { name: 'Blog', url: 'https://juanlara.dev/blog/' },
+          { name: 'Knowledge Graph', url: 'https://juanlara.dev/blog/graph/' },
         ]}
       />
 

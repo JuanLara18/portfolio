@@ -29,7 +29,7 @@ local TEXTWIDTH = 112
 local WIDEWIDTH = 168
 local PARTMAP = {}
 local CATMAP = {}
-local SITE_URL = 'https://juanlara18.github.io/portfolio'
+local SITE_URL = 'https://juanlara.dev'
 local TOTALPARTS = 0
 
 -- A diagram at least this wide relative to its height gets its own rotated

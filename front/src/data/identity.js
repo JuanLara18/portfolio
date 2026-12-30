@@ -4,7 +4,7 @@
 //
 // No imports here: Node loads this file directly during the build.
 
-export const SITE_URL = 'https://juanlara18.github.io/portfolio';
+export const SITE_URL = 'https://juanlara.dev';
 export const SITE_NAME = 'Juan Lara';
 export const PERSON_ID = `${SITE_URL}/#person`;
 
