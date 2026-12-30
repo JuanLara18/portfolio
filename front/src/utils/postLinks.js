@@ -11,7 +11,8 @@
 
 import blogData from '../data/blogData.json';
 
-const SITE_PREFIX_RE = /^https?:\/\/juanlara18\.github\.io\/portfolio(?=\/|#|$)/i;
+// The current domain and the GitHub Pages address the site had before it.
+const SITE_PREFIX_RE = /^https?:\/\/(?:juanlara\.dev|juanlara18\.github\.io\/portfolio)(?=\/|#|$)/i;
 
 // First-level /blog/<x> segments that are pages, not posts.
 const RESERVED = new Set(['category', 'tag', 'series', 'books', 'graph']);

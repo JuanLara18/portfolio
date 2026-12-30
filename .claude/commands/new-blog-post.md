@@ -215,7 +215,7 @@ If the target collides, go back to `/find-blog-header` Step 5 and pick a differe
 
 ### Writing conventions
 
-**Links to other posts:** always `[text](/blog/<slug>)` — slug only, site-relative, optionally `/blog/<slug>#section`. The app resolves the category and `/blog/<slug>` is a real redirecting route. Never the absolute site URL, never `https://juanlara18.github.io/portfolio/#/blog/...`, never `./<slug>`, never `/blog/<category>/<slug>`. Take slugs from `knowledge-base/posts.json`; `npm run validate-links` (run in Step 6 and in every build) fails on an unknown slug or any other form, and `npm run validate-links -- --fix` rewrites the mechanical cases.
+**Links to other posts:** always `[text](/blog/<slug>)` — slug only, site-relative, optionally `/blog/<slug>#section`. The app resolves the category and `/blog/<slug>` is a real redirecting route. Never the absolute site URL, never `https://juanlara.dev/#/blog/...`, never `./<slug>`, never `/blog/<category>/<slug>`. Take slugs from `knowledge-base/posts.json`; `npm run validate-links` (run in Step 6 and in every build) fails on an unknown slug or any other form, and `npm run validate-links -- --fix` rewrites the mechanical cases.
 
 **Tone:** Conversational but technically rigorous. Direct address ("Let's...", "Imagine...", "You've seen..."). Mix short punchy sentences with longer explanatory ones.
 

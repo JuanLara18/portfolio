@@ -26,7 +26,7 @@ try {
   // dotenv optional
 }
 
-const SITE_URL = (process.env.SITE_URL || 'https://juanlara18.github.io/portfolio').replace(/\/$/, '');
+const SITE_URL = (process.env.SITE_URL || 'https://juanlara.dev').replace(/\/$/, '');
 
 function escapeXml(s) {
   return String(s)

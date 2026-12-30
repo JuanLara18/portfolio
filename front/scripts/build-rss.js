@@ -22,7 +22,7 @@ try {
   // dotenv optional
 }
 
-const SITE_URL = (process.env.SITE_URL || 'https://juanlara18.github.io/portfolio').replace(/\/$/, '');
+const SITE_URL = (process.env.SITE_URL || 'https://juanlara.dev').replace(/\/$/, '');
 const FEED_URL = `${SITE_URL}/rss.xml`;
 const SITE_NAME = 'Juan Lara · Notes from production';
 const SITE_DESC = 'Engineering notes on RAG, agents, and knowledge systems. Research deep-dives. Mathematical curiosities.';
