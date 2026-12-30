@@ -31,6 +31,8 @@ flowchart TD
     SER --> CRA
 ```
 
+For the wider picture, including the domain, the certificate and the audio, see the [system diagrams](diagrams/README.md).
+
 ## Repository layout
 
 ```

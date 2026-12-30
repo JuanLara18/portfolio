@@ -103,6 +103,7 @@ Requires Node.js 18 or later. The audio pipeline additionally needs Python 3.10+
 | Guide | For |
 |---|---|
 | [Architecture](docs/architecture.md) | How the app, routing, rendering, and SEO fit together |
+| [System diagrams](docs/diagrams/README.md) | How the domain, GitHub, Cloudflare and the browser talk to each other |
 | [Authoring](docs/authoring.md) | Writing a post: frontmatter, links, math, diagrams, series |
 | [Operations](docs/operations.md) | Commands, CI/CD, audio hosting, troubleshooting |
 | [Workflow](docs/workflow.md) | Branches, pull requests, versions and releases |

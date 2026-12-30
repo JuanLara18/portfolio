@@ -3,6 +3,7 @@
 | Guide | Read it when |
 |---|---|
 | [Architecture](architecture.md) | You want to understand how the site works: content model, routing on GitHub Pages, rendering, performance, SEO |
+| [System diagrams](diagrams/README.md) | You want to see how the domain, GitHub, Cloudflare and the browser talk to each other, and the full lifecycle of a change |
 | [Authoring](authoring.md) | You are writing or editing a post |
 | [Operations](operations.md) | You are building, deploying, generating narration, or fixing a failure |
 | [Workflow](workflow.md) | You are about to change something: branches, pull requests, versions |
